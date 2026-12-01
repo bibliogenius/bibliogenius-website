@@ -16,113 +16,39 @@ footer_text: "BiblioGenius - Open Source, local, encrypted."
 
 ## 1.5.1 <small>December 1, 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.5.0...v1.5.1" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.5.1" class="changelog-link">release</a>
 
-<!-- changelog-draft: rewrite the commits below as user-facing bullets ("- **Area**: what changed for the reader"), then delete this whole comment. `make site` refuses to deploy while it is here.
-bibliogenius-app:
-  9c719b7c update to version 1.5.1
-  dc431602 chore(l10n): update French translation
-  8d01e689 chore(l10n): update French translation
-  aba3bf51 fix(i18n): translate the empty cover grid message
-  a1ca5030 feat(library): turn the Activity tab off by default on new installs
-  a6c4290c feat(library): lighter status sections, without pills repeated on covers
-  944210df feat(library): one status pill in words, and status sections that wear it
-  b67fb936 test(library): the status pill stays a button the screen reader can activate
-  d694b13a feat(book-page): add edit to the book page bar menu
-  2b05ac73 feat(library): soften the status pills and show the icon alone over covers
-  b8dca6a6 docs(backup): a restore without identity means pairing again
-  50d96736 feat(metadata-fill): complete a book after it is saved
-  b907c70f fix(edit-book): leave untouched fields out of the update
-  1f3f6d07 fix(completeness): keep the undo-all bar on the last multi-book batch
-  c936b0d7 feat(metadata-fill): bind the single-book fill
-  489236a3 fix(import): wait for every metadata source when importing a list
-  45abf026 test(book-page): guard that a collection summary never prefills the page
-  cb5513fd feat(book-page): step through a collection or a series from a book opened there
-  2cc7e61c fix(covers): evict every decoded size of a cover changed behind its URL
-  66e75248 fix(i18n): Bulgarian scan-another-book label as an action noun
-  a20dd8a4 fix(covers): decode by height, keep the image across resizes, share the book page decode
-  fe2a2cab perf(covers): build the covers grid three screens ahead
-  f1a755cf perf(covers): decode covers at their tile width and build the grid a screen ahead
-  ef1a7412 fix(directory): drop the own-city filter when city sharing is turned off
-  58f53cfd fix(directory): only probe the same-city directory when the city is shared
-  20790242 feat(book-page): the publisher opens a page of the library's books from it
-  60413811 fix(author-page): show a book edited from the page as it is on return
-  c2463f21 feat(library): one colour code for status pills, at 4.5:1 contrast
-  725f9432 feat(add-book): offer to scan another book when the scanned one is already there
-  475e5dda feat(book-form): Enter takes the suggestion picked with the arrow keys
-  972d5afc docs(readme): add a Translate section pointing to Hosted Weblate
-  e8910da5 fix(i18n): use %d in es/de sync-age texts
-  117c9cda fix(i18n): skip fuzzy entries when loading .po files
-  2c7c82a0 feat(book-form): suggest the library's publishers in the publisher field
-  579d9b55 fix(library): draw web-fetched covers on the list and dashboard cards
-  d32a83bd feat(library): show publisher, year, pages and summary in the list view
-  e4272637 feat(book-list): show the book count in the status pill and on each menu line
-  8ccd742a feat(book-form): capitalize title, author and publisher on phone keyboards
-bibliogenius:
-  3190566 update to version 1.5.1
-  27a0032 feat(metadata-fill): complete one book after it was saved
-  3e34d12 fix(lookup): pin with tokio's macro so the FFI bindings regenerate
-  8608598 fix(lookup): restore the 1.5 s OpenLibrary wait on a French catalog hit
-  f05914c feat(lookup): let a caller of /api/lookup wait for every source
-  f2005ce perf(lookup): drop a slow OpenLibrary record sooner when a French catalog has the book
-  8f4e1cb docs(metadata-fill): name the Resume button in the lot comments
-  45df7d6 fix(games): push a new personal best to peers from the FFI finish path
-  7814d2c perf(lookup): ask every metadata source at once
-  93c69c7 docs(sync): the avatar pull has a single trigger
-  c09aeb3 fix(e2ee): read the library name from library_config in relay responses
-  3f07080 feat(publisher-sites): add Dalva
--->
+- **ISBN lookup**: every record source is asked at once, so lookups finish sooner. When a summary arrives after the book is saved, it completes the book: the add form says the summary will follow, the book page shows it when it arrives with an undo, and the screen reader announces it. Only fields left empty are filled
+- **List import**: an import waits for every source for each book, so no field is lost silently
+- **List view**: each book shows its publisher, year, page count and the start of its summary. Covers found on the web now also show on the list and dashboard cards
+- **Reading status**: a single pill, spelled out in words and readable in light and dark mode, on the list and on the book page. In the view grouped by status, each section wears its status pill and its book count. Over covers, the pill shows the icon alone
+- **Status filter**: the filter pill shows the book count ("All (342)"), and each line of its menu says how many books it will open
+- **Publisher**: the Publisher field suggests the publishers already in your library, and tapping the publisher on a book page opens a page of your books from that publisher
+- **Series and collections**: from a book opened in a series or a collection, step to the previous or next book of that series or collection
+- **Book page**: "Edit" joins the ⋮ menu of the bar. Editing a book no longer overwrites a summary, publisher or cover that arrived while the form was open. A book edited from an author's page shows up to date on return
+- **Adding a book**: when the scanned book is already in the library, the app offers to scan another one. On desktop, Enter picks the suggestion selected with the arrow keys. On phones, the keyboard capitalizes title, author and publisher
+- **Covers**: the grid is built ahead of the screen and covers are decoded at their display size, for smoother scrolling. A cover replaced at the same address is refreshed everywhere
+- **Home**: on new installs, the Activity strip is off by default and can be turned back on in the settings; existing installs keep it
+- **Directory**: when city sharing is turned off, the filter on your city is cleared and the app stops looking for libraries in your city
+- **Connected libraries**: an invited library shows under its real name instead of "My Library", and a new game personal best reaches your contacts
+- **Publisher sites**: Dalva added
+- **Translations**: the "No books found" message of the cover grid is translated, and the sync age texts are fixed in Spanish and German
 
 ## 1.5.0 <small>November 26, 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.4.1...v1.5.0" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.5.0" class="changelog-link">release</a>
 
-<!-- changelog-draft: rewrite the commits below as user-facing bullets ("- **Area**: what changed for the reader"), then delete this whole comment. `make site` refuses to deploy while it is here.
-bibliogenius-app:
-  49e1bfdd update to version 1.5.0
-  b15dedae fix(library): keep the reader's place when the app comes back to the foreground
-  03808eec fix(hub): name a profile recreated by a late registration for deletion
-  aec8b100 fix(book): push the hub catalog when the privacy toggle changes
-  f2e84f51 fix(hangman): make the hint button tappable on touch screens
-  d7b09283 fix(windows): point the installer shortcuts at app.exe
-  62ebe185 fix(hub): do not follow a paired peer that shows no sign of being on the hub
-  77330c87 build(windows): ship the VC++ runtime next to the backend in the MSIX
-  7c70e21a build(windows): add a Microsoft Store MSIX package to the Windows CI
-  e06470cd fix(network): say Wi-Fi discovery is off in the nearby empty state
-  8f28a6be fix(hub): tell the truth while and after unregistering, even when a write fails
-  2a4ca22e feat(hub): unregister this device from the hub in the settings
-  9df305f3 fix(covers): load a peer's local cover from the embedded server port
-  761048d5 feat(hub): tell the core whether it may contact the hub
-  a82a3334 feat(hub): ask before registering this device on the hub
-  80925609 fix(sync): log the backend error message of a failed peer sync
-  0e765a5c feat(hub): send nothing to the hub before the user chose it
-  82225e56 fix(books): keep the cover below the book page's bar buttons
-  f81f23b9 feat(books): step to the previous or next book from the book page
-  ae25f8df fix(i18n): quote the title format in English, name the cover size setting after covers in French
-  fc35b27f fix(settings): name the size sliders for screen readers
-  18d808eb fix(covers): say "searching" to screen readers once in the Web cover dialog
-  85690422 update version
-  af8a47f0 feat(settings): pick the cover size on a slider with a live preview
-  641a269b feat(book-form): hint at the "Title: Subtitle" format under the title field
-  2ddbf212 fix(android): declare Wi-Fi and portrait screen as optional features
-bibliogenius:
-  5419a2c update to version 1.5.0
-  197fe0a fix(backup): write full backups into sandboxed save-panel destinations
-  ee12ba9 fix(loans): name the contact by full name in loans and sales
-  ac795e2 fix(hub): take a book's cover off the hub when it becomes private
-  b7fa331 fix(privacy): keep private books out of public book counts
-  ddb06d3 fix(delta): remove a book made private from peers' caches
-  1cccc56 fix(publisher-sites): send Gaïa's prefix to Actes Sud
-  6cb7946 test(hub): withdraw a registration against the real hub
-  dbd63ea fix(hub): never report a refused withdrawal as done
-  0c778fa feat(hub): withdraw the registration, silent first and deleted second
-  327dd21 test(hub): prove two unregistered devices share and lend over the LAN
-  4a30f07 fix(hub): keep a loan's cover strict and the leaderboard on the local network
-  d8e5461 feat(hub): send nothing to the hub until the app says the user agreed
-  53b1941 feat(hub-directory): restore the owner's settings on a recreated profile
-  0c91431 fix(publisher-sites): read site maps again for each book in measure --like-the-app
-  38bae03 feat(publisher-sites): measure a lookup as the app runs it
-  a4db6e5 docs(publisher-sites): name Gallimard as the site asking 10 s in measure
-  f0e289b fix(publisher-sites): search a title without its colons, read a result link's aria-label
-  c1d6449 refactor(publisher-sites): bound a fetcher's memory on its own setting
-  37f7e70 fix(publisher-sites): try each part of a title cut by a dash or a colon
--->
+- **Privacy**: nothing is sent to the BiblioGenius server without your consent. A dialog explains what is sent and why before the device registers. Until you agree, the app does not contact the server, connected libraries included
+- **Unregister**: a button in Settings > Sharing and network removes the device from the server. The app tells the truth during and after the withdrawal, even if a step fails. Exchanges and loans with your contacts on the same Wi-Fi keep working
+- **Private books**: a book made private disappears from the catalog your contacts keep, its cover is taken off the directory, and it no longer counts in the publicly shown book count
+- **Book page**: buttons step to the previous or next book. The cover no longer slides under the bar buttons
+- **Covers**: their size is set on a slider, with a live preview. Photo covers show again for your contacts on Wi-Fi
+- **Adding a book**: the Title field hints at the "Title: Subtitle" format
+- **Publisher sites**: the search tries each part of a title cut by a dash or a colon and finds more books
+- **Library**: coming back to the app keeps your place in the list instead of jumping to the top
+- **Loans and sales**: the contact is named by full name
+- **Backup**: on Mac, a full backup is written to the chosen folder
+- **Nearby**: when Wi-Fi discovery is off, the empty screen says so
+- **Android**: Wi-Fi and portrait screen are no longer required, so the app installs on more devices
+- **Windows**: the installer shortcuts open the app, and a Microsoft Store version is on its way
+- **Hangman**: the hint button responds on touch screens
+- **Accessibility**: the size sliders are named for screen readers, and the web cover search is announced only once
 
 ## 1.4.1 <small>November 19, 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.4.0...v1.4.1" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.4.1" class="changelog-link">release</a>
 

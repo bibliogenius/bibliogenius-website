@@ -348,6 +348,8 @@
 
             <nav class="changelog-nav" id="changelog-nav" aria-label="Versions">
                 <h2>Versions</h2>
+                <a href="#1-5-1">1.5.1</a>
+                <a href="#1-5-0">1.5.0</a>
                 <a href="#1-4-1">1.4.1</a>
                 <a href="#1-4-0">1.4.0</a>
                 <a href="#1-3-0">1.3.0</a>
@@ -392,6 +394,42 @@
             </nav>
 
             <article class="changelog-content">
+<h2 id="1-5-1">1.5.1 <small>1er décembre 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.5.0...v1.5.1" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.5.1" class="changelog-link">release</a></h2>
+<ul>
+<li><strong>Recherche par ISBN</strong> : toutes les sources de notices sont interrogées en même temps, et la recherche aboutit plus vite. Quand un résumé arrive après l'enregistrement du livre, il complète la fiche : le formulaire d'ajout prévient que le résumé va suivre, la fiche du livre l'affiche à son arrivée avec la possibilité d'annuler, et le lecteur d'écran l'annonce. Seuls les champs restés vides sont remplis</li>
+<li><strong>Import de liste</strong> : l'import attend toutes les sources pour chaque livre, pour ne plus perdre de champ en silence</li>
+<li><strong>Vue liste</strong> : chaque livre affiche son éditeur, son année, son nombre de pages et le début de son résumé. Les couvertures trouvées sur le web s'affichent aussi sur les cartes de la liste et du tableau de bord</li>
+<li><strong>Statut de lecture</strong> : une seule pastille, écrite en toutes lettres et lisible en mode clair comme en mode sombre, sur la liste et sur la fiche du livre. Dans l'affichage par statut, chaque section porte la pastille de son statut et le nombre de livres. Sur les couvertures, la pastille ne montre plus que l'icône</li>
+<li><strong>Filtre par statut</strong> : la pastille du filtre indique le nombre de livres (« Tous (342) »), et chaque ligne de son menu dit combien de livres elle ouvrira</li>
+<li><strong>Éditeur</strong> : le champ Éditeur propose les éditeurs déjà présents dans votre bibliothèque, et un toucher sur l'éditeur, dans la fiche d'un livre, ouvre la page de vos livres de cet éditeur</li>
+<li><strong>Séries et collections</strong> : depuis un livre ouvert dans une série ou une collection, on passe au livre précédent ou suivant de cette série ou de cette collection</li>
+<li><strong>Fiche livre</strong> : « Modifier » rejoint le menu ⋮ de la barre. Modifier un livre n'écrase plus un résumé, un éditeur ou une couverture arrivés pendant que le formulaire était ouvert. Un livre modifié depuis la page d'un auteur s'y affiche à jour au retour</li>
+<li><strong>Ajout de livre</strong> : quand le livre scanné est déjà dans la bibliothèque, l'application propose d'en scanner un autre. Sur ordinateur, Entrée choisit la suggestion sélectionnée avec les flèches. Sur téléphone, le clavier met une majuscule au titre, à l'auteur et à l'éditeur</li>
+<li><strong>Couvertures</strong> : la grille se prépare avant d'arriver à l'écran et les couvertures sont décodées à leur taille d'affichage, pour un défilement plus fluide. Une couverture remplacée à la même adresse est rafraîchie partout</li>
+<li><strong>Accueil</strong> : sur une nouvelle installation, le bandeau Activité est désactivé par défaut et se réactive dans les réglages ; les installations existantes le gardent</li>
+<li><strong>Annuaire</strong> : quand le partage de la ville est désactivé, le filtre sur votre ville est retiré et l'application ne cherche plus les bibliothèques de votre ville</li>
+<li><strong>Bibliothèques connectées</strong> : une bibliothèque invitée apparaît sous son vrai nom et non plus sous « My Library », et un nouveau record à un jeu est transmis à vos contacts</li>
+<li><strong>Sites d'éditeurs</strong> : ajout des éditions Dalva</li>
+<li><strong>Traductions</strong> : le message « Aucun livre trouvé » de la grille de couvertures est traduit, et les textes d'âge de synchronisation sont corrigés en espagnol et en allemand</li>
+</ul>
+<h2 id="1-5-0">1.5.0 <small>26 novembre 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.4.1...v1.5.0" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.5.0" class="changelog-link">release</a></h2>
+<ul>
+<li><strong>Vie privée</strong> : rien n'est envoyé au serveur BiblioGenius sans votre accord. Une fenêtre explique ce qui part et pourquoi avant toute inscription de l'appareil. Tant que vous n'avez pas accepté, l'application ne contacte pas le serveur, y compris pour les bibliothèques connectées</li>
+<li><strong>Désinscription</strong> : un bouton, dans Réglages &gt; Partage et réseau, retire l'appareil du serveur. L'application dit la vérité pendant et après le retrait, même si une étape échoue. Les échanges et les prêts avec vos contacts sur le même Wi-Fi continuent</li>
+<li><strong>Livres privés</strong> : un livre passé en privé disparaît du catalogue gardé par vos contacts, sa couverture est retirée de l'annuaire, et il n'est plus compté dans le nombre de livres affiché publiquement</li>
+<li><strong>Fiche livre</strong> : des boutons passent au livre précédent ou suivant. La couverture ne passe plus sous les boutons de la barre</li>
+<li><strong>Couvertures</strong> : leur taille se règle sur un curseur, avec un aperçu. Les couvertures photographiées s'affichent de nouveau chez vos contacts en Wi-Fi</li>
+<li><strong>Ajout de livre</strong> : le champ Titre rappelle le format « Titre : Sous-titre »</li>
+<li><strong>Sites d'éditeurs</strong> : la recherche essaie chaque partie d'un titre coupé par un tiret ou un deux-points et trouve plus de livres</li>
+<li><strong>Bibliothèque</strong> : revenir dans l'application garde votre place dans la liste au lieu de remonter en haut</li>
+<li><strong>Prêts et ventes</strong> : le contact est nommé par son nom complet</li>
+<li><strong>Sauvegarde</strong> : sur Mac, la sauvegarde complète s'écrit bien dans le dossier choisi</li>
+<li><strong>À proximité</strong> : quand la découverte en Wi-Fi est désactivée, l'écran vide le dit</li>
+<li><strong>Android</strong> : le Wi-Fi et l'écran en portrait ne sont plus exigés, l'application s'installe sur davantage d'appareils</li>
+<li><strong>Windows</strong> : les raccourcis de l'installateur ouvrent bien l'application, et une version pour le Microsoft Store se prépare</li>
+<li><strong>Pendu</strong> : le bouton d'indice répond sur écran tactile</li>
+<li><strong>Accessibilité</strong> : les curseurs de taille sont nommés pour le lecteur d'écran, et la recherche d'une couverture web n'est annoncée qu'une fois</li>
+</ul>
 <h2 id="1-4-1">1.4.1 <small>19 novembre 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.4.0...v1.4.1" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.4.1" class="changelog-link">release</a></h2>
 <ul>
 <li><strong>Couvertures</strong> : un bouton « Web », à l'ajout et à la modification d'un livre, récupère une couverture depuis une page web : collez l'adresse de la page du livre ou de l'image elle-même. L'image s'affiche d'abord en aperçu et ne remplace rien avant « Utiliser cette couverture ». « Image suivante » et « Image précédente » parcourent les autres images de la page, et une image où le livre est entouré de vide est recadrée sur le livre. Quand un site bloque les accès automatiques, l'application explique comment copier l'adresse de l'image</li>
