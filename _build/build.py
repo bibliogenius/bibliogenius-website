@@ -27,6 +27,8 @@ import shutil
 import sys
 from datetime import datetime
 
+from app_version import write_manifest as write_app_version_manifest
+
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 SITE_DIR = os.path.dirname(SCRIPT_DIR)
 TEMPLATE_DIR = os.path.join(SCRIPT_DIR, 'templates')
@@ -1820,6 +1822,11 @@ def build():
     decorate_static_pages()
 
     build_sitemap()
+
+    # The file the app reads to announce a new version (see app_version.py).
+    manifest_path = write_app_version_manifest(SITE_DIR, SCRIPT_DIR, app_version)
+    if manifest_path:
+        print(f'\n--- App version file ---\n  {os.path.relpath(manifest_path, SITE_DIR)}')
 
     print(f'\nDone! {total} pages generated.')
 
