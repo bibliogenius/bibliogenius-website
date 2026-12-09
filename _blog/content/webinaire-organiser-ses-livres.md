@@ -2,13 +2,17 @@
 title = "Webinaire du 7 décembre : de la pile à l'étagère, comment organiser ses livres ?"
 description = "Lundi 7 décembre 2026 à 19h, un webinaire d'une demi-heure : trois questions que l'on se pose en rangeant ses livres, et la réponse montrée en direct dans BiblioGenius, l'app gratuite pour ranger et prêter ses livres. Session enregistrée."
 date = 2026-11-20
-updated = 2026-11-24
+updated = 2026-12-09
 template = "blog/page.html"
 draft = false
 
 [extra]
 tags = ["webinaire", "étagères", "communauté"]
 +++
+
+**Ce webinaire a eu lieu le 7 décembre 2026 et les inscriptions sont closes.** Les réponses aux questions de la soirée sont réunies dans le billet [Comment ranger ses livres et les retrouver](https://bibliogenius.org/blog/comment-ranger-ses-livres/). L'annonce d'origine est conservée ci-dessous.
+
+---
 
 Les livres sont scannés, la bibliothèque est dans l'app. Et maintenant, on les range comment ?
 
@@ -26,20 +30,14 @@ Vous repartez avec une astuce par question, à essayer le soir même sur votre p
 
 ## Vos questions, en direct
 
-La fin de la session vous est réservée : posez vos questions dans le chat, j'y réponds à l'écran. Si une question vous trotte déjà dans la tête, vous pouvez la laisser dans le formulaire d'inscription.
+La fin de la session vous est réservée : posez vos questions dans le chat, j'y réponds à l'écran.
 
 ## En pratique
 
 - **Quand :** lundi 7 décembre 2026, 19h (heure de Paris)
 - **Durée :** une demi-heure, puis vos questions
 - **Où :** en ligne, sur Proton Meet, depuis un navigateur ; le lien de connexion vous est envoyé après l'inscription
-- **Enregistrement :** la session est enregistrée, et le replay sera ajouté à cette page
-
-## S'inscrire
-
-👉 [Je m'inscris au webinaire](https://framaforms.org/webinaire-bibliogenius-lundi-712-19h-1794204595)
-
-L'inscription sert à vous envoyer le lien de connexion, rien d'autre.
+- **Enregistrement :** la session a été enregistrée, et la rediffusion a été envoyée aux inscrits
 
 ## Pour préparer la soirée
 

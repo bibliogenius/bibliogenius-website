@@ -7,14 +7,58 @@
       <generator>Zola</generator>
       <language>fr</language>
       <atom:link href="https://bibliogenius.org/blog/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0000</lastBuildDate>
+      <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>Comment ranger ses livres et les retrouver, en cinq questions</title>
+          <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://bibliogenius.org/blog/comment-ranger-ses-livres/</link>
+          <guid>https://bibliogenius.org/blog/comment-ranger-ses-livres/</guid>
+          <description xml:base="https://bibliogenius.org/blog/comment-ranger-ses-livres/">&lt;p&gt;Pour ranger ses livres et les retrouver, il suffit de noter une fois où chacun se trouve, par thème ou par pièce, puis de garder ce classement à jour sans y passer ses soirées. BiblioGenius, l&#x27;application gratuite pour cataloguer, ranger et prêter ses livres, le fait avec des étagères : une étagère, c&#x27;est un rayon, l&#x27;endroit où vous rangez un livre.&lt;&#x2F;p&gt;
+&lt;p&gt;Voici cinq questions que l&#x27;on se pose en rangeant sa bibliothèque. Elles viennent du webinaire du 7 décembre 2026, de son programme comme des échanges de la soirée. Chaque réponse renvoie vers le guide pas à pas, avec un extrait vidéo quand il existe.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;comment-ranger-cinquante-livres-d-un-coup&quot;&gt;Comment ranger cinquante livres d&#x27;un coup ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Dans BiblioGenius, vous rangez plusieurs livres en une seule fois grâce à la carte &lt;strong&gt;« À ranger »&lt;&#x2F;strong&gt;. Elle se trouve en tête de l&#x27;onglet &lt;strong&gt;Étagères&lt;&#x2F;strong&gt; et compte les livres qui ne sont sur aucune étagère, par exemple après le scan de tout un carton.&lt;&#x2F;p&gt;
+&lt;ol&gt;
+&lt;li&gt;Touchez la carte &lt;strong&gt;« À ranger »&lt;&#x2F;strong&gt; : les livres s&#x27;ouvrent déjà en mode sélection.&lt;&#x2F;li&gt;
+&lt;li&gt;Cochez les livres voulus, ou touchez &lt;strong&gt;« Tout sélectionner »&lt;&#x2F;strong&gt;.&lt;&#x2F;li&gt;
+&lt;li&gt;Touchez &lt;strong&gt;« Ajouter à… »&lt;&#x2F;strong&gt; et choisissez l&#x27;étagère.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;p&gt;Le nombre affiché baisse à mesure que vous rangez, et la carte disparaît quand tout est rangé. Ailleurs dans la bibliothèque, un appui long sur un livre ouvre le même mode sélection.&lt;&#x2F;p&gt;
+&lt;p&gt;Un roman qui est aussi un livre d&#x27;histoire ? Il va sur les deux étagères. Dans BiblioGenius, un livre peut être sur plusieurs étagères à la fois.&lt;&#x2F;p&gt;
+&lt;p&gt;Le guide et sa vidéo de moins de deux minutes : &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;docs&#x2F;organize-shelves.html#ranger-les-livres-qui-nont-pas-detagere&quot;&gt;Ranger les livres qui n&#x27;ont pas d&#x27;étagère&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;peut-on-creer-des-etageres-dans-les-etageres&quot;&gt;Peut-on créer des étagères dans les étagères ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Oui. Dans BiblioGenius, une étagère peut contenir d&#x27;autres étagères, sur plusieurs niveaux : « Romans », puis « Policiers » dedans, puis « Scandinaves ».&lt;&#x2F;p&gt;
+&lt;p&gt;Pour créer une sous-étagère, entrez dans l&#x27;étagère, ouvrez le menu &lt;strong&gt;« … »&lt;&#x2F;strong&gt; de sa page et choisissez &lt;strong&gt;« Ajouter une sous-étagère »&lt;&#x2F;strong&gt;. C&#x27;est ainsi que « Histoire » accueille une étagère « Révolution française ».&lt;&#x2F;p&gt;
+&lt;p&gt;Pour revoir l&#x27;ensemble, le bouton &lt;strong&gt;« Organiser »&lt;&#x2F;strong&gt; de l&#x27;onglet Étagères ouvre l&#x27;écran &lt;strong&gt;« Organiser les étagères »&lt;&#x2F;strong&gt;, qui présente toutes vos étagères en arbre. Glissez une étagère sur une autre pour la ranger dedans (sur téléphone, avec un appui long). Après un déplacement ou une suppression, &lt;strong&gt;« Annuler »&lt;&#x2F;strong&gt; remet l&#x27;étagère où elle était.&lt;&#x2F;p&gt;
+&lt;p&gt;Le guide et sa vidéo d&#x27;une minute : &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;docs&#x2F;organize-shelves.html#chaque-etagere-a-sa-page&quot;&gt;Chaque étagère a sa page&lt;&#x2F;a&gt;, puis &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;docs&#x2F;organize-shelves.html#reorganiser-vos-etageres&quot;&gt;Réorganiser vos étagères&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;comment-ranger-par-piece-pour-retrouver-un-livre-chez-soi&quot;&gt;Comment ranger par pièce pour retrouver un livre chez soi ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Créez une étagère par pièce, « Salon » ou « Chambre », puis, si vous voulez être précis, une sous-étagère par meuble : « Salon », puis « Bibliothèque du haut » dedans. Gardez à côté vos étagères par thème : un livre d&#x27;histoire peut être à la fois sur « Histoire » et sur « Salon ».&lt;&#x2F;p&gt;
+&lt;p&gt;Le jour où vous cherchez un livre, cherchez-le par son titre dans votre bibliothèque et ouvrez sa fiche. Ses étagères s&#x27;affichent en haut, en pastilles. Touchez une pastille pour voir tout ce qui est rangé au même endroit.&lt;&#x2F;p&gt;
+&lt;p&gt;Une précision utile : l&#x27;application ne voit pas un livre changer de place. Quand vous le déplacez chez vous, déplacez-le aussi dans l&#x27;application. Ce classement convient très bien aux livres qui restent en place, moins à ceux qui circulent sans cesse, comme la pile de chevet.&lt;&#x2F;p&gt;
+&lt;p&gt;Le guide : &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;docs&#x2F;organize-shelves.html#ranger-par-piece-pour-retrouver-un-livre-chez-soi&quot;&gt;Ranger par pièce pour retrouver un livre chez soi&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;comment-retrouver-les-livres-que-l-on-n-a-pas-encore-lus&quot;&gt;Comment retrouver les livres que l&#x27;on n&#x27;a pas encore lus ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Dans BiblioGenius, chaque livre porte un statut de lecture : &lt;strong&gt;À lire&lt;&#x2F;strong&gt;, &lt;strong&gt;En cours&lt;&#x2F;strong&gt;, &lt;strong&gt;Lu&lt;&#x2F;strong&gt; ou &lt;strong&gt;Abandonné&lt;&#x2F;strong&gt;. Les livres au statut « À lire » forment votre pile à lire.&lt;&#x2F;p&gt;
+&lt;p&gt;Sur le tableau de bord (onglet « Aperçu » sur téléphone), la section &lt;strong&gt;À lire&lt;&#x2F;strong&gt; affiche le nombre de livres qui vous attendent, et &lt;strong&gt;« Voir toute la pile à lire »&lt;&#x2F;strong&gt; l&#x27;ouvre en entier. Quand vous en commencez un, touchez &lt;strong&gt;« Commencer la lecture »&lt;&#x2F;strong&gt; sur sa fiche : le livre passe en « En cours » et quitte la pile tout seul.&lt;&#x2F;p&gt;
+&lt;p&gt;Le guide : &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;docs&#x2F;reading-progress.html#votre-pile-a-lire-enfin-comptee&quot;&gt;Votre pile à lire, enfin comptée&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;etagere-ou-collection-laquelle-choisir&quot;&gt;Étagère ou collection : laquelle choisir ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Une étagère, c&#x27;est un rayon. Une collection, c&#x27;est une liste.&lt;&#x2F;p&gt;
+&lt;p&gt;L&#x27;étagère dit où un livre est rangé : par thème, par genre, par pièce. La collection regroupe des livres qui vont ensemble : une saga, un thème, un défi lecture, une sélection à passer à quelqu&#x27;un. Une collection peut aussi être marquée comme série : ses tomes s&#x27;affichent alors dans l&#x27;ordre.&lt;&#x2F;p&gt;
+&lt;p&gt;Le guide et sa vidéo de moins d&#x27;une minute : &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;docs&#x2F;collections.html&quot;&gt;Comment utiliser les Collections&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;par-ou-commencer&quot;&gt;Par où commencer ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Commencez par la carte « À ranger », pour donner une étagère à chaque livre déjà scanné. S&#x27;il vous reste des livres à ajouter, le guide &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;docs&#x2F;add-book.html#scanner-un-code-barres&quot;&gt;Scanner un code-barres&lt;&#x2F;a&gt; montre le geste.&lt;&#x2F;p&gt;
+&lt;p&gt;Vous n&#x27;avez pas encore l&#x27;application ? BiblioGenius est gratuite, sur téléphone et sur ordinateur : &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;#tester&quot;&gt;télécharger BiblioGenius&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;Une étagère bien rangée, c&#x27;est un livre que l&#x27;on retrouve.&lt;&#x2F;p&gt;
+</description>
+      </item>
       <item>
           <title>Webinaire du 7 décembre : de la pile à l&#x27;étagère, comment organiser ses livres ?</title>
           <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
           <author>Unknown</author>
           <link>https://bibliogenius.org/blog/webinaire-organiser-ses-livres/</link>
           <guid>https://bibliogenius.org/blog/webinaire-organiser-ses-livres/</guid>
-          <description xml:base="https://bibliogenius.org/blog/webinaire-organiser-ses-livres/">&lt;p&gt;Les livres sont scannés, la bibliothèque est dans l&#x27;app. Et maintenant, on les range comment ?&lt;&#x2F;p&gt;
+          <description xml:base="https://bibliogenius.org/blog/webinaire-organiser-ses-livres/">&lt;p&gt;&lt;strong&gt;Ce webinaire a eu lieu le 7 décembre 2026 et les inscriptions sont closes.&lt;&#x2F;strong&gt; Les réponses aux questions de la soirée sont réunies dans le billet &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;blog&#x2F;comment-ranger-ses-livres&#x2F;&quot;&gt;Comment ranger ses livres et les retrouver&lt;&#x2F;a&gt;. L&#x27;annonce d&#x27;origine est conservée ci-dessous.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;p&gt;Les livres sont scannés, la bibliothèque est dans l&#x27;app. Et maintenant, on les range comment ?&lt;&#x2F;p&gt;
 &lt;p&gt;C&#x27;est le sujet du prochain webinaire BiblioGenius : &lt;strong&gt;lundi 7 décembre 2026 à 19h&lt;&#x2F;strong&gt; (heure de Paris), en ligne, pendant une demi-heure, puis vos questions. Le 12 octobre, nous avions vu comment ajouter ses livres. Cette fois, ils sont là, et il s&#x27;agit de s&#x27;y retrouver.&lt;&#x2F;p&gt;
 &lt;h2 id=&quot;trois-questions-trois-reponses-a-l-ecran&quot;&gt;Trois questions, trois réponses à l&#x27;écran&lt;&#x2F;h2&gt;
 &lt;p&gt;Pas de tour des menus. Chaque séquence part d&#x27;une question que vous vous posez en rangeant vos livres, et la réponse est montrée en direct dans l&#x27;app.&lt;&#x2F;p&gt;
@@ -25,17 +69,14 @@
 &lt;&#x2F;ul&gt;
 &lt;p&gt;Vous repartez avec une astuce par question, à essayer le soir même sur votre propre bibliothèque. La soirée se termine par un aperçu de ce qui se prépare pour la suite.&lt;&#x2F;p&gt;
 &lt;h2 id=&quot;vos-questions-en-direct&quot;&gt;Vos questions, en direct&lt;&#x2F;h2&gt;
-&lt;p&gt;La fin de la session vous est réservée : posez vos questions dans le chat, j&#x27;y réponds à l&#x27;écran. Si une question vous trotte déjà dans la tête, vous pouvez la laisser dans le formulaire d&#x27;inscription.&lt;&#x2F;p&gt;
+&lt;p&gt;La fin de la session vous est réservée : posez vos questions dans le chat, j&#x27;y réponds à l&#x27;écran.&lt;&#x2F;p&gt;
 &lt;h2 id=&quot;en-pratique&quot;&gt;En pratique&lt;&#x2F;h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Quand :&lt;&#x2F;strong&gt; lundi 7 décembre 2026, 19h (heure de Paris)&lt;&#x2F;li&gt;
 &lt;li&gt;&lt;strong&gt;Durée :&lt;&#x2F;strong&gt; une demi-heure, puis vos questions&lt;&#x2F;li&gt;
 &lt;li&gt;&lt;strong&gt;Où :&lt;&#x2F;strong&gt; en ligne, sur Proton Meet, depuis un navigateur ; le lien de connexion vous est envoyé après l&#x27;inscription&lt;&#x2F;li&gt;
-&lt;li&gt;&lt;strong&gt;Enregistrement :&lt;&#x2F;strong&gt; la session est enregistrée, et le replay sera ajouté à cette page&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Enregistrement :&lt;&#x2F;strong&gt; la session a été enregistrée, et la rediffusion a été envoyée aux inscrits&lt;&#x2F;li&gt;
 &lt;&#x2F;ul&gt;
-&lt;h2 id=&quot;s-inscrire&quot;&gt;S&#x27;inscrire&lt;&#x2F;h2&gt;
-&lt;p&gt;👉 &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;framaforms.org&#x2F;webinaire-bibliogenius-lundi-712-19h-1794204595&quot;&gt;Je m&#x27;inscris au webinaire&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
-&lt;p&gt;L&#x27;inscription sert à vous envoyer le lien de connexion, rien d&#x27;autre.&lt;&#x2F;p&gt;
 &lt;h2 id=&quot;pour-preparer-la-soiree&quot;&gt;Pour préparer la soirée&lt;&#x2F;h2&gt;
 &lt;p&gt;Vous n&#x27;avez pas encore l&#x27;app ? Elle est gratuite, sur téléphone et ordinateur : &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;#tester&quot;&gt;télécharger BiblioGenius&lt;&#x2F;a&gt;. Scannez quelques livres avant le 7, vous suivrez les gestes sur votre propre bibliothèque.&lt;&#x2F;p&gt;
 &lt;p&gt;Et pour prendre de l&#x27;avance, le guide &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;docs&#x2F;organize-shelves.html&quot;&gt;Organiser ses étagères&lt;&#x2F;a&gt; reprend les bases pas à pas.&lt;&#x2F;p&gt;

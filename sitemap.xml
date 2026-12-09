@@ -442,17 +442,17 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/blog/en/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://bibliogenius.org/blog/es/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://bibliogenius.org/blog/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -483,6 +483,11 @@
   <url>
     <loc>https://bibliogenius.org/blog/bibliotheque-partout/</loc>
     <lastmod>2026-07-06</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bibliogenius.org/blog/comment-ranger-ses-livres/</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -562,7 +567,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/blog/webinaire-organiser-ses-livres/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
