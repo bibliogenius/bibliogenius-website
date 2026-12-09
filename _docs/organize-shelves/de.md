@@ -57,7 +57,7 @@ Nichts ist sofort endgültig: Nach einem Verschieben oder Löschen bringt **„R
 
 ## Die Reihenfolge der Bücher in einem Regal
 
-Auf der Seite eines Regals ändert **„Regal neu ordnen“** die Reihenfolge der Bücher per Ziehen und Ablegen oder sortiert sie mit A-Z nach Autor. Einmal gespeichert, gilt diese Reihenfolge für das Regal: Sie bleibt, wenn Sie es verlassen und wieder öffnen, und das Bearbeiten eines Buches hebt sie nicht auf. Ein Buch hat nur eine Position: Steht es in zwei Regalen, verschiebt das Neuordnen des einen es auch im anderen.
+Auf der Seite eines Regals ändert **„Regal neu ordnen“** die Reihenfolge der Bücher per Ziehen und Ablegen oder sortiert sie mit A-Z nach Autor. Einmal gespeichert, gilt diese Reihenfolge für das Regal: Sie bleibt, wenn Sie es verlassen und wieder öffnen, und das Bearbeiten eines Buches hebt sie nicht auf. Die Reihenfolge wird am Buch gespeichert, nicht am Regal: Steht ein Buch in zwei Regalen, kann das Verschieben im einen auch seinen Platz im anderen ändern.
 
 ## Die vorgeschlagenen Genres
 

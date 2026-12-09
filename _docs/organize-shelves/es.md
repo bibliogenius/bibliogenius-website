@@ -57,7 +57,7 @@ Nada es definitivo en el momento: tras un movimiento o una eliminación, **«Des
 
 ## El orden de los libros en una estantería
 
-En la página de una estantería, **«Reordenar estantería»** cambia el orden de los libros arrastrándolos, o los ordena por autor con A-Z. Una vez guardado, ese orden es el de la estantería: se mantiene cuando sales y vuelves a abrirla, y editar un libro no lo deshace. Un libro tiene una sola posición: si está en dos estanterías, reordenar una lo mueve también en la otra.
+En la página de una estantería, **«Reordenar estantería»** cambia el orden de los libros arrastrándolos, o los ordena por autor con A-Z. Una vez guardado, ese orden es el de la estantería: se mantiene cuando sales y vuelves a abrirla, y editar un libro no lo deshace. El orden se guarda en el libro, no en la estantería: si un libro está en dos estanterías, moverlo en una también puede cambiar su lugar en la otra.
 
 ## Los géneros sugeridos
 
