@@ -12,6 +12,10 @@ requirements.txt
 # Excluded so the site's --delete rsync never wipes them.
 downloads/
 
+# Tutorial videos: not tracked in git, so a checkout without them would
+# make the --delete rsync wipe them from the server. Uploaded out-of-band.
+media/tutorials/*.mp4
+
 # GitHub Pages markers (unused on Caddy)
 .nojekyll
 CNAME

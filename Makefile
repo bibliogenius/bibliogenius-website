@@ -7,12 +7,13 @@
 #   make serve          Start a local dev server (PORT=8000 by default)
 #   make clean          Remove generated language subdirectories
 #   make deploy         Build + rsync to VPS (vitrine + blog)
+#   make deploy-videos  Upload the tutorial videos (left out of `make deploy`)
 
 PORT ?= 8000
 DEPLOY_HOST ?= hub-vps
 DEPLOY_PATH ?= /var/www/bibliogenius.org/
 
-.PHONY: build site blog clean serve new deploy
+.PHONY: build site blog clean serve new deploy deploy-videos
 
 build: site blog
 
@@ -68,3 +69,10 @@ deploy: build
 		--exclude-from=.deployignore \
 		./ $(DEPLOY_HOST):$(DEPLOY_PATH)
 	@echo "Done → https://bibliogenius.org"
+
+# The mp4 files are neither tracked in git nor sent by `deploy`
+# (see .deployignore). No --delete: a checkout that lacks a video must not
+# remove it from the server.
+deploy-videos:
+	@echo "Uploading tutorial videos to $(DEPLOY_HOST):$(DEPLOY_PATH)media/tutorials/"
+	rsync -avz media/tutorials/*.mp4 $(DEPLOY_HOST):$(DEPLOY_PATH)media/tutorials/
