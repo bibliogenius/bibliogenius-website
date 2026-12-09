@@ -27,9 +27,9 @@ Ihre laufenden Ausleihen finden Sie im Bereich "Anfragen". Sie können ein Buch 
 
 Auch ein Buch, das Sie aus der Bibliothek oder von jemandem aus Ihrem Umfeld geliehen haben, lässt sich erfassen. Wenn Sie es gescannt haben, wurde es als Ihr eigenes Buch hinzugefügt:
 
-1. Öffnen Sie seine Seite, tippen Sie auf **"Bearbeiten"**, entfernen Sie das Häkchen bei **"Ich besitze dieses Buch"** und speichern Sie
-2. Tippen Sie auf der Buchseite auf **"Dieses Buch beschaffen"**, dann auf **"Ich habe es ausgeliehen"**
-3. Wählen Sie, wer es Ihnen geliehen hat: Ihre Bibliothek, wenn Sie sie in den Einstellungen angegeben haben (**"Buchhandlungen und Bibliotheken"**), einen Kontakt oder einen neuen Kontakt
+1. Öffnen Sie seine Seite, tippen Sie auf **„Bearbeiten“**, entfernen Sie das Häkchen bei **„Ich besitze dieses Buch“** und speichern Sie
+2. Tippen Sie auf der Buchseite auf **„Dieses Buch beschaffen“**, dann auf **„Ich habe es ausgeliehen“**
+3. Wählen Sie, wer es Ihnen geliehen hat: Ihre Bibliothek, wenn Sie sie in den Einstellungen angegeben haben (**„Buchhandlungen und Bibliotheken“**), einen Kontakt oder einen neuen Kontakt
 4. Geben Sie auf Wunsch ein Rückgabedatum an
 
-Wenn Sie es zurückgeben, tippen Sie auf seiner Seite auf **"Buch zurückgeben"**.
+Wenn Sie es zurückgeben, tippen Sie auf seiner Seite auf **„Buch zurückgeben“**.

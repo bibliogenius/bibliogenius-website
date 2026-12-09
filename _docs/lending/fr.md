@@ -27,9 +27,9 @@ Vos prêts en cours sont visibles depuis la section "Demandes". Vous pouvez marq
 
 Un livre emprunté à la médiathèque ou à un proche s'enregistre aussi. Si vous l'avez scanné, il a été ajouté comme un livre que vous possédez :
 
-1. Ouvrez sa fiche, touchez **"Modifier"**, décochez **"Je possède ce livre"** et enregistrez
-2. Sur la fiche, touchez **"Se procurer ce livre"**, puis **"Je l'ai emprunté"**
-3. Choisissez qui vous l'a prêté : votre médiathèque si vous l'avez renseignée dans les Paramètres (**"Librairies et médiathèques"**), un contact, ou un nouveau contact
+1. Ouvrez sa fiche, touchez **« Modifier »**, décochez **« Je possède ce livre »** et enregistrez
+2. Sur la fiche, touchez **« Se procurer ce livre »**, puis **« Je l'ai emprunté »**
+3. Choisissez qui vous l'a prêté : votre médiathèque si vous l'avez renseignée dans les Paramètres (**« Librairies et médiathèques »**), un contact, ou un nouveau contact
 4. Indiquez une date de retour si vous le souhaitez
 
-Quand vous le rendez, touchez **"Rendre ce livre"** sur sa fiche.
+Quand vous le rendez, touchez **« Rendre ce livre »** sur sa fiche.
