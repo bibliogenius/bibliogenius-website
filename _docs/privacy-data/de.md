@@ -37,7 +37,7 @@ Exodus Privacy untersucht Tracker und Berechtigungen von Android-Apps. Der Beric
 
 ## Bestimmen, was andere sehen
 
-Aktivieren Sie "Private Bücher" in den Einstellungen, um bei jedem Buch die Option Privat freizuschalten: Ein privates Buch bleibt in Ihrer Bibliothek, taucht aber nie bei anderen auf, weder in Ihrem öffentlichen Profil noch in den Suchen im Netzwerk.
+Jedes Buch hat die Option "Privates Buch": Ein privates Buch bleibt in Ihrer Bibliothek, taucht aber nie bei anderen auf, weder in Ihrem öffentlichen Profil noch in den Suchen im Netzwerk. Die Option wird standardmäßig angeboten; wenn Sie sie nicht sehen, aktivieren Sie "Private Bücher" in den Einstellungen.
 
 Um es zu prüfen statt zu glauben, öffnen Sie **„Was andere Bibliotheken sehen“**: Diese Liste ist genau die Antwort, die Ihr Gerät einer Bibliothek schickt, die Ihren Katalog durchsieht, erzeugt vom selben Code, ohne kosmetische Neuberechnung.
 

@@ -37,7 +37,7 @@ Exodus Privacy analyses the trackers and permissions of Android apps. Its report
 
 ## Choosing what others see
 
-Enable "Private books" in the settings to unlock the Private option on each book: a private book stays in your library but never shows up to others, neither on your public profile nor in network searches.
+Each book has a "Private book" option: a private book stays in your library but never shows up to others, neither on your public profile nor in network searches. The option is offered by default; if you do not see it, enable "Private books" in the settings.
 
 To check rather than trust, open **"What other libraries see"**: this list is the exact answer your device sends to a library browsing your catalogue, produced by the same code, with no cosmetic recomputation.
 

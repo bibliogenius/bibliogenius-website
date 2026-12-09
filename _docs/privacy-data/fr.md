@@ -37,7 +37,7 @@ Exodus Privacy analyse les pisteurs et les permissions des applications Android.
 
 ## Choisir ce que les autres voient
 
-Activez « Livres privés » dans les Paramètres pour débloquer l'option Privé sur chaque livre : un livre privé reste dans votre bibliothèque mais n'apparaît jamais aux autres, ni sur votre profil public, ni dans les recherches du réseau.
+Chaque livre a une option « Livre privé » : un livre privé reste dans votre bibliothèque mais n'apparaît jamais aux autres, ni sur votre profil public, ni dans les recherches du réseau. L'option est proposée par défaut ; si vous ne la voyez pas, activez « Livres privés » dans les Paramètres.
 
 Pour vérifier plutôt que croire, ouvrez **« Ce que voient les autres bibliothèques »** : cette liste est la réponse exacte que votre appareil envoie à une bibliothèque qui consulte votre catalogue, produite par le même code, sans recalcul de façade.
 

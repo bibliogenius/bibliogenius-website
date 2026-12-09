@@ -37,7 +37,7 @@ Exodus Privacy analiza los rastreadores y los permisos de las aplicaciones Andro
 
 ## Elegir lo que ven los demás
 
-Activa "Libros privados" en la configuración para desbloquear la opción Privado en cada libro: un libro privado se queda en tu biblioteca pero nunca aparece ante los demás, ni en tu perfil público ni en las búsquedas de la red.
+Cada libro tiene una opción "Libro privado": un libro privado se queda en tu biblioteca pero nunca aparece ante los demás, ni en tu perfil público ni en las búsquedas de la red. La opción se ofrece por defecto; si no la ves, activa "Libros privados" en la configuración.
 
 Para comprobarlo en vez de fiarte, abre **«Lo que ven las otras bibliotecas»**: esa lista es la respuesta exacta que tu dispositivo envía a una biblioteca que consulta tu catálogo, producida por el mismo código, sin ningún recálculo de fachada.
 
