@@ -126,7 +126,41 @@
                 },
                 "publisher": {
                     "@id": "https://bibliogenius.org/#organization"
-                }
+                },
+                "video": [
+                    {
+                        "@id": "https://bibliogenius.org/docs/organize-shelves.html#video-add-sub-shelf"
+                    },
+                    {
+                        "@id": "https://bibliogenius.org/docs/organize-shelves.html#video-bulk-shelving"
+                    }
+                ]
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/docs/organize-shelves.html#video-add-sub-shelf",
+                "name": "Créer une sous-étagère",
+                "description": "Extrait du webinaire du 7 décembre 2026, tourné avec la version 1.5.1 de l'application.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/add-sub-shelf.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/add-sub-shelf.fr.mp4",
+                "uploadDate": "2026-12-07",
+                "duration": "PT64S",
+                "inLanguage": "fr",
+                "softwareVersion": "1.5.1",
+                "transcript": "Ici, là, j'ai donc un sous-menu un petit peu caché à côté du titre de l'étagère, donc là, Histoire. Je vais pouvoir ajouter une sous-étagère dans le menu. Tac, par exemple, je vais mettre Révolution Française. Tac. Là, on voit qu'il y a une sous-étagère vide qui est apparue. Et donc, là, je vais sélectionner mes trois livres qui parlent de la Révolution Française. Et je vais cliquer sur « Ajouter à… ». Et ici, voilà, j'ai bien mes trois livres dans la sous-étagère Révolution Française. Donc ça, c'est plutôt pratique aussi, de"
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/docs/organize-shelves.html#video-bulk-shelving",
+                "name": "Ranger beaucoup de livres d'un coup",
+                "description": "Extrait du webinaire du 7 décembre 2026, tourné avec la version 1.5.1 de l'application.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/bulk-shelving.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/bulk-shelving.fr.mp4",
+                "uploadDate": "2026-12-07",
+                "duration": "PT107S",
+                "inLanguage": "fr",
+                "softwareVersion": "1.5.1",
+                "transcript": "Et ce que je voulais vous montrer, c'était donc comment ranger rapidement beaucoup de livres, parce que ça peut être très fastidieux de, voilà, d'ajouter, de classer un livre un par un. Et il y a une manière très efficace de, donc de catégoriser en masse ses livres. C'est donc en passant ici par le petit bandeau « À ranger » en haut de l'accueil des étagères. Et là, par exemple, je vais pouvoir sélectionner plusieurs livres et les associer à une étagère. Ici, en passant par le bouton « Ajouter à… ». Si je pars de l'accueil des bibliothèques, par exemple, et que je cherche tous mes livres de sociologie. Là, en appuyant ici sur Bureau avec mon clic gauche, ou sinon en appuyant avec le doigt sur Mobile, ici, je vais pouvoir activer la sélection en masse. Là, soit je les sélectionne un par un, soit en haut, j'ai mon petit carré « Tout sélectionner », ma petite icône. Tac, je sélectionne tout, je clique sur « Ajouter à… ». Là, je vais aller ajouter l'étagère qui m'intéresse. Là, Rechercher. Je sélectionne Sociologie. Terminé. Ajouter. Voilà. Bon, ça fait beaucoup d'opérations en peu de temps. On pourra éventuellement simplifier la chose, mais voilà, c'est quand même assez efficace. Et ensuite, quand je vais aller dans mes étagères, hop, dans Sociologie, je retrouve tous mes livres."
             }
         ]
     }
@@ -438,6 +472,43 @@
             text-align: center;
         }
 
+        /* Tutorial video: portrait footage of the phone screen, kept narrow
+           so it never outgrows the reading column. */
+        .doc-content .doc-video {
+            margin: 1.75rem 0 2.25rem;
+            padding: clamp(0.75rem, 3vw, 1.5rem);
+            border-radius: 1rem;
+            background: #f1f5f9;
+        }
+
+        .doc-video video {
+            display: block;
+            width: 100%;
+            max-width: 20rem;
+            height: auto;
+            margin: 0 auto;
+            border: 1px solid #dbe1ea;
+            border-radius: 0.5rem;
+            background: #0f172a;
+        }
+
+        .doc-video figcaption {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .doc-video-transcript {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .doc-video-transcript summary {
+            cursor: pointer;
+            font-weight: 600;
+        }
+
         /* Convention for a paragraph holding two captures, same idea as the
            home page showcase: the FIRST image is the phone capture, the
            SECOND is the wide desktop capture. Below 700px only the phone
@@ -688,10 +759,26 @@
 <h2 id="chaque-etagere-a-sa-page">Chaque étagère a sa page</h2>
 <p>Touchez une carte pour entrer dans l'étagère. Sa page montre d'abord ses sous-étagères, en petites cartes, puis les livres <strong>« Rangés ici »</strong>.</p>
 <p>Le menu <strong>« … »</strong> de la page regroupe ce qui concerne cette étagère : <strong>Renommer</strong>, <strong>Ajouter une sous-étagère</strong>, <strong>Déplacer vers…</strong> et <strong>Supprimer</strong>. Une étagère peut contenir d'autres étagères, sur plusieurs niveaux : « Romans », puis « Policiers » dedans, puis « Scandinaves ».</p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1078" poster="../media/tutorials/add-sub-shelf.jpg" aria-label="Créer une sous-étagère">
+<source src="../media/tutorials/add-sub-shelf.fr.mp4" type="video/mp4">
+<track kind="captions" src="../media/tutorials/add-sub-shelf.fr.vtt" srclang="fr" label="Français">
+</video>
+<figcaption><strong>Créer une sous-étagère.</strong> Extrait du webinaire du 7 décembre 2026, tourné avec la version 1.5.1 de l&#x27;application.</figcaption>
+<details class="doc-video-transcript"><summary>Lire la transcription</summary><p>Ici, là, j&#x27;ai donc un sous-menu un petit peu caché à côté du titre de l&#x27;étagère, donc là, Histoire. Je vais pouvoir ajouter une sous-étagère dans le menu. Tac, par exemple, je vais mettre Révolution Française. Tac. Là, on voit qu&#x27;il y a une sous-étagère vide qui est apparue. Et donc, là, je vais sélectionner mes trois livres qui parlent de la Révolution Française. Et je vais cliquer sur « Ajouter à… ». Et ici, voilà, j&#x27;ai bien mes trois livres dans la sous-étagère Révolution Française. Donc ça, c&#x27;est plutôt pratique aussi, de</p></details>
+</figure>
 <h2 id="ranger-les-livres-qui-nont-pas-detagere">Ranger les livres qui n'ont pas d'étagère</h2>
 <p>En tête de l'onglet, la carte <strong>« À ranger »</strong> compte les livres qui ne sont sur aucune étagère, par exemple après un scan de tout un carton. Touchez-la : ces livres s'ouvrent déjà en mode sélection. Cochez-les, ou <strong>« Tout sélectionner »</strong>, puis <strong>« Ajouter à… »</strong> et choisissez l'étagère. Le nombre baisse à mesure que vous rangez.</p>
 <p>La carte disparaît quand tout est rangé. Vous pouvez aussi la masquer : elle revient quand de nouveaux livres sont à ranger.</p>
 <p>Le même mode sélection marche partout dans la bibliothèque : un appui long sur un livre l'ouvre. Cochez <strong>« Retirer de »</strong> l'étagère d'origine, et le bouton devient <strong>« Déplacer »</strong>.</p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1078" poster="../media/tutorials/bulk-shelving.jpg" aria-label="Ranger beaucoup de livres d&#x27;un coup">
+<source src="../media/tutorials/bulk-shelving.fr.mp4" type="video/mp4">
+<track kind="captions" src="../media/tutorials/bulk-shelving.fr.vtt" srclang="fr" label="Français">
+</video>
+<figcaption><strong>Ranger beaucoup de livres d&#x27;un coup.</strong> Extrait du webinaire du 7 décembre 2026, tourné avec la version 1.5.1 de l&#x27;application.</figcaption>
+<details class="doc-video-transcript"><summary>Lire la transcription</summary><p>Et ce que je voulais vous montrer, c&#x27;était donc comment ranger rapidement beaucoup de livres, parce que ça peut être très fastidieux de, voilà, d&#x27;ajouter, de classer un livre un par un. Et il y a une manière très efficace de, donc de catégoriser en masse ses livres. C&#x27;est donc en passant ici par le petit bandeau « À ranger » en haut de l&#x27;accueil des étagères. Et là, par exemple, je vais pouvoir sélectionner plusieurs livres et les associer à une étagère. Ici, en passant par le bouton « Ajouter à… ». Si je pars de l&#x27;accueil des bibliothèques, par exemple, et que je cherche tous mes livres de sociologie. Là, en appuyant ici sur Bureau avec mon clic gauche, ou sinon en appuyant avec le doigt sur Mobile, ici, je vais pouvoir activer la sélection en masse. Là, soit je les sélectionne un par un, soit en haut, j&#x27;ai mon petit carré « Tout sélectionner », ma petite icône. Tac, je sélectionne tout, je clique sur « Ajouter à… ». Là, je vais aller ajouter l&#x27;étagère qui m&#x27;intéresse. Là, Rechercher. Je sélectionne Sociologie. Terminé. Ajouter. Voilà. Bon, ça fait beaucoup d&#x27;opérations en peu de temps. On pourra éventuellement simplifier la chose, mais voilà, c&#x27;est quand même assez efficace. Et ensuite, quand je vais aller dans mes étagères, hop, dans Sociologie, je retrouve tous mes livres.</p></details>
+</figure>
 <h2 id="attribuer-des-livres-aux-etageres">Attribuer des livres aux étagères</h2>
 <p>Depuis la fiche d'un livre, en modification, le champ des étagères ouvre <strong>« Choisir les étagères »</strong> : plusieurs sont possibles, et les étagères utilisées récemment sont proposées en premier. Tapez un nom pour chercher une étagère, ou pour la créer sur place, au premier niveau ou dans une autre étagère.</p>
 <h2 id="reorganiser-vos-etageres">Réorganiser vos étagères</h2>

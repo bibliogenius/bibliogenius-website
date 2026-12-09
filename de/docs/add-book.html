@@ -126,7 +126,57 @@
                 },
                 "publisher": {
                     "@id": "https://bibliogenius.org/#organization"
-                }
+                },
+                "video": [
+                    {
+                        "@id": "https://bibliogenius.org/de/docs/add-book.html#video-scan-first-book"
+                    },
+                    {
+                        "@id": "https://bibliogenius.org/de/docs/add-book.html#video-batch-scan"
+                    },
+                    {
+                        "@id": "https://bibliogenius.org/de/docs/add-book.html#video-add-book-manually"
+                    }
+                ]
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/de/docs/add-book.html#video-scan-first-book",
+                "name": "Das erste Buch scannen",
+                "description": "Ausschnitt aus dem Webinar vom 12. Oktober 2026, aufgenommen mit Version 1.2.2 der App. Originalton auf Französisch, mit deutschen Untertiteln.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/scan-first-book.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/scan-first-book.fr.mp4",
+                "uploadDate": "2026-10-12",
+                "duration": "PT58S",
+                "inLanguage": "fr",
+                "softwareVersion": "1.2.2",
+                "transcript": "Hier können wir unser erstes Buch scannen. Sobald Bücher da sind, genügt ein Klick auf die Abkürzung mit dem Barcode-Symbol. Ich klicke darauf. Dann nehme ich irgendein Buch zur Hand. Achtung… und fertig. Die Angaben zu meinem Buch erscheinen in einem Formular, das ich ändern kann. Es gibt verschiedene Möglichkeiten, das gescannte Buch einzuordnen. Hier ist es ein Roman, also ordne ich es als Roman ein. Auf die Einzelheiten gehe ich vorerst nicht ein. Ich speichere den Eintrag. Danach erscheint er in meinem Katalog."
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/de/docs/add-book.html#video-batch-scan",
+                "name": "Mehrere Bücher nacheinander scannen",
+                "description": "Ausschnitt aus dem Webinar vom 12. Oktober 2026, aufgenommen mit Version 1.2.2 der App. Originalton auf Französisch, mit deutschen Untertiteln.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/batch-scan.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/batch-scan.fr.mp4",
+                "uploadDate": "2026-10-12",
+                "duration": "PT34S",
+                "inLanguage": "fr",
+                "softwareVersion": "1.2.2",
+                "transcript": "Oben sehen Sie ein Symbol mit Blitz: das sind Abkürzungen, also Aktionen, die man in der App ausführen kann. Dazu gehört der Stapel-Scan („Scan en série“): Die Scans folgen direkt aufeinander. Ich habe einige Bücher zur Hand. Jetzt sollte ein Buch erscheinen. Man kann die Daten vor dem Speichern prüfen oder direkt speichern und das nächste Buch scannen."
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/de/docs/add-book.html#video-add-book-manually",
+                "name": "Ein Buch von Hand hinzufügen",
+                "description": "Ausschnitt aus dem Webinar vom 12. Oktober 2026, aufgenommen mit Version 1.2.2 der App. Originalton auf Französisch, mit deutschen Untertiteln.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/add-book-manually.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/add-book-manually.fr.mp4",
+                "uploadDate": "2026-10-12",
+                "duration": "PT98S",
+                "inLanguage": "fr",
+                "softwareVersion": "1.2.2",
+                "transcript": "Noch ein lehrreiches Beispiel: ein Buch von Hand in die App eintragen. Hier hat die Buchhandlung Gibert Joseph einen eigenen Barcode aufgeklebt. Beim Scannen kommt die Meldung, dass der Barcode ungültig ist. Was tun? Ich füge das Buch von Hand hinzu. Entweder hier über die Abkürzung oder direkt auf der Startseite meiner Bibliothek, über das Plus-Symbol. Jetzt suche ich das Buch. Ich habe absichtlich einen Tippfehler gemacht: Auch wenn die Eingabe nicht perfekt ist, kommen normalerweise Treffer. Der Vorführeffekt, natürlich… Ah, da ist es. Dann kann ich aus mehreren Ergebnissen wählen. Ich nehme als Beispiel das erste. Und ich speichere. Das Titelbild ist nicht besonders gut. Ich schaue, ob mir ein anderes vorgeschlagen wird. Ich nehme dieses hier."
             }
         ]
     }
@@ -438,6 +488,43 @@
             text-align: center;
         }
 
+        /* Tutorial video: portrait footage of the phone screen, kept narrow
+           so it never outgrows the reading column. */
+        .doc-content .doc-video {
+            margin: 1.75rem 0 2.25rem;
+            padding: clamp(0.75rem, 3vw, 1.5rem);
+            border-radius: 1rem;
+            background: #f1f5f9;
+        }
+
+        .doc-video video {
+            display: block;
+            width: 100%;
+            max-width: 20rem;
+            height: auto;
+            margin: 0 auto;
+            border: 1px solid #dbe1ea;
+            border-radius: 0.5rem;
+            background: #0f172a;
+        }
+
+        .doc-video figcaption {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .doc-video-transcript {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .doc-video-transcript summary {
+            cursor: pointer;
+            font-weight: 600;
+        }
+
         /* Convention for a paragraph holding two captures, same idea as the
            home page showcase: the FIRST image is the phone capture, the
            SECOND is the wide desktop capture. Below 700px only the phone
@@ -683,6 +770,22 @@
 <h2 id="einen-barcode-scannen">Einen Barcode scannen</h2>
 <p>Öffnen Sie die App, tippen Sie unten rechts auf "+" und wählen Sie "Scannen".</p>
 <p>Richten Sie die Kamera auf den Barcode des Buches. BiblioGenius erkennt ihn automatisch und holt alle Metadaten: Titel, Autor, Cover und mehr.</p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1068" poster="../../media/tutorials/scan-first-book.jpg" aria-label="Das erste Buch scannen">
+<source src="../../media/tutorials/scan-first-book.fr.mp4" type="video/mp4">
+<track kind="captions" src="../../media/tutorials/scan-first-book.de.vtt" srclang="de" label="Deutsch" default>
+</video>
+<figcaption><strong>Das erste Buch scannen.</strong> Ausschnitt aus dem Webinar vom 12. Oktober 2026, aufgenommen mit Version 1.2.2 der App. Originalton auf Französisch, mit deutschen Untertiteln.</figcaption>
+<details class="doc-video-transcript"><summary>Transkript lesen</summary><p>Hier können wir unser erstes Buch scannen. Sobald Bücher da sind, genügt ein Klick auf die Abkürzung mit dem Barcode-Symbol. Ich klicke darauf. Dann nehme ich irgendein Buch zur Hand. Achtung… und fertig. Die Angaben zu meinem Buch erscheinen in einem Formular, das ich ändern kann. Es gibt verschiedene Möglichkeiten, das gescannte Buch einzuordnen. Hier ist es ein Roman, also ordne ich es als Roman ein. Auf die Einzelheiten gehe ich vorerst nicht ein. Ich speichere den Eintrag. Danach erscheint er in meinem Katalog.</p></details>
+</figure>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1068" poster="../../media/tutorials/batch-scan.jpg" aria-label="Mehrere Bücher nacheinander scannen">
+<source src="../../media/tutorials/batch-scan.fr.mp4" type="video/mp4">
+<track kind="captions" src="../../media/tutorials/batch-scan.de.vtt" srclang="de" label="Deutsch" default>
+</video>
+<figcaption><strong>Mehrere Bücher nacheinander scannen.</strong> Ausschnitt aus dem Webinar vom 12. Oktober 2026, aufgenommen mit Version 1.2.2 der App. Originalton auf Französisch, mit deutschen Untertiteln.</figcaption>
+<details class="doc-video-transcript"><summary>Transkript lesen</summary><p>Oben sehen Sie ein Symbol mit Blitz: das sind Abkürzungen, also Aktionen, die man in der App ausführen kann. Dazu gehört der Stapel-Scan („Scan en série“): Die Scans folgen direkt aufeinander. Ich habe einige Bücher zur Hand. Jetzt sollte ein Buch erscheinen. Man kann die Daten vor dem Speichern prüfen oder direkt speichern und das nächste Buch scannen.</p></details>
+</figure>
 <h2 id="nach-titel-oder-isbn-suchen">Nach Titel oder ISBN suchen</h2>
 <p>Sie können ein Buch auch über seinen Titel oder seine ISBN suchen:</p>
 <ol>
@@ -694,6 +797,14 @@
 <h2 id="manuelle-eingabe">Manuelle Eingabe</h2>
 <p>Wenn das Buch in den Katalogen nicht zu finden ist, legen Sie es von Hand an und füllen Titel, Autor und die weiteren Felder aus.</p>
 <p><img loading="lazy" alt="Formular zum Hinzufügen eines Buches" src="images/add-book/add-book-form.png" /></p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1068" poster="../../media/tutorials/add-book-manually.jpg" aria-label="Ein Buch von Hand hinzufügen">
+<source src="../../media/tutorials/add-book-manually.fr.mp4" type="video/mp4">
+<track kind="captions" src="../../media/tutorials/add-book-manually.de.vtt" srclang="de" label="Deutsch" default>
+</video>
+<figcaption><strong>Ein Buch von Hand hinzufügen.</strong> Ausschnitt aus dem Webinar vom 12. Oktober 2026, aufgenommen mit Version 1.2.2 der App. Originalton auf Französisch, mit deutschen Untertiteln.</figcaption>
+<details class="doc-video-transcript"><summary>Transkript lesen</summary><p>Noch ein lehrreiches Beispiel: ein Buch von Hand in die App eintragen. Hier hat die Buchhandlung Gibert Joseph einen eigenen Barcode aufgeklebt. Beim Scannen kommt die Meldung, dass der Barcode ungültig ist. Was tun? Ich füge das Buch von Hand hinzu. Entweder hier über die Abkürzung oder direkt auf der Startseite meiner Bibliothek, über das Plus-Symbol. Jetzt suche ich das Buch. Ich habe absichtlich einen Tippfehler gemacht: Auch wenn die Eingabe nicht perfekt ist, kommen normalerweise Treffer. Der Vorführeffekt, natürlich… Ah, da ist es. Dann kann ich aus mehreren Ergebnissen wählen. Ich nehme als Beispiel das erste. Und ich speichere. Das Titelbild ist nicht besonders gut. Ich schaue, ob mir ein anderes vorgeschlagen wird. Ich nehme dieses hier.</p></details>
+</figure>
             </article>
 
             <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="doc-sidebar">

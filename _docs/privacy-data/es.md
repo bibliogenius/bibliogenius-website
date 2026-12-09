@@ -41,6 +41,8 @@ Activa "Libros privados" en la configuración para desbloquear la opción Privad
 
 Para comprobarlo en vez de fiarte, abre **"Lo que ven las otras bibliotecas"**: esa lista es la respuesta exacta que tu dispositivo envía a una biblioteca que consulta tu catálogo, producida por el mismo código, sin ningún recálculo de fachada.
 
+{{video:private-book}}
+
 ## Copias de seguridad
 
 Puedes sacar tus datos cuando quieras desde **Configuración > Copia de seguridad y recuperación**: exportación portátil, exportación CSV legible en una hoja de cálculo, o archivo cifrado restaurable. Consulta [Guardar y exportar](../../en/docs/export-backup.html) (en inglés).

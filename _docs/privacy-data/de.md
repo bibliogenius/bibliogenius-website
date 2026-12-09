@@ -41,6 +41,8 @@ Aktivieren Sie "Private Bücher" in den Einstellungen, um bei jedem Buch die Opt
 
 Um es zu prüfen statt zu glauben, öffnen Sie **"Was andere Bibliotheken sehen"**: Diese Liste ist genau die Antwort, die Ihr Gerät einer Bibliothek schickt, die Ihren Katalog durchsieht, erzeugt vom selben Code, ohne kosmetische Neuberechnung.
 
+{{video:private-book}}
+
 ## Sicherungen
 
 Sie können Ihre Daten jederzeit unter **Einstellungen > Sicherung und Wiederherstellung** herausholen: portabler Export, CSV-Export für die Tabellenkalkulation oder ein wiederherstellbares verschlüsseltes Archiv. Siehe [Sichern und exportieren](../../en/docs/export-backup.html) (auf Englisch).

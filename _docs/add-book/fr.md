@@ -15,6 +15,10 @@ Ouvrez l'app et appuyez sur le bouton "+" en bas à droite, puis choisissez "Sca
 
 Pointez votre caméra vers le code-barres du livre. BiblioGenius le reconnaît automatiquement et récupère toutes les métadonnées (titre, auteur, couverture, etc.).
 
+{{video:scan-first-book}}
+
+{{video:batch-scan}}
+
 ## Rechercher par titre ou ISBN
 
 Vous pouvez aussi chercher un livre par son titre ou son numéro ISBN :
@@ -29,3 +33,5 @@ Vous pouvez aussi chercher un livre par son titre ou son numéro ISBN :
 Si le livre n'est pas trouvé dans les catalogues, vous pouvez le créer manuellement en remplissant les champs titre, auteur, et autres informations.
 
 ![Formulaire d'ajout de livre](images/add-book-form.png)
+
+{{video:add-book-manually}}

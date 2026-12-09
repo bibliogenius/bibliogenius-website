@@ -25,6 +25,8 @@ Tippen Sie auf eine Karte, um das Regal zu betreten. Seine Seite zeigt zuerst di
 
 Das Menü **„…“** der Seite bündelt, was dieses Regal betrifft: **Umbenennen**, **Unterregal hinzufügen**, **Verschieben nach…** und **Löschen**. Ein Regal kann weitere Regale enthalten, über mehrere Ebenen: „Romane“, darin „Krimis“, darin „Skandinavien“.
 
+{{video:add-sub-shelf}}
+
 ## Bücher ohne Regal einräumen
 
 Oben im Reiter zählt die Karte **„Noch einzuräumen“** die Bücher, die in keinem Regal stehen, zum Beispiel nach dem Scannen eines ganzen Kartons. Tippen Sie darauf: Diese Bücher öffnen sich bereits im Auswahlmodus. Haken Sie sie an, oder **„Alle auswählen“**, dann **„Hinzufügen zu…“** und wählen Sie das Regal. Die Zahl sinkt, während Sie einräumen.
@@ -33,9 +35,19 @@ Die Karte verschwindet, sobald alles eingeräumt ist. Sie können sie auch ausbl
 
 Derselbe Auswahlmodus funktioniert überall in der Bibliothek: Ein langes Drücken auf ein Buch öffnet ihn. Haken Sie **„Aus … entfernen“** für das ursprüngliche Regal an, und die Schaltfläche wird zu **„Verschieben“**.
 
+{{video:bulk-shelving}}
+
 ## Bücher Regalen zuordnen
 
 Auf der Seite eines Buches öffnet das Regalfeld beim Bearbeiten **„Regale wählen“**: Mehrere sind möglich, und zuletzt verwendete Regale stehen oben. Tippen Sie einen Namen ein, um ein Regal zu finden oder es direkt anzulegen, auf der obersten Ebene oder in einem anderen Regal.
+
+## Ein Buch zu Hause wiederfinden
+
+Ein Regal kann auch ein Ort sein. Legen Sie ein Regal pro Zimmer an, „Wohnzimmer“ oder „Schlafzimmer“, und wenn Sie es genau wollen, ein Unterregal pro Möbelstück: „Wohnzimmer“, darin „Oberes Bücherregal“. Da ein Buch in mehreren Regalen stehen kann, behalten Sie Ihre Themenregale daneben: Ein Geschichtsbuch kann zugleich in „Geschichte“ und in „Wohnzimmer“ stehen.
+
+Um ein Buch wiederzufinden, suchen Sie es in Ihrer Bibliothek nach dem Titel und öffnen Sie seine Seite: Seine Regale erscheinen oben als Etiketten. Tippen Sie auf eines, um alles zu sehen, was am selben Ort steht.
+
+Die App bemerkt nicht, wenn ein Buch seinen Platz wechselt: Wenn Sie es zu Hause umstellen, stellen Sie es auch in der App um. Das klappt sehr gut für Bücher, die an ihrem Platz bleiben, weniger für solche, die ständig wandern, etwa die Kinderbücher oder der Stapel auf dem Nachttisch.
 
 ## Ihre Regale neu ordnen
 

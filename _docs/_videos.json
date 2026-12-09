@@ -1,0 +1,184 @@
+{
+  "scan-first-book": {
+    "recorded": "2026-10-12",
+    "app_version": "1.2.2",
+    "duration": 58,
+    "width": 640,
+    "height": 1068,
+    "dubbed": [
+      "en",
+      "es"
+    ],
+    "title": {
+      "fr": "Scanner son premier livre",
+      "en": "Scanning your first book",
+      "es": "Escanear tu primer libro",
+      "de": "Das erste Buch scannen"
+    },
+    "subtitled": [
+      "de"
+    ]
+  },
+  "batch-scan": {
+    "recorded": "2026-10-12",
+    "app_version": "1.2.2",
+    "duration": 34,
+    "width": 640,
+    "height": 1068,
+    "dubbed": [
+      "en",
+      "es"
+    ],
+    "title": {
+      "fr": "Scanner plusieurs livres à la suite",
+      "en": "Scanning several books in a row",
+      "es": "Escanear varios libros seguidos",
+      "de": "Mehrere Bücher nacheinander scannen"
+    },
+    "subtitled": [
+      "de"
+    ]
+  },
+  "add-book-manually": {
+    "recorded": "2026-10-12",
+    "app_version": "1.2.2",
+    "duration": 98,
+    "width": 640,
+    "height": 1068,
+    "dubbed": [
+      "en",
+      "es"
+    ],
+    "title": {
+      "fr": "Ajouter un livre à la main",
+      "en": "Adding a book by hand",
+      "es": "Añadir un libro a mano",
+      "de": "Ein Buch von Hand hinzufügen"
+    },
+    "subtitled": [
+      "de"
+    ]
+  },
+  "add-sub-shelf": {
+    "recorded": "2026-12-07",
+    "app_version": "1.5.1",
+    "duration": 64,
+    "width": 640,
+    "height": 1078,
+    "dubbed": [
+      "en",
+      "es"
+    ],
+    "title": {
+      "fr": "Créer une sous-étagère",
+      "en": "Creating a sub-shelf",
+      "es": "Crear una subestantería",
+      "de": "Ein Unterregal anlegen"
+    },
+    "subtitled": [
+      "de"
+    ]
+  },
+  "bulk-shelving": {
+    "recorded": "2026-12-07",
+    "app_version": "1.5.1",
+    "duration": 107,
+    "width": 640,
+    "height": 1078,
+    "dubbed": [
+      "en",
+      "es"
+    ],
+    "title": {
+      "fr": "Ranger beaucoup de livres d'un coup",
+      "en": "Shelving many books at once",
+      "es": "Colocar muchos libros de una vez",
+      "de": "Viele Bücher auf einmal einräumen"
+    },
+    "subtitled": [
+      "de"
+    ]
+  },
+  "shelves-vs-collections": {
+    "recorded": "2026-12-07",
+    "app_version": "1.5.1",
+    "duration": 53,
+    "width": 640,
+    "height": 1078,
+    "dubbed": [
+      "en"
+    ],
+    "title": {
+      "fr": "Étagères et collections : la différence",
+      "en": "Shelves and collections: the difference"
+    }
+  },
+  "add-contact": {
+    "recorded": "2026-10-12",
+    "app_version": "1.2.2",
+    "duration": 72,
+    "width": 640,
+    "height": 1068,
+    "dubbed": [
+      "en",
+      "es"
+    ],
+    "title": {
+      "fr": "Ajouter un contact",
+      "en": "Adding a contact",
+      "es": "Añadir un contacto",
+      "de": "Einen Kontakt hinzufügen"
+    },
+    "subtitled": [
+      "de"
+    ]
+  },
+  "account-sync": {
+    "recorded": "2026-10-12",
+    "app_version": "1.2.2",
+    "duration": 66,
+    "width": 640,
+    "height": 1068,
+    "dubbed": [
+      "en"
+    ],
+    "title": {
+      "fr": "Créer un compte pour synchroniser ses appareils",
+      "en": "Creating an account to sync your devices"
+    }
+  },
+  "private-book": {
+    "recorded": "2026-10-12",
+    "app_version": "1.2.2",
+    "duration": 16,
+    "width": 640,
+    "height": 1068,
+    "dubbed": [
+      "en",
+      "es"
+    ],
+    "title": {
+      "fr": "Rendre un livre privé",
+      "en": "Making a book private",
+      "es": "Hacer privado un libro",
+      "de": "Ein Buch privat machen"
+    },
+    "subtitled": [
+      "de"
+    ]
+  },
+  "games": {
+    "recorded": "2026-10-12",
+    "app_version": "1.2.2",
+    "duration": 38,
+    "width": 640,
+    "height": 1068,
+    "dubbed": [
+      "en"
+    ],
+    "title": {
+      "fr": "Le jeu de Memory avec vos couvertures",
+      "en": "The Memory game with your covers"
+    }
+  }
+}

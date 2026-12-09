@@ -7,6 +7,8 @@ group: social
 
 You can connect with other readers in two ways: by scanning a QR code or by sharing an invite link.
 
+{{video:add-contact}}
+
 ## By QR code (in person)
 
 1. Open the Network section

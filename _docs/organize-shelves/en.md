@@ -25,6 +25,8 @@ Tap a card to step into the shelf. Its page shows its sub-shelves first, as smal
 
 The page's **"…"** menu gathers what concerns this shelf: **Rename**, **Add Sub-Shelf**, **Move to…** and **Delete**. A shelf can hold other shelves, over several levels: "Novels", then "Crime" inside, then "Nordic".
 
+{{video:add-sub-shelf}}
+
 ## Shelving books that have no shelf
 
 At the top of the tab, the **"To shelve"** card counts the books that are on no shelf, for instance after scanning a whole box. Tap it: those books open already in selection mode. Tick them, or **"Select all"**, then **"Add to…"** and pick the shelf. The count goes down as you shelve.
@@ -33,9 +35,19 @@ The card disappears once everything is shelved. You can also hide it: it comes b
 
 The same selection mode works everywhere in the library: a long press on a book opens it. Tick **"Remove from"** the original shelf, and the button becomes **"Move"**.
 
+{{video:bulk-shelving}}
+
 ## Assign books to shelves
 
 From a book's page, when editing, the shelves field opens **"Choose shelves"**: several are possible, and recently used shelves come first. Type a name to find a shelf, or to create it on the spot, at the first level or inside another shelf.
+
+## Finding a book at home
+
+A shelf can also be a place. Create one shelf per room, "Living room" or "Bedroom", then, if you want to be precise, one sub-shelf per bookcase: "Living room", then "Top bookcase" inside it. Since a book can sit on several shelves, keep your topic shelves alongside: a history book can be on both "History" and "Living room".
+
+To find a book, search for its title in your library and open its page: its shelves show at the top, as pills. Tap one to see everything stored in the same place.
+
+The app does not see a book move: when you move it at home, move it in the app too. This works very well for books that stay put, less so for books that keep travelling, such as the children's books or the bedside pile.
 
 ## Rearranging your shelves
 

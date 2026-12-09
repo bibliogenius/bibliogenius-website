@@ -28,6 +28,7 @@ import sys
 from datetime import datetime
 
 from app_version import write_manifest as write_app_version_manifest
+import doc_video
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 SITE_DIR = os.path.dirname(SCRIPT_DIR)
@@ -622,7 +623,7 @@ def build_page_schema(page, lang, t, app_version=''):
     return build_entity_graph(lang, software, page_node, breadcrumb_node, faq)
 
 
-def build_doc_schema(slug, lang, meta):
+def build_doc_schema(slug, lang, meta, video_nodes=()):
     """TechArticle graph for a documentation guide.
 
     Google retired the HowTo rich result in 2023, so the guides are typed as
@@ -643,7 +644,9 @@ def build_doc_schema(slug, lang, meta):
         'author': {'@id': ORG_ID},
         'publisher': {'@id': ORG_ID},
     }
-    return build_entity_graph(lang, article)
+    if video_nodes:
+        article['video'] = [{'@id': node['@id']} for node in video_nodes]
+    return build_entity_graph(lang, article, *video_nodes)
 
 
 def load_yaml(path):
@@ -993,6 +996,7 @@ def build_docs():
         return 0
 
     md = markdown.Markdown(extensions=['fenced_code', 'tables', 'toc'])
+    videos = doc_video.load_catalogue(os.path.join(DOCS_DIR, '_videos.json'))
 
     total = 0
     all_langs = sorted(all_ui.keys())
@@ -1048,6 +1052,17 @@ def build_docs():
             # The first image sits near the top of the page: load it eagerly.
             content_html = content_html.replace('<img loading="lazy" ', '<img ', 1)
 
+            # Tutorial videos: {{video:id}} lines become native players.
+            try:
+                content_html, video_nodes, video_warnings = doc_video.embed_videos(
+                    content_html, videos, lang, ui, root_path, SITE_DIR,
+                    BASE_URL, BASE_URL + doc_url(slug, lang),
+                )
+            except doc_video.VideoError as err:
+                sys.exit(f'ERROR: _docs/{slug}/{lang}.md: {err}')
+            for warning in video_warnings:
+                print(f'  WARNING: {slug} ({lang}): {warning}')
+
             sidebar = build_doc_sidebar(docs, slug, lang, ui)
             translated = doc_langs(slug, all_langs)
             hreflang = build_doc_hreflang(slug, translated)
@@ -1099,7 +1114,7 @@ def build_docs():
                 sibling_page_url('support', lang, root_path, support_langs),
             )
 
-            doc_schema = build_doc_schema(slug, lang, meta)
+            doc_schema = build_doc_schema(slug, lang, meta, video_nodes)
             html = finalize_html(html, lang, 'en' in all_ui, doc_schema)
 
             out_file = os.path.join(out_dir, f'{slug}.html')

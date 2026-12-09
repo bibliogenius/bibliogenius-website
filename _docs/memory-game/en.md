@@ -9,6 +9,8 @@ The Memory game uses your own book covers to create a matching pairs game. Flip 
 
 ![Memory game view](images/memory-game-view.png)
 
+{{video:games}}
+
 ## 5 difficulty levels
 
 | Level | Grid | Pairs |

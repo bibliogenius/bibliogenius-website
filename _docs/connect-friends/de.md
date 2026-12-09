@@ -7,6 +7,8 @@ group: social
 
 Sie können sich auf zwei Wegen mit anderen Lesenden verbinden: über einen QR-Code oder über einen Einladungslink.
 
+{{video:add-contact}}
+
 ## Per QR-Code (vor Ort)
 
 1. Öffnen Sie den Bereich Netzwerk

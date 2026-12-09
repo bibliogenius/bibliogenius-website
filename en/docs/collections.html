@@ -126,7 +126,25 @@
                 },
                 "publisher": {
                     "@id": "https://bibliogenius.org/#organization"
-                }
+                },
+                "video": [
+                    {
+                        "@id": "https://bibliogenius.org/en/docs/collections.html#video-shelves-vs-collections"
+                    }
+                ]
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/en/docs/collections.html#video-shelves-vs-collections",
+                "name": "Shelves and collections: the difference",
+                "description": "Excerpt from the December 7, 2026 webinar, recorded with version 1.5.1 of the app. Synthetic voice translated from French, original voice in the background.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/shelves-vs-collections.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/shelves-vs-collections.en.mp4",
+                "uploadDate": "2026-12-07",
+                "duration": "PT53S",
+                "inLanguage": "en",
+                "softwareVersion": "1.5.1",
+                "transcript": "Next to shelves, there are also collections. I wanted to say a word about them and explain the difference between shelves and collections. They're presented quite differently. Basically, shelves are really at the heart of the app. They were built a bit like a library section with several sub-items, several levels, several sub-shelves. You can put shelves inside shelves, as we'll see next. Whereas a collection is just a simple, single-level list. Here, for example, I have the Yakari collection, where I put the three volumes that came through our house. We don't have them anymore since we'd borrowed them from the library, but I kept them as a memento. So there are three volumes."
             }
         ]
     }
@@ -436,6 +454,43 @@
             text-align: center;
         }
 
+        /* Tutorial video: portrait footage of the phone screen, kept narrow
+           so it never outgrows the reading column. */
+        .doc-content .doc-video {
+            margin: 1.75rem 0 2.25rem;
+            padding: clamp(0.75rem, 3vw, 1.5rem);
+            border-radius: 1rem;
+            background: #f1f5f9;
+        }
+
+        .doc-video video {
+            display: block;
+            width: 100%;
+            max-width: 20rem;
+            height: auto;
+            margin: 0 auto;
+            border: 1px solid #dbe1ea;
+            border-radius: 0.5rem;
+            background: #0f172a;
+        }
+
+        .doc-video figcaption {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .doc-video-transcript {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .doc-video-transcript summary {
+            cursor: pointer;
+            font-weight: 600;
+        }
+
         /* Convention for a paragraph holding two captures, same idea as the
            home page showcase: the FIRST image is the phone capture, the
            SECOND is the wide desktop capture. Below 700px only the phone
@@ -676,6 +731,14 @@
                 <h1>How to use Collections</h1>
 <p>Collections group your books into custom lists: a saga, a theme, a reading challenge, a list to hand to someone. You create them from the Collections tab, and fill them with your own books or with an imported list.</p>
 <p><img alt="Collections view" src="images/collections/collections-view.png" /></p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1078" poster="../../media/tutorials/shelves-vs-collections.jpg" aria-label="Shelves and collections: the difference">
+<source src="../../media/tutorials/shelves-vs-collections.en.mp4" type="video/mp4">
+<track kind="captions" src="../../media/tutorials/shelves-vs-collections.en.vtt" srclang="en" label="English">
+</video>
+<figcaption><strong>Shelves and collections: the difference.</strong> Excerpt from the December 7, 2026 webinar, recorded with version 1.5.1 of the app. Synthetic voice translated from French, original voice in the background.</figcaption>
+<details class="doc-video-transcript"><summary>Read the transcript</summary><p>Next to shelves, there are also collections. I wanted to say a word about them and explain the difference between shelves and collections. They&#x27;re presented quite differently. Basically, shelves are really at the heart of the app. They were built a bit like a library section with several sub-items, several levels, several sub-shelves. You can put shelves inside shelves, as we&#x27;ll see next. Whereas a collection is just a simple, single-level list. Here, for example, I have the Yakari collection, where I put the three volumes that came through our house. We don&#x27;t have them anymore since we&#x27;d borrowed them from the library, but I kept them as a memento. So there are three volumes.</p></details>
+</figure>
 <h2 id="create-a-collection">Create a collection</h2>
 <ol>
 <li>Go to the "Collections" tab</li>

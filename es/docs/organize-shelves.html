@@ -126,7 +126,41 @@
                 },
                 "publisher": {
                     "@id": "https://bibliogenius.org/#organization"
-                }
+                },
+                "video": [
+                    {
+                        "@id": "https://bibliogenius.org/es/docs/organize-shelves.html#video-add-sub-shelf"
+                    },
+                    {
+                        "@id": "https://bibliogenius.org/es/docs/organize-shelves.html#video-bulk-shelving"
+                    }
+                ]
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/es/docs/organize-shelves.html#video-add-sub-shelf",
+                "name": "Crear una subestantería",
+                "description": "Extracto del seminario web del 7 de diciembre de 2026, grabado con la versión 1.5.1 de la aplicación. Voz sintética traducida del francés, con la voz original de fondo.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/add-sub-shelf.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/add-sub-shelf.es.mp4",
+                "uploadDate": "2026-12-07",
+                "duration": "PT64S",
+                "inLanguage": "es",
+                "softwareVersion": "1.5.1",
+                "transcript": "Aquí tengo un submenú un poco escondido junto al título de la estantería, en este caso Historia. Puedo añadir una subestantería desde el menú. Por ejemplo, pongo Revolución Francesa. Listo. Vemos que ha aparecido una subestantería vacía. Ahora selecciono mis tres libros sobre la Revolución Francesa. Y hago clic en «Añadir a». Y aquí tengo mis tres libros en la subestantería Revolución Francesa. Es bastante práctico poder organizar las estanterías así."
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/es/docs/organize-shelves.html#video-bulk-shelving",
+                "name": "Colocar muchos libros de una vez",
+                "description": "Extracto del seminario web del 7 de diciembre de 2026, grabado con la versión 1.5.1 de la aplicación. Voz sintética traducida del francés, con la voz original de fondo.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/bulk-shelving.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/bulk-shelving.es.mp4",
+                "uploadDate": "2026-12-07",
+                "duration": "PT107S",
+                "inLanguage": "es",
+                "softwareVersion": "1.5.1",
+                "transcript": "Lo que quería mostrarles es cómo ordenar rápidamente muchos libros, porque añadir y clasificar libros uno por uno puede ser muy pesado. Hay una forma muy eficaz de categorizar tus libros en bloque: pasar por el pequeño banner «Por colocar», arriba en el inicio de las estanterías. Aquí, por ejemplo, puedo seleccionar varios libros y asociarlos a una estantería. Aquí, con el botón «Añadir a». Si parto del inicio de la biblioteca, por ejemplo, y busco todos mis libros de sociología. Aquí, haciendo clic izquierdo en escritorio, o pulsando con el dedo en el móvil, puedo activar la selección múltiple. Puedo seleccionarlos uno por uno o, arriba, tengo mi pequeño cuadro «Seleccionar todo», mi pequeño icono. Selecciono todo y hago clic en «Añadir a». Ahora añado la estantería que me interesa. Aquí, «Buscar». Selecciono Sociología. Hecho. Añadir. Listo. Son muchos pasos en muy poco tiempo. Quizá podamos simplificarlo, pero aun así es bastante eficaz. Y luego, cuando voy a mis estanterías, en Sociología, encuentro todos mis libros."
             }
         ]
     }
@@ -438,6 +472,43 @@
             text-align: center;
         }
 
+        /* Tutorial video: portrait footage of the phone screen, kept narrow
+           so it never outgrows the reading column. */
+        .doc-content .doc-video {
+            margin: 1.75rem 0 2.25rem;
+            padding: clamp(0.75rem, 3vw, 1.5rem);
+            border-radius: 1rem;
+            background: #f1f5f9;
+        }
+
+        .doc-video video {
+            display: block;
+            width: 100%;
+            max-width: 20rem;
+            height: auto;
+            margin: 0 auto;
+            border: 1px solid #dbe1ea;
+            border-radius: 0.5rem;
+            background: #0f172a;
+        }
+
+        .doc-video figcaption {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .doc-video-transcript {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .doc-video-transcript summary {
+            cursor: pointer;
+            font-weight: 600;
+        }
+
         /* Convention for a paragraph holding two captures, same idea as the
            home page showcase: the FIRST image is the phone capture, the
            SECOND is the wide desktop capture. Below 700px only the phone
@@ -688,10 +759,26 @@
 <h2 id="cada-estanteria-tiene-su-pagina">Cada estantería tiene su página</h2>
 <p>Toca una tarjeta para entrar en la estantería. Su página muestra primero sus sub-estanterías, en tarjetas pequeñas, y luego los libros <strong>«Colocados aquí»</strong>.</p>
 <p>El menú <strong>«…»</strong> de la página reúne lo que concierne a esa estantería: <strong>Renombrar</strong>, <strong>Añadir sub-estantería</strong>, <strong>Mover a…</strong> y <strong>Eliminar</strong>. Una estantería puede contener otras, en varios niveles: «Novelas», luego «Policiacas» dentro, luego «Nórdicas».</p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1078" poster="../../media/tutorials/add-sub-shelf.jpg" aria-label="Crear una subestantería">
+<source src="../../media/tutorials/add-sub-shelf.es.mp4" type="video/mp4">
+<track kind="captions" src="../../media/tutorials/add-sub-shelf.es.vtt" srclang="es" label="Español">
+</video>
+<figcaption><strong>Crear una subestantería.</strong> Extracto del seminario web del 7 de diciembre de 2026, grabado con la versión 1.5.1 de la aplicación. Voz sintética traducida del francés, con la voz original de fondo.</figcaption>
+<details class="doc-video-transcript"><summary>Leer la transcripción</summary><p>Aquí tengo un submenú un poco escondido junto al título de la estantería, en este caso Historia. Puedo añadir una subestantería desde el menú. Por ejemplo, pongo Revolución Francesa. Listo. Vemos que ha aparecido una subestantería vacía. Ahora selecciono mis tres libros sobre la Revolución Francesa. Y hago clic en «Añadir a». Y aquí tengo mis tres libros en la subestantería Revolución Francesa. Es bastante práctico poder organizar las estanterías así.</p></details>
+</figure>
 <h2 id="colocar-los-libros-que-no-tienen-estanteria">Colocar los libros que no tienen estantería</h2>
 <p>Arriba de la pestaña, la tarjeta <strong>«Por colocar»</strong> cuenta los libros que no están en ninguna estantería, por ejemplo después de escanear toda una caja. Tócala: esos libros se abren ya en modo selección. Márcalos, o <strong>«Seleccionar todo»</strong>, luego <strong>«Añadir a…»</strong> y elige la estantería. El número baja a medida que colocas.</p>
 <p>La tarjeta desaparece cuando todo está colocado. También puedes ocultarla: vuelve cuando hay libros nuevos por colocar.</p>
 <p>El mismo modo selección funciona en toda la biblioteca: una pulsación larga sobre un libro lo abre. Marca <strong>«Quitar de»</strong> la estantería de origen, y el botón pasa a <strong>«Mover»</strong>.</p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1078" poster="../../media/tutorials/bulk-shelving.jpg" aria-label="Colocar muchos libros de una vez">
+<source src="../../media/tutorials/bulk-shelving.es.mp4" type="video/mp4">
+<track kind="captions" src="../../media/tutorials/bulk-shelving.es.vtt" srclang="es" label="Español">
+</video>
+<figcaption><strong>Colocar muchos libros de una vez.</strong> Extracto del seminario web del 7 de diciembre de 2026, grabado con la versión 1.5.1 de la aplicación. Voz sintética traducida del francés, con la voz original de fondo.</figcaption>
+<details class="doc-video-transcript"><summary>Leer la transcripción</summary><p>Lo que quería mostrarles es cómo ordenar rápidamente muchos libros, porque añadir y clasificar libros uno por uno puede ser muy pesado. Hay una forma muy eficaz de categorizar tus libros en bloque: pasar por el pequeño banner «Por colocar», arriba en el inicio de las estanterías. Aquí, por ejemplo, puedo seleccionar varios libros y asociarlos a una estantería. Aquí, con el botón «Añadir a». Si parto del inicio de la biblioteca, por ejemplo, y busco todos mis libros de sociología. Aquí, haciendo clic izquierdo en escritorio, o pulsando con el dedo en el móvil, puedo activar la selección múltiple. Puedo seleccionarlos uno por uno o, arriba, tengo mi pequeño cuadro «Seleccionar todo», mi pequeño icono. Selecciono todo y hago clic en «Añadir a». Ahora añado la estantería que me interesa. Aquí, «Buscar». Selecciono Sociología. Hecho. Añadir. Listo. Son muchos pasos en muy poco tiempo. Quizá podamos simplificarlo, pero aun así es bastante eficaz. Y luego, cuando voy a mis estanterías, en Sociología, encuentro todos mis libros.</p></details>
+</figure>
 <h2 id="asignar-libros-a-las-estanterias">Asignar libros a las estanterías</h2>
 <p>Desde la ficha de un libro, al editarla, el campo de estanterías abre <strong>«Elegir estanterías»</strong>: se pueden elegir varias, y las usadas recientemente aparecen primero. Escribe un nombre para buscar una estantería, o para crearla en el momento, en el primer nivel o dentro de otra estantería.</p>
 <h2 id="reorganizar-tus-estanterias">Reorganizar tus estanterías</h2>

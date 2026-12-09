@@ -23,6 +23,8 @@ Il vous faut une adresse e-mail, une phrase secrète, et un nom pour cet apparei
 
 Cette même phrase de récupération peut servir de secret pour vos sauvegardes complètes, voir [Exporter et sauvegarder](export-backup.html).
 
+{{video:account-sync}}
+
 ## Ce qui se synchronise, et ce qui ne se synchronise pas
 
 Se synchronise : vos livres, auteurs, étiquettes, collections, exemplaires, prêts, contacts et couvertures personnalisées.
@@ -52,6 +54,14 @@ Si le message indique une synchronisation partielle, c'est que certains élémen
 Depuis le même écran, « Partager l'accès à ma bibliothèque » permet à une autre personne de rejoindre le compte depuis son appareil, avec votre e-mail et votre phrase secrète. Elle apparaît ensuite comme un appareil autorisé.
 
 Sachez ce que cela implique : **toute personne qui partage ce compte y a un accès complet**, et retirer durablement un accès n'est pas encore possible. C'est un usage de confiance, pensé pour un foyer.
+
+## Plusieurs lecteurs sur une même bibliothèque
+
+Quand plusieurs personnes partagent le compte, chacune peut garder son propre suivi de lecture. Dans **Compte chiffré**, la section **Lecteurs** permet de créer un lecteur par personne (**« Créer mon lecteur »**, puis **« Ajouter un lecteur »**) et de choisir qui lit sur chaque appareil.
+
+Chaque lecteur garde ses statuts de lecture, ses dates et ses notes. La bibliothèque et la liste de souhaits restent communes : sur un livre souhaité, l'application indique par qui.
+
+L'application ne note pas à qui appartient un livre. Pour garder la trace des livres de chacun, créez une étagère par personne ; un livre commun peut être sur les deux. Voir [Comment organiser mes étagères](organize-shelves.html).
 
 ## Retirer un appareil, se déconnecter
 

@@ -9,6 +9,8 @@ Les Collections regroupent vos livres en listes personnalisées : une saga, un t
 
 ![Vue des collections](images/collections-view.png)
 
+{{video:shelves-vs-collections}}
+
 ## Créer une collection
 
 1. Allez dans l'onglet « Collections »

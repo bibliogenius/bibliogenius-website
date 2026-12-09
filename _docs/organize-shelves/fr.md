@@ -25,6 +25,8 @@ Touchez une carte pour entrer dans l'étagère. Sa page montre d'abord ses sous-
 
 Le menu **« … »** de la page regroupe ce qui concerne cette étagère : **Renommer**, **Ajouter une sous-étagère**, **Déplacer vers…** et **Supprimer**. Une étagère peut contenir d'autres étagères, sur plusieurs niveaux : « Romans », puis « Policiers » dedans, puis « Scandinaves ».
 
+{{video:add-sub-shelf}}
+
 ## Ranger les livres qui n'ont pas d'étagère
 
 En tête de l'onglet, la carte **« À ranger »** compte les livres qui ne sont sur aucune étagère, par exemple après un scan de tout un carton. Touchez-la : ces livres s'ouvrent déjà en mode sélection. Cochez-les, ou **« Tout sélectionner »**, puis **« Ajouter à… »** et choisissez l'étagère. Le nombre baisse à mesure que vous rangez.
@@ -33,9 +35,19 @@ La carte disparaît quand tout est rangé. Vous pouvez aussi la masquer : elle r
 
 Le même mode sélection marche partout dans la bibliothèque : un appui long sur un livre l'ouvre. Cochez **« Retirer de »** l'étagère d'origine, et le bouton devient **« Déplacer »**.
 
+{{video:bulk-shelving}}
+
 ## Attribuer des livres aux étagères
 
 Depuis la fiche d'un livre, en modification, le champ des étagères ouvre **« Choisir les étagères »** : plusieurs sont possibles, et les étagères utilisées récemment sont proposées en premier. Tapez un nom pour chercher une étagère, ou pour la créer sur place, au premier niveau ou dans une autre étagère.
+
+## Retrouver un livre chez soi
+
+Une étagère peut aussi être un endroit. Créez une étagère par pièce, « Salon » ou « Chambre », puis, si vous voulez être précis, une sous-étagère par meuble : « Salon », puis « Bibliothèque du haut » dedans. Comme un livre peut être sur plusieurs étagères, gardez à côté vos étagères par thème : un livre d'histoire peut être à la fois sur « Histoire » et sur « Salon ».
+
+Pour retrouver un livre, cherchez-le par son titre dans votre bibliothèque et ouvrez sa fiche : ses étagères s'affichent en haut, en pastilles. Touchez-en une pour voir tout ce qui est rangé au même endroit.
+
+L'application ne voit pas un livre changer de place : quand vous le déplacez chez vous, déplacez-le aussi dans l'application. Cela marche très bien pour les livres qui restent en place, moins pour ceux qui circulent sans cesse, comme les livres des enfants ou la pile de chevet.
 
 ## Réorganiser vos étagères
 

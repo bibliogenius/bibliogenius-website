@@ -41,6 +41,8 @@ Activez « Livres privés » dans les Paramètres pour débloquer l'option Priv�
 
 Pour vérifier plutôt que croire, ouvrez **« Ce que voient les autres bibliothèques »** : cette liste est la réponse exacte que votre appareil envoie à une bibliothèque qui consulte votre catalogue, produite par le même code, sans recalcul de façade.
 
+{{video:private-book}}
+
 ## Sauvegardes
 
 Vous pouvez sortir vos données à tout moment depuis **Paramètres > Sauvegarde et récupération** : export portable, export CSV lisible dans un tableur, ou archive chiffrée restaurable. Voir [Exporter et sauvegarder](export-backup.html).

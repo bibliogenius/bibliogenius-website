@@ -9,6 +9,8 @@ Le jeu de Memory utilise les couvertures de vos propres livres pour créer un je
 
 ![Vue du jeu de Memory](images/memory-game-view.png)
 
+{{video:games}}
+
 ## 5 niveaux de difficulté
 
 | Niveau | Grille | Paires |

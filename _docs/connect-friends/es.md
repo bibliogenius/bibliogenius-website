@@ -7,6 +7,8 @@ group: social
 
 Puedes conectar con otros lectores de dos maneras: escaneando un código QR o compartiendo un enlace de invitación.
 
+{{video:add-contact}}
+
 ## Por código QR (en persona)
 
 1. Abre la sección Red

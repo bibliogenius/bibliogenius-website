@@ -33,3 +33,8 @@ app_download: "App herunterladen"
 app_block_title: "Ihre Bibliothek, <span>zu Hause.</span>"
 app_block_desc: "BiblioGenius scannt Ihre Bücher, stellt sie in Ihre Regale und merkt sich, welche Sie an Ihre Liebsten verliehen haben. Die App ist kostenlos, für iOS, Android, macOS, Windows und Linux. Ihre Bücher bleiben auf Ihrem Gerät."
 app_block_desktop: "Auch für Windows und Linux, als Beta."
+# Tutorial videos embedded in guides ({date} and {version} are filled at build time)
+video_caption: "Ausschnitt aus dem Webinar vom {date}, aufgenommen mit Version {version} der App."
+video_dubbed: "Synthetische Stimme, aus dem Französischen übersetzt, Originalstimme im Hintergrund."
+video_subtitled: "Originalton auf Französisch, mit deutschen Untertiteln."
+video_transcript: "Transkript lesen"

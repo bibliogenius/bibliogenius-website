@@ -15,6 +15,10 @@ Open the app and tap the "+" button at the bottom right, then choose "Scan".
 
 Point your camera at the book's barcode. BiblioGenius recognizes it automatically and fetches all metadata (title, author, cover, etc.).
 
+{{video:scan-first-book}}
+
+{{video:batch-scan}}
+
 ## Search by title or ISBN
 
 You can also search for a book by its title or ISBN number:
@@ -29,3 +33,5 @@ You can also search for a book by its title or ISBN number:
 If the book is not found in the catalogs, you can create it manually by filling in the title, author, and other fields.
 
 ![Add book form](images/add-book-form.png)
+
+{{video:add-book-manually}}

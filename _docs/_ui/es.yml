@@ -33,3 +33,8 @@ app_download: "Descargar la aplicación"
 app_block_title: "Tu biblioteca, <span>en casa.</span>"
 app_block_desc: "BiblioGenius escanea tus libros, los ordena en tus estanterías y recuerda los que prestas a los tuyos. La aplicación es gratuita, en iOS, Android, macOS, Windows y Linux. Tus libros se quedan en tu dispositivo."
 app_block_desktop: "También en Windows y Linux, en beta."
+# Tutorial videos embedded in guides ({date} and {version} are filled at build time)
+video_caption: "Extracto del seminario web del {date}, grabado con la versión {version} de la aplicación."
+video_dubbed: "Voz sintética traducida del francés, con la voz original de fondo."
+video_subtitled: ""
+video_transcript: "Leer la transcripción"

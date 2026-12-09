@@ -23,6 +23,8 @@ You need an email address, a passphrase, and a name for this device.
 
 That same recovery phrase can be used as the secret for your full backups, see [Exporting and backing up](export-backup.html).
 
+{{video:account-sync}}
+
 ## What syncs, and what does not
 
 Syncs: your books, authors, tags, collections, copies, loans, contacts and custom covers.
@@ -52,6 +54,14 @@ If the message reports a partial sync, some items could not be applied on this d
 From the same screen, "Share access to my library" lets another person join the account from their device, with your email and your passphrase. They then appear as an authorized device.
 
 Be clear about what this means: **anyone sharing this account has full access to it**, and permanently revoking an access is not possible yet. This is a trust-based feature, designed for a household.
+
+## Several readers on one library
+
+When several people share the account, each can keep their own reading record. In **Encrypted account**, the **Readers** section lets you create one reader per person (**"Create my reader"**, then **"Add a reader"**) and choose who reads on each device.
+
+Each reader keeps their own reading status, dates and ratings. The library and the wishlist stay shared: on a wished book, the app shows who wished it.
+
+The app does not record who a book belongs to. To keep track of each person's books, create one shelf per person; a shared book can sit on both. See [How to organize my shelves](organize-shelves.html).
 
 ## Removing a device, signing out
 

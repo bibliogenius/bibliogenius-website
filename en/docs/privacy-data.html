@@ -126,7 +126,25 @@
                 },
                 "publisher": {
                     "@id": "https://bibliogenius.org/#organization"
-                }
+                },
+                "video": [
+                    {
+                        "@id": "https://bibliogenius.org/en/docs/privacy-data.html#video-private-book"
+                    }
+                ]
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/en/docs/privacy-data.html#video-private-book",
+                "name": "Making a book private",
+                "description": "Excerpt from the October 12, 2026 webinar, recorded with version 1.2.2 of the app. Synthetic voice translated from French, original voice in the background.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/private-book.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/private-book.en.mp4",
+                "uploadDate": "2026-10-12",
+                "duration": "PT16S",
+                "inLanguage": "en",
+                "softwareVersion": "1.2.2",
+                "transcript": "example... Tap, tap, tap, there, I have an option, private book. Ah, very good. This book won't be visible to your contacts. And another"
             }
         ]
     }
@@ -438,6 +456,43 @@
             text-align: center;
         }
 
+        /* Tutorial video: portrait footage of the phone screen, kept narrow
+           so it never outgrows the reading column. */
+        .doc-content .doc-video {
+            margin: 1.75rem 0 2.25rem;
+            padding: clamp(0.75rem, 3vw, 1.5rem);
+            border-radius: 1rem;
+            background: #f1f5f9;
+        }
+
+        .doc-video video {
+            display: block;
+            width: 100%;
+            max-width: 20rem;
+            height: auto;
+            margin: 0 auto;
+            border: 1px solid #dbe1ea;
+            border-radius: 0.5rem;
+            background: #0f172a;
+        }
+
+        .doc-video figcaption {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .doc-video-transcript {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .doc-video-transcript summary {
+            cursor: pointer;
+            font-weight: 600;
+        }
+
         /* Convention for a paragraph holding two captures, same idea as the
            home page showcase: the FIRST image is the phone capture, the
            SECOND is the wide desktop capture. Below 700px only the phone
@@ -700,6 +755,14 @@
 <h2 id="choosing-what-others-see">Choosing what others see</h2>
 <p>Enable "Private books" in the settings to unlock the Private option on each book: a private book stays in your library but never shows up to others, neither on your public profile nor in network searches.</p>
 <p>To check rather than trust, open <strong>"What other libraries see"</strong>: this list is the exact answer your device sends to a library browsing your catalogue, produced by the same code, with no cosmetic recomputation.</p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1068" poster="../../media/tutorials/private-book.jpg" aria-label="Making a book private">
+<source src="../../media/tutorials/private-book.en.mp4" type="video/mp4">
+<track kind="captions" src="../../media/tutorials/private-book.en.vtt" srclang="en" label="English">
+</video>
+<figcaption><strong>Making a book private.</strong> Excerpt from the October 12, 2026 webinar, recorded with version 1.2.2 of the app. Synthetic voice translated from French, original voice in the background.</figcaption>
+<details class="doc-video-transcript"><summary>Read the transcript</summary><p>example... Tap, tap, tap, there, I have an option, private book. Ah, very good. This book won&#x27;t be visible to your contacts. And another</p></details>
+</figure>
 <h2 id="backups">Backups</h2>
 <p>You can take your data out at any time from <strong>Settings &gt; Backup and recovery</strong>: portable export, CSV export readable in a spreadsheet, or a restorable encrypted archive. See <a href="export-backup.html">Exporting and backing up</a>.</p>
 <h2 id="encryption">Encryption</h2>

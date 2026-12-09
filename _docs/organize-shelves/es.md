@@ -25,6 +25,8 @@ Toca una tarjeta para entrar en la estantería. Su página muestra primero sus s
 
 El menú **«…»** de la página reúne lo que concierne a esa estantería: **Renombrar**, **Añadir sub-estantería**, **Mover a…** y **Eliminar**. Una estantería puede contener otras, en varios niveles: «Novelas», luego «Policiacas» dentro, luego «Nórdicas».
 
+{{video:add-sub-shelf}}
+
 ## Colocar los libros que no tienen estantería
 
 Arriba de la pestaña, la tarjeta **«Por colocar»** cuenta los libros que no están en ninguna estantería, por ejemplo después de escanear toda una caja. Tócala: esos libros se abren ya en modo selección. Márcalos, o **«Seleccionar todo»**, luego **«Añadir a…»** y elige la estantería. El número baja a medida que colocas.
@@ -33,9 +35,19 @@ La tarjeta desaparece cuando todo está colocado. También puedes ocultarla: vue
 
 El mismo modo selección funciona en toda la biblioteca: una pulsación larga sobre un libro lo abre. Marca **«Quitar de»** la estantería de origen, y el botón pasa a **«Mover»**.
 
+{{video:bulk-shelving}}
+
 ## Asignar libros a las estanterías
 
 Desde la ficha de un libro, al editarla, el campo de estanterías abre **«Elegir estanterías»**: se pueden elegir varias, y las usadas recientemente aparecen primero. Escribe un nombre para buscar una estantería, o para crearla en el momento, en el primer nivel o dentro de otra estantería.
+
+## Encontrar un libro en casa
+
+Una estantería también puede ser un lugar. Crea una estantería por habitación, «Salón» o «Dormitorio», y, si quieres afinar, una subestantería por mueble: «Salón» y, dentro, «Librería de arriba». Como un libro puede estar en varias estanterías, conserva al lado tus estanterías por tema: un libro de historia puede estar a la vez en «Historia» y en «Salón».
+
+Para encontrar un libro, búscalo por su título en tu biblioteca y abre su ficha: sus estanterías aparecen arriba, en etiquetas. Toca una para ver todo lo que está guardado en el mismo sitio.
+
+La aplicación no ve que un libro cambie de sitio: cuando lo muevas en casa, muévelo también en la aplicación. Funciona muy bien con los libros que no se mueven, menos con los que circulan sin parar, como los libros de los niños o la pila de la mesilla.
 
 ## Reorganizar tus estanterías
 

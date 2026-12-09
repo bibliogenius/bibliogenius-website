@@ -15,6 +15,10 @@ Abre la aplicación, pulsa el botón "+" abajo a la derecha y elige "Escanear".
 
 Apunta con la cámara al código de barras del libro. BiblioGenius lo reconoce automáticamente y recupera todos los metadatos: título, autor, portada y demás.
 
+{{video:scan-first-book}}
+
+{{video:batch-scan}}
+
 ## Buscar por título o ISBN
 
 También puedes buscar un libro por su título o su número ISBN:
@@ -29,3 +33,5 @@ También puedes buscar un libro por su título o su número ISBN:
 Si el libro no aparece en los catálogos, puedes crearlo a mano rellenando el título, el autor y los demás campos.
 
 ![Formulario de alta de libro](images/add-book-form.png)
+
+{{video:add-book-manually}}

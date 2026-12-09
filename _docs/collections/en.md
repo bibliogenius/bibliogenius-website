@@ -9,6 +9,8 @@ Collections group your books into custom lists: a saga, a theme, a reading chall
 
 ![Collections view](images/collections-view.png)
 
+{{video:shelves-vs-collections}}
+
 ## Create a collection
 
 1. Go to the "Collections" tab

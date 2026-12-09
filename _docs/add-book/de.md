@@ -15,6 +15,10 @@ Gehen Sie zu "Meine Bibliothek" und tippen Sie auf die Schaltfläche "+". Sie k�
 
 Richten Sie die Kamera auf den Barcode des Buches. BiblioGenius erkennt ihn automatisch und holt alle Metadaten: Titel, Autor, Cover und mehr.
 
+{{video:scan-first-book}}
+
+{{video:batch-scan}}
+
 ## Nach Titel oder ISBN suchen
 
 Sie können ein Buch auch über seinen Titel oder seine ISBN suchen:
@@ -29,3 +33,5 @@ Sie können ein Buch auch über seinen Titel oder seine ISBN suchen:
 Wenn das Buch in den Katalogen nicht zu finden ist, legen Sie es von Hand an und füllen Titel, Autor und die weiteren Felder aus.
 
 ![Formular zum Hinzufügen eines Buches](images/add-book-form.png)
+
+{{video:add-book-manually}}

@@ -41,6 +41,8 @@ Enable "Private books" in the settings to unlock the Private option on each book
 
 To check rather than trust, open **"What other libraries see"**: this list is the exact answer your device sends to a library browsing your catalogue, produced by the same code, with no cosmetic recomputation.
 
+{{video:private-book}}
+
 ## Backups
 
 You can take your data out at any time from **Settings > Backup and recovery**: portable export, CSV export readable in a spreadsheet, or a restorable encrypted archive. See [Exporting and backing up](export-backup.html).

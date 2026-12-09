@@ -126,7 +126,25 @@
                 },
                 "publisher": {
                     "@id": "https://bibliogenius.org/#organization"
-                }
+                },
+                "video": [
+                    {
+                        "@id": "https://bibliogenius.org/en/docs/account-sync.html#video-account-sync"
+                    }
+                ]
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/en/docs/account-sync.html#video-account-sync",
+                "name": "Creating an account to sync your devices",
+                "description": "Excerpt from the October 12, 2026 webinar, recorded with version 1.2.2 of the app. Synthetic voice translated from French, original voice in the background.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/account-sync.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/account-sync.en.mp4",
+                "uploadDate": "2026-10-12",
+                "duration": "PT66S",
+                "inLanguage": "en",
+                "softwareVersion": "1.2.2",
+                "transcript": "There. So, the settings, here we are. And there's a feature here called \"read on my other devices\". Here you can create an account or join an existing account if you've already created it on another device. For example, on a tablet, and you want to get your account on your phone. So you create an account with an email and a password, and then it shows you all the information needed to sign in from your other devices and get all your books back. And there you go. I know a few users have already set this up. In particular, the developer who contacted me last week suggested some nice improvements, to be able to add several readers on the same account. I won't go into detail, but there's room to investigate and"
             }
         ]
     }
@@ -436,6 +454,43 @@
             text-align: center;
         }
 
+        /* Tutorial video: portrait footage of the phone screen, kept narrow
+           so it never outgrows the reading column. */
+        .doc-content .doc-video {
+            margin: 1.75rem 0 2.25rem;
+            padding: clamp(0.75rem, 3vw, 1.5rem);
+            border-radius: 1rem;
+            background: #f1f5f9;
+        }
+
+        .doc-video video {
+            display: block;
+            width: 100%;
+            max-width: 20rem;
+            height: auto;
+            margin: 0 auto;
+            border: 1px solid #dbe1ea;
+            border-radius: 0.5rem;
+            background: #0f172a;
+        }
+
+        .doc-video figcaption {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .doc-video-transcript {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .doc-video-transcript summary {
+            cursor: pointer;
+            font-weight: 600;
+        }
+
         /* Convention for a paragraph holding two captures, same idea as the
            home page showcase: the FIRST image is the phone capture, the
            SECOND is the wide desktop capture. Below 700px only the phone
@@ -683,6 +738,14 @@
 <p>You need an email address, a passphrase, and a name for this device.</p>
 <p><strong>Your passphrase cannot be reset.</strong> When the account is created, the app shows a <strong>24-word recovery phrase</strong>: it is the only way to recover the account if you forget the passphrase. It is displayed once and never stored. Write it down in order, on paper or in a password manager.</p>
 <p>That same recovery phrase can be used as the secret for your full backups, see <a href="export-backup.html">Exporting and backing up</a>.</p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1068" poster="../../media/tutorials/account-sync.jpg" aria-label="Creating an account to sync your devices">
+<source src="../../media/tutorials/account-sync.en.mp4" type="video/mp4">
+<track kind="captions" src="../../media/tutorials/account-sync.en.vtt" srclang="en" label="English">
+</video>
+<figcaption><strong>Creating an account to sync your devices.</strong> Excerpt from the October 12, 2026 webinar, recorded with version 1.2.2 of the app. Synthetic voice translated from French, original voice in the background.</figcaption>
+<details class="doc-video-transcript"><summary>Read the transcript</summary><p>There. So, the settings, here we are. And there&#x27;s a feature here called &quot;read on my other devices&quot;. Here you can create an account or join an existing account if you&#x27;ve already created it on another device. For example, on a tablet, and you want to get your account on your phone. So you create an account with an email and a password, and then it shows you all the information needed to sign in from your other devices and get all your books back. And there you go. I know a few users have already set this up. In particular, the developer who contacted me last week suggested some nice improvements, to be able to add several readers on the same account. I won&#x27;t go into detail, but there&#x27;s room to investigate and</p></details>
+</figure>
 <h2 id="what-syncs-and-what-does-not">What syncs, and what does not</h2>
 <p>Syncs: your books, authors, tags, collections, copies, loans, contacts and custom covers.</p>
 <p>Does not sync: device-specific settings, and the <strong>encrypted pairings with your contacts</strong>. Pairing is done device by device, by design: the key that links you to another library never leaves the device that created it.</p>

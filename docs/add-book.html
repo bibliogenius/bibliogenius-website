@@ -126,7 +126,57 @@
                 },
                 "publisher": {
                     "@id": "https://bibliogenius.org/#organization"
-                }
+                },
+                "video": [
+                    {
+                        "@id": "https://bibliogenius.org/docs/add-book.html#video-scan-first-book"
+                    },
+                    {
+                        "@id": "https://bibliogenius.org/docs/add-book.html#video-batch-scan"
+                    },
+                    {
+                        "@id": "https://bibliogenius.org/docs/add-book.html#video-add-book-manually"
+                    }
+                ]
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/docs/add-book.html#video-scan-first-book",
+                "name": "Scanner son premier livre",
+                "description": "Extrait du webinaire du 12 octobre 2026, tourné avec la version 1.2.2 de l'application.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/scan-first-book.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/scan-first-book.fr.mp4",
+                "uploadDate": "2026-10-12",
+                "duration": "PT58S",
+                "inLanguage": "fr",
+                "softwareVersion": "1.2.2",
+                "transcript": "l'application et hop, on tombe sur ça. Et maintenant, vas-y. Donc là, on a la possibilité de scanner son premier livre. Une fois qu'on aura déjà des livres, on pourra ici cliquer sur le petit raccourci. On voit l'icône, une espèce de code-barres. Je clique dessus. Et là, ensuite, je prends un livre au hasard. Et hop, attention. Et voilà. Donc, j'ai les infos de mon livre qui apparaissent dans un petit formulaire que je peux éditer. Comment tu as eu ces infos, Federico ? On a, voilà, on a différentes, différentes manières de catégoriser, ensuite, le livre qu'on a, qu'on a scanné. Là, en l'occurrence, c'est un roman, je le catégorise en roman. Ensuite, je ne vais pas rentrer dans le détail pour l'instant. Je vais enregistrer ma fiche. Et ensuite, je vais la voir apparaître dans mon catalogue. Je vais donner un autre exemple qui est instructif et qui va nous amener"
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/docs/add-book.html#video-batch-scan",
+                "name": "Scanner plusieurs livres à la suite",
+                "description": "Extrait du webinaire du 12 octobre 2026, tourné avec la version 1.2.2 de l'application.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/batch-scan.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/batch-scan.fr.mp4",
+                "uploadDate": "2026-10-12",
+                "duration": "PT34S",
+                "inLanguage": "fr",
+                "softwareVersion": "1.2.2",
+                "transcript": "félicitations à vous. Merci, et c'est une très bonne question, merci de la poser. En fait, là, vous avez une icône avec un éclair en haut, c'est un ensemble de raccourcis, des actions qu'on peut faire dans l'application, et parmi celles-là, il y a le scan en lot, et donc là, en fait, les scans s'enchaînent. J'ai pris beaucoup de livres sous la main, et en gros, si je fais ça, je devrais avoir un livre qui s'affiche, et voilà, on a la possibilité soit de vérifier avant l'enregistrement, vérifier la qualité des données, ou d'enregistrer directement et de passer au scan suivant."
+            },
+            {
+                "@type": "VideoObject",
+                "@id": "https://bibliogenius.org/docs/add-book.html#video-add-book-manually",
+                "name": "Ajouter un livre à la main",
+                "description": "Extrait du webinaire du 12 octobre 2026, tourné avec la version 1.2.2 de l'application.",
+                "thumbnailUrl": "https://bibliogenius.org/media/tutorials/add-book-manually.jpg",
+                "contentUrl": "https://bibliogenius.org/media/tutorials/add-book-manually.fr.mp4",
+                "uploadDate": "2026-10-12",
+                "duration": "PT98S",
+                "inLanguage": "fr",
+                "softwareVersion": "1.2.2",
+                "transcript": "catalogue. Je vais donner un autre exemple qui est instructif et qui va nous amener vers l'intégration manuelle d'un livre dans l'application. Et là, on voit, il y a un code-barres qui a été ajouté par Gibert Joseph. Et quand je vais scanner, je vais avoir un petit message me disant que le code-barres n'est pas valide. Dans ce cas-là, qu'est-ce que je vais faire ? Je vais ajouter le livre manuellement. Donc, soit là, ici, par le raccourci, soit j'ai la possibilité de le faire directement depuis l'accueil de ma bibliothèque. Ici, en cliquant sur le petit plus, l'icône plus. Et là, je vais aller chercher le livre en question. J'ai volontairement fait une faute d'orthographe pour vous montrer que, voilà, même si ce qu'on tape n'est pas parfait, on a normalement des données qui remontent. Alors là, on a l'effet démo, forcément. Ah, voilà, c'est bon. Donc, ensuite, je vais avoir un choix de différents résultats. Je vais prendre la première qui vient pour l'exemple. Et j'enregistre. Hop là, on a une couverture qui n'est pas exceptionnelle. Je vais voir si on m'en propose une autre. Allez, je vais choisir celle-ci."
             }
         ]
     }
@@ -438,6 +488,43 @@
             text-align: center;
         }
 
+        /* Tutorial video: portrait footage of the phone screen, kept narrow
+           so it never outgrows the reading column. */
+        .doc-content .doc-video {
+            margin: 1.75rem 0 2.25rem;
+            padding: clamp(0.75rem, 3vw, 1.5rem);
+            border-radius: 1rem;
+            background: #f1f5f9;
+        }
+
+        .doc-video video {
+            display: block;
+            width: 100%;
+            max-width: 20rem;
+            height: auto;
+            margin: 0 auto;
+            border: 1px solid #dbe1ea;
+            border-radius: 0.5rem;
+            background: #0f172a;
+        }
+
+        .doc-video figcaption {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .doc-video-transcript {
+            margin-top: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .doc-video-transcript summary {
+            cursor: pointer;
+            font-weight: 600;
+        }
+
         /* Convention for a paragraph holding two captures, same idea as the
            home page showcase: the FIRST image is the phone capture, the
            SECOND is the wide desktop capture. Below 700px only the phone
@@ -683,6 +770,22 @@
 <h2 id="scanner-un-code-barres">Scanner un code-barres</h2>
 <p>Ouvrez l'app et appuyez sur le bouton "+" en bas à droite, puis choisissez "Scanner".</p>
 <p>Pointez votre caméra vers le code-barres du livre. BiblioGenius le reconnaît automatiquement et récupère toutes les métadonnées (titre, auteur, couverture, etc.).</p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1068" poster="../media/tutorials/scan-first-book.jpg" aria-label="Scanner son premier livre">
+<source src="../media/tutorials/scan-first-book.fr.mp4" type="video/mp4">
+<track kind="captions" src="../media/tutorials/scan-first-book.fr.vtt" srclang="fr" label="Français">
+</video>
+<figcaption><strong>Scanner son premier livre.</strong> Extrait du webinaire du 12 octobre 2026, tourné avec la version 1.2.2 de l&#x27;application.</figcaption>
+<details class="doc-video-transcript"><summary>Lire la transcription</summary><p>l&#x27;application et hop, on tombe sur ça. Et maintenant, vas-y. Donc là, on a la possibilité de scanner son premier livre. Une fois qu&#x27;on aura déjà des livres, on pourra ici cliquer sur le petit raccourci. On voit l&#x27;icône, une espèce de code-barres. Je clique dessus. Et là, ensuite, je prends un livre au hasard. Et hop, attention. Et voilà. Donc, j&#x27;ai les infos de mon livre qui apparaissent dans un petit formulaire que je peux éditer. Comment tu as eu ces infos, Federico ? On a, voilà, on a différentes, différentes manières de catégoriser, ensuite, le livre qu&#x27;on a, qu&#x27;on a scanné. Là, en l&#x27;occurrence, c&#x27;est un roman, je le catégorise en roman. Ensuite, je ne vais pas rentrer dans le détail pour l&#x27;instant. Je vais enregistrer ma fiche. Et ensuite, je vais la voir apparaître dans mon catalogue. Je vais donner un autre exemple qui est instructif et qui va nous amener</p></details>
+</figure>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1068" poster="../media/tutorials/batch-scan.jpg" aria-label="Scanner plusieurs livres à la suite">
+<source src="../media/tutorials/batch-scan.fr.mp4" type="video/mp4">
+<track kind="captions" src="../media/tutorials/batch-scan.fr.vtt" srclang="fr" label="Français">
+</video>
+<figcaption><strong>Scanner plusieurs livres à la suite.</strong> Extrait du webinaire du 12 octobre 2026, tourné avec la version 1.2.2 de l&#x27;application.</figcaption>
+<details class="doc-video-transcript"><summary>Lire la transcription</summary><p>félicitations à vous. Merci, et c&#x27;est une très bonne question, merci de la poser. En fait, là, vous avez une icône avec un éclair en haut, c&#x27;est un ensemble de raccourcis, des actions qu&#x27;on peut faire dans l&#x27;application, et parmi celles-là, il y a le scan en lot, et donc là, en fait, les scans s&#x27;enchaînent. J&#x27;ai pris beaucoup de livres sous la main, et en gros, si je fais ça, je devrais avoir un livre qui s&#x27;affiche, et voilà, on a la possibilité soit de vérifier avant l&#x27;enregistrement, vérifier la qualité des données, ou d&#x27;enregistrer directement et de passer au scan suivant.</p></details>
+</figure>
 <h2 id="rechercher-par-titre-ou-isbn">Rechercher par titre ou ISBN</h2>
 <p>Vous pouvez aussi chercher un livre par son titre ou son numéro ISBN :</p>
 <ol>
@@ -694,6 +797,14 @@
 <h2 id="saisie-manuelle">Saisie manuelle</h2>
 <p>Si le livre n'est pas trouvé dans les catalogues, vous pouvez le créer manuellement en remplissant les champs titre, auteur, et autres informations.</p>
 <p><img loading="lazy" alt="Formulaire d'ajout de livre" src="images/add-book/add-book-form.png" /></p>
+<figure class="doc-video">
+<video controls preload="none" playsinline width="640" height="1068" poster="../media/tutorials/add-book-manually.jpg" aria-label="Ajouter un livre à la main">
+<source src="../media/tutorials/add-book-manually.fr.mp4" type="video/mp4">
+<track kind="captions" src="../media/tutorials/add-book-manually.fr.vtt" srclang="fr" label="Français">
+</video>
+<figcaption><strong>Ajouter un livre à la main.</strong> Extrait du webinaire du 12 octobre 2026, tourné avec la version 1.2.2 de l&#x27;application.</figcaption>
+<details class="doc-video-transcript"><summary>Lire la transcription</summary><p>catalogue. Je vais donner un autre exemple qui est instructif et qui va nous amener vers l&#x27;intégration manuelle d&#x27;un livre dans l&#x27;application. Et là, on voit, il y a un code-barres qui a été ajouté par Gibert Joseph. Et quand je vais scanner, je vais avoir un petit message me disant que le code-barres n&#x27;est pas valide. Dans ce cas-là, qu&#x27;est-ce que je vais faire ? Je vais ajouter le livre manuellement. Donc, soit là, ici, par le raccourci, soit j&#x27;ai la possibilité de le faire directement depuis l&#x27;accueil de ma bibliothèque. Ici, en cliquant sur le petit plus, l&#x27;icône plus. Et là, je vais aller chercher le livre en question. J&#x27;ai volontairement fait une faute d&#x27;orthographe pour vous montrer que, voilà, même si ce qu&#x27;on tape n&#x27;est pas parfait, on a normalement des données qui remontent. Alors là, on a l&#x27;effet démo, forcément. Ah, voilà, c&#x27;est bon. Donc, ensuite, je vais avoir un choix de différents résultats. Je vais prendre la première qui vient pour l&#x27;exemple. Et j&#x27;enregistre. Hop là, on a une couverture qui n&#x27;est pas exceptionnelle. Je vais voir si on m&#x27;en propose une autre. Allez, je vais choisir celle-ci.</p></details>
+</figure>
             </article>
 
             <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="doc-sidebar">
