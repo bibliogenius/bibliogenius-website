@@ -9,7 +9,7 @@ You can import books from Gleeph, Goodreads, Babelio, or any CSV file. This allo
 
 ## Supported import sources
 
-- **Gleeph**: export your books from the Gleeph app
+- **Gleeph**: the export cannot be downloaded from the app, you have to request it from Gleeph; you then receive a file to import here
 - **Goodreads**: use the Goodreads CSV export
 - **Babelio**: export your Babelio library
 - **CSV or XLSX file**: any file with title/author/ISBN columns

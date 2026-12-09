@@ -9,7 +9,7 @@ Vous pouvez importer des livres depuis Gleeph, Goodreads, Babelio ou n'importe q
 
 ## Sources d'import supportées
 
-- **Gleeph** : exportez vos livres depuis l'app Gleeph
+- **Gleeph** : l'export ne se télécharge pas depuis l'app, il faut en faire la demande à Gleeph ; vous recevez ensuite un fichier à importer ici
 - **Goodreads** : utilisez l'export CSV de Goodreads
 - **Babelio** : exportez votre bibliothèque Babelio
 - **Fichier CSV ou XLSX** : tout fichier avec des colonnes titre/auteur/ISBN
