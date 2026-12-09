@@ -35,3 +35,12 @@ Wenn das Buch in den Katalogen nicht zu finden ist, legen Sie es von Hand an und
 ![Formular zum Hinzufügen eines Buches](images/add-book-form.png)
 
 {{video:add-book-manually}}
+
+## Ein Cover im Web finden
+
+Ein Buch ohne Cover, oder mit einem Cover, das Ihnen nicht gefällt? Tippen Sie im Buchformular neben dem Cover auf **„Web“**: Das Fenster **„Cover von einer Webseite“** öffnet sich.
+
+- **Auf der Website des Verlags.** Ist der Verlag des Buches bekannt, startet die Schaltfläche **„Auf … suchen“** mit dem Namen seiner Website die Suche; diese Website sieht dann, welches Buch gesucht wird. Aus Vorsicht wird eine Website, die automatische Zugriffe ausdrücklich ablehnt, nicht durchsucht.
+- **Von Hand.** Andernfalls suchen Sie das Cover in Ihrem Browser, auf der Website des Verlags, einer Buchhandlung oder anderswo, kopieren die Adresse der Seite oder des Bilds und fügen sie in das Feld **„Adresse der Seite oder des Bilds“** ein. Tippen Sie auf **„Holen“**, dann auf **„Dieses Cover verwenden“**.
+
+{{video:web-cover}}

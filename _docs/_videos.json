@@ -180,5 +180,25 @@
       "fr": "Le jeu de Memory avec vos couvertures",
       "en": "The Memory game with your covers"
     }
+  },
+  "web-cover": {
+    "recorded": "2026-12-07",
+    "app_version": "1.5.1",
+    "duration": 57,
+    "width": 640,
+    "height": 1078,
+    "dubbed": [
+      "en",
+      "es"
+    ],
+    "title": {
+      "fr": "Trouver une couverture sur le web",
+      "en": "Finding a cover on the web",
+      "es": "Encontrar una portada en la web",
+      "de": "Ein Cover im Web finden"
+    },
+    "subtitled": [
+      "de"
+    ]
   }
 }

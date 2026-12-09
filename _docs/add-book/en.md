@@ -35,3 +35,12 @@ If the book is not found in the catalogs, you can create it manually by filling 
 ![Add book form](images/add-book-form.png)
 
 {{video:add-book-manually}}
+
+## Finding a cover on the web
+
+A book with no cover, or a cover you do not like? In the book form, tap **"Web"** next to the cover: the **"Cover from a web page"** window opens.
+
+- **On the publisher's site.** When the book's publisher is known, the **"Search on"** button followed by its site's name starts the search; that site then sees which book is looked for. To be careful, the search does not run on a site that explicitly refuses automated access.
+- **By hand.** Otherwise, find the cover in your browser, on the publisher's site, a bookshop's or elsewhere, copy the page address or the image address, and paste it into the **"Page or image address"** field. Tap **"Get cover"**, then **"Use this cover"**.
+
+{{video:web-cover}}

@@ -35,3 +35,12 @@ Si el libro no aparece en los catálogos, puedes crearlo a mano rellenando el t�
 ![Formulario de alta de libro](images/add-book-form.png)
 
 {{video:add-book-manually}}
+
+## Encontrar una portada en la web
+
+¿Un libro sin portada, o con una portada que no te gusta? En el formulario del libro, pulsa **«Web»** junto a la portada: se abre la ventana **«Portada desde una página web»**.
+
+- **En el sitio de la editorial.** Cuando se conoce la editorial del libro, el botón **«Buscar en»** seguido del nombre de su sitio lanza la búsqueda; ese sitio ve entonces qué libro se busca. Por prudencia, la búsqueda no se hace en un sitio que rechaza explícitamente los accesos automáticos.
+- **A mano.** Si no, busca la portada en tu navegador, en el sitio de la editorial, de una librería o en otro, copia la dirección de la página o la de la imagen y pégala en el campo **«Dirección de la página o de la imagen»**. Pulsa **«Obtener»** y luego **«Usar esta portada»**.
+
+{{video:web-cover}}

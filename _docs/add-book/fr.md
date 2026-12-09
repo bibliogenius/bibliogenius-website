@@ -35,3 +35,12 @@ Si le livre n'est pas trouvé dans les catalogues, vous pouvez le créer manuell
 ![Formulaire d'ajout de livre](images/add-book-form.png)
 
 {{video:add-book-manually}}
+
+## Trouver une couverture sur le web
+
+Un livre sans couverture, ou avec une couverture qui ne vous plaît pas ? Dans le formulaire du livre, touchez **« Web »** à côté de la couverture : la fenêtre **« Couverture depuis une page web »** s'ouvre.
+
+- **Sur le site de l'éditeur.** Quand l'éditeur du livre est connu, le bouton **« Chercher sur »** suivi du nom de son site lance la recherche ; ce site voit alors quel livre est cherché. Par prudence, la recherche ne se fait pas sur un site qui refuse explicitement les accès automatiques.
+- **À la main.** Sinon, trouvez la couverture dans votre navigateur, sur le site de l'éditeur, d'un libraire ou ailleurs, copiez l'adresse de la page ou celle de l'image, et collez-la dans le champ **« Adresse de la page ou de l'image »**. Touchez **« Récupérer »**, puis **« Utiliser cette couverture »**.
+
+{{video:web-cover}}
