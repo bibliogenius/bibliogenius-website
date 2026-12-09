@@ -41,7 +41,7 @@ El mismo modo selección funciona en toda la biblioteca: una pulsación larga so
 
 Desde la ficha de un libro, al editarla, el campo de estanterías abre **«Elegir estanterías»**: se pueden elegir varias, y las usadas recientemente aparecen primero. Escribe un nombre para buscar una estantería, o para crearla en el momento, en el primer nivel o dentro de otra estantería.
 
-## Encontrar un libro en casa
+## Ordenar por habitación para encontrar un libro en casa
 
 Una estantería también puede ser un lugar. Crea una estantería por habitación, «Salón» o «Dormitorio», y, si quieres afinar, una subestantería por mueble: «Salón» y, dentro, «Librería de arriba». Como un libro puede estar en varias estanterías, conserva al lado tus estanterías por tema: un libro de historia puede estar a la vez en «Historia» y en «Salón».
 

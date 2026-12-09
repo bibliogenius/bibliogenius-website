@@ -41,7 +41,7 @@ Le même mode sélection marche partout dans la bibliothèque : un appui long su
 
 Depuis la fiche d'un livre, en modification, le champ des étagères ouvre **« Choisir les étagères »** : plusieurs sont possibles, et les étagères utilisées récemment sont proposées en premier. Tapez un nom pour chercher une étagère, ou pour la créer sur place, au premier niveau ou dans une autre étagère.
 
-## Retrouver un livre chez soi
+## Ranger par pièce pour retrouver un livre chez soi
 
 Une étagère peut aussi être un endroit. Créez une étagère par pièce, « Salon » ou « Chambre », puis, si vous voulez être précis, une sous-étagère par meuble : « Salon », puis « Bibliothèque du haut » dedans. Comme un livre peut être sur plusieurs étagères, gardez à côté vos étagères par thème : un livre d'histoire peut être à la fois sur « Histoire » et sur « Salon ».
 

@@ -41,7 +41,7 @@ Derselbe Auswahlmodus funktioniert überall in der Bibliothek: Ein langes Drück
 
 Auf der Seite eines Buches öffnet das Regalfeld beim Bearbeiten **„Regale wählen“**: Mehrere sind möglich, und zuletzt verwendete Regale stehen oben. Tippen Sie einen Namen ein, um ein Regal zu finden oder es direkt anzulegen, auf der obersten Ebene oder in einem anderen Regal.
 
-## Ein Buch zu Hause wiederfinden
+## Nach Zimmern ordnen, um ein Buch zu Hause wiederzufinden
 
 Ein Regal kann auch ein Ort sein. Legen Sie ein Regal pro Zimmer an, „Wohnzimmer“ oder „Schlafzimmer“, und wenn Sie es genau wollen, ein Unterregal pro Möbelstück: „Wohnzimmer“, darin „Oberes Bücherregal“. Da ein Buch in mehreren Regalen stehen kann, behalten Sie Ihre Themenregale daneben: Ein Geschichtsbuch kann zugleich in „Geschichte“ und in „Wohnzimmer“ stehen.
 

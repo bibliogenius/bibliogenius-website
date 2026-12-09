@@ -41,7 +41,7 @@ The same selection mode works everywhere in the library: a long press on a book 
 
 From a book's page, when editing, the shelves field opens **"Choose shelves"**: several are possible, and recently used shelves come first. Type a name to find a shelf, or to create it on the spot, at the first level or inside another shelf.
 
-## Finding a book at home
+## Shelving by room to find a book at home
 
 A shelf can also be a place. Create one shelf per room, "Living room" or "Bedroom", then, if you want to be precise, one sub-shelf per bookcase: "Living room", then "Top bookcase" inside it. Since a book can sit on several shelves, keep your topic shelves alongside: a history book can be on both "History" and "Living room".
 
