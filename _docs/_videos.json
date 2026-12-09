@@ -17,7 +17,13 @@
     },
     "subtitled": [
       "de"
-    ]
+    ],
+    "description": {
+      "fr": "Scanner le code-barres d'un premier livre, vérifier la fiche que l'application propose, puis l'enregistrer dans son catalogue.",
+      "en": "Scanning the barcode of a first book, checking the record the app suggests, then saving it to the catalogue.",
+      "es": "Escanear el código de barras de un primer libro, revisar la ficha que propone la aplicación y guardarla en el catálogo.",
+      "de": "Den Barcode eines ersten Buchs scannen, den vorgeschlagenen Eintrag prüfen und im Katalog speichern."
+    }
   },
   "batch-scan": {
     "recorded": "2026-10-12",
@@ -37,7 +43,13 @@
     },
     "subtitled": [
       "de"
-    ]
+    ],
+    "description": {
+      "fr": "Scanner plusieurs livres à la suite depuis les raccourcis : chaque livre est vérifié avant enregistrement, ou enregistré directement pour passer au suivant.",
+      "en": "Scanning several books in a row from the shortcuts: each book is checked before saving, or saved straight away to move on to the next one.",
+      "es": "Escanear varios libros seguidos desde los atajos: cada libro se revisa antes de guardarlo, o se guarda directamente para pasar al siguiente.",
+      "de": "Mehrere Bücher nacheinander über die Abkürzungen scannen: jedes Buch wird vor dem Speichern geprüft oder direkt gespeichert, um zum nächsten zu gehen."
+    }
   },
   "add-book-manually": {
     "recorded": "2026-10-12",
@@ -57,7 +69,13 @@
     },
     "subtitled": [
       "de"
-    ]
+    ],
+    "description": {
+      "fr": "Quand le code-barres n'est pas reconnu : ajouter le livre à la main en le cherchant par son titre, même mal orthographié, puis choisir une autre couverture.",
+      "en": "When the barcode is not recognised: adding the book by hand by searching for its title, even misspelled, then picking another cover.",
+      "es": "Cuando el código de barras no se reconoce: añadir el libro a mano buscándolo por su título, aunque esté mal escrito, y elegir otra portada.",
+      "de": "Wenn der Barcode nicht erkannt wird: das Buch von Hand über die Titelsuche hinzufügen, auch mit Tippfehler, und ein anderes Cover wählen."
+    }
   },
   "add-sub-shelf": {
     "recorded": "2026-12-07",
@@ -77,7 +95,13 @@
     },
     "subtitled": [
       "de"
-    ]
+    ],
+    "description": {
+      "fr": "Créer une sous-étagère depuis le menu d'une étagère, puis y ranger plusieurs livres avec « Ajouter à… ».",
+      "en": "Creating a sub-shelf from a shelf's menu, then filing several books on it at once.",
+      "es": "Crear una subestantería desde el menú de una estantería y colocar en ella varios libros a la vez.",
+      "de": "Ein Unterregal über das Menü eines Regals anlegen und mehrere Bücher auf einmal hineinstellen."
+    }
   },
   "bulk-shelving": {
     "recorded": "2026-12-07",
@@ -97,7 +121,13 @@
     },
     "subtitled": [
       "de"
-    ]
+    ],
+    "description": {
+      "fr": "Ranger beaucoup de livres d'un coup : partir du bandeau « À ranger », sélectionner plusieurs livres ou tous, puis les ajouter à une étagère.",
+      "en": "Shelving many books at once: starting from the list of books without a shelf, selecting several or all of them, then adding them to a shelf.",
+      "es": "Ordenar muchos libros de una vez: partir de la lista de libros sin estantería, seleccionar varios o todos y añadirlos a una estantería.",
+      "de": "Viele Bücher auf einmal einräumen: von der Liste der Bücher ohne Regal ausgehen, mehrere oder alle auswählen und einem Regal hinzufügen."
+    }
   },
   "shelves-vs-collections": {
     "recorded": "2026-12-07",
@@ -111,6 +141,10 @@
     "title": {
       "fr": "Étagères et collections : la différence",
       "en": "Shelves and collections: the difference"
+    },
+    "description": {
+      "fr": "La différence entre les étagères, organisées sur plusieurs niveaux avec des sous-étagères, et les collections, simples listes à un seul niveau, avec l'exemple d'une série en trois tomes.",
+      "en": "The difference between shelves, organised on several levels with sub-shelves, and collections, plain single-level lists, with the example of a three-volume series."
     }
   },
   "add-contact": {
@@ -131,7 +165,13 @@
     },
     "subtitled": [
       "de"
-    ]
+    ],
+    "description": {
+      "fr": "Ajouter un contact en scannant son QR code d'invitation, parcourir sa bibliothèque, lui demander un emprunt et le joindre s'il a indiqué ses coordonnées.",
+      "en": "Adding a contact by scanning their invitation QR code, browsing their library, asking to borrow a book and reaching them if they shared contact details.",
+      "es": "Añadir un contacto escaneando su código QR de invitación, recorrer su biblioteca, pedirle un préstamo y escribirle si ha indicado sus datos de contacto.",
+      "de": "Einen Kontakt über seinen Einladungs-QR-Code hinzufügen, seine Bibliothek ansehen, eine Ausleihe anfragen und ihn erreichen, wenn er Kontaktdaten angegeben hat."
+    }
   },
   "account-sync": {
     "recorded": "2026-10-12",
@@ -145,6 +185,10 @@
     "title": {
       "fr": "Créer un compte pour synchroniser ses appareils",
       "en": "Creating an account to sync your devices"
+    },
+    "description": {
+      "fr": "Créer un compte depuis les paramètres, ou en rejoindre un déjà créé, pour retrouver ses livres sur ses autres appareils.",
+      "en": "Creating an account from the settings, or joining an existing one, to find your books on your other devices."
     }
   },
   "private-book": {
@@ -165,7 +209,13 @@
     },
     "subtitled": [
       "de"
-    ]
+    ],
+    "description": {
+      "fr": "Activer l'option « Livre privé » sur une fiche pour que ce livre ne soit pas visible par ses contacts.",
+      "en": "Turning on the private book option on a record so that the book is not visible to your contacts.",
+      "es": "Activar la opción de libro privado en una ficha para que ese libro no sea visible para los contactos.",
+      "de": "Die Option „Privates Buch“ in einem Eintrag aktivieren, damit das Buch für die eigenen Kontakte nicht sichtbar ist."
+    }
   },
   "games": {
     "recorded": "2026-10-12",
@@ -179,6 +229,10 @@
     "title": {
       "fr": "Le jeu de Memory avec vos couvertures",
       "en": "The Memory game with your covers"
+    },
+    "description": {
+      "fr": "Une partie du jeu de Memory joué avec les couvertures de sa propre bibliothèque, et ses niveaux de difficulté.",
+      "en": "A round of the Memory game played with the covers of your own library, and its difficulty levels."
     }
   },
   "web-cover": {
@@ -199,6 +253,12 @@
     },
     "subtitled": [
       "de"
-    ]
+    ],
+    "description": {
+      "fr": "Compléter un livre sans couverture : recherche automatique sur le site de l'éditeur, ou collage de l'adresse d'une page ou d'une image trouvée ailleurs.",
+      "en": "Completing a book with no cover: automatic search on the publisher's website, or pasting the address of a page or image found elsewhere.",
+      "es": "Completar un libro sin portada: búsqueda automática en el sitio de la editorial, o pegar la dirección de una página o de una imagen encontrada en otro sitio.",
+      "de": "Ein Buch ohne Cover ergänzen: automatische Suche auf der Website des Verlags oder Einfügen der Adresse einer Seite oder eines Bilds von anderswo."
+    }
   }
 }

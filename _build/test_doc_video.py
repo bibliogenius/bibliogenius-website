@@ -125,6 +125,20 @@ class EmbedTests(unittest.TestCase):
             'https://example.org/media/tutorials/bulk-shelving.fr.mp4')
         self.assertEqual(node['transcript'], 'Bonjour à tous. On range.')
 
+    def test_schema_description_says_what_the_video_shows(self):
+        entry = dict(CATALOGUE['bulk-shelving'],
+                     description={'fr': 'Ranger cinquante livres.'})
+        self.assertEqual(
+            dv.description_text(entry, 'fr', UI_FR),
+            'Ranger cinquante livres. '
+            + dv.caption_text(entry, 'fr', UI_FR))
+
+    def test_schema_description_falls_back_to_the_caption(self):
+        entry = CATALOGUE['bulk-shelving']
+        self.assertEqual(
+            dv.description_text(entry, 'fr', UI_FR),
+            dv.caption_text(entry, 'fr', UI_FR))
+
     def test_missing_video_file_is_a_warning(self):
         _, _, warnings = self._embed('<p>{{video:bulk-shelving}}</p>')
         self.assertIn('missing media/tutorials/bulk-shelving.fr.mp4', warnings)

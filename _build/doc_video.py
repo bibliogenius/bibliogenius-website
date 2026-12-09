@@ -4,7 +4,9 @@ A guide places a video with a line of its own in the Markdown source:
 
     {{video:bulk-shelving}}
 
-The id points at an entry of `_docs/_videos.json`. The page gets a native
+The id points at an entry of `_docs/_videos.json`. An entry may carry a
+`description` per language, one sentence on what the video shows, used in the
+structured data. The page gets a native
 `<video>` element (no third-party player, nothing fetched before the visitor
 presses play), a captions track, a caption line stating where the footage
 comes from and which app version it shows, and the transcript as text.
@@ -106,6 +108,17 @@ def caption_text(entry, lang, ui):
     return text.strip()
 
 
+def description_text(entry, lang, ui):
+    """What the video shows, then where it comes from.
+
+    Without a description of its own a video falls back to the caption,
+    which is the same sentence for every video recorded on the same day.
+    """
+    shown = entry.get('description', {}).get(lang, '')
+    text = f'{shown} {caption_text(entry, lang, ui)}'.strip()
+    return text or entry['title'][lang]
+
+
 def render_video(video_id, entry, lang, ui, root_path, transcript):
     """The <figure> that replaces a directive."""
     base = f'{root_path}{MEDIA_PATH}/{video_id}'
@@ -143,7 +156,7 @@ def schema_node(video_id, entry, lang, ui, base_url, page_url, transcript):
         '@type': 'VideoObject',
         '@id': f'{page_url}#video-{video_id}',
         'name': entry['title'][lang],
-        'description': caption_text(entry, lang, ui) or entry['title'][lang],
+        'description': description_text(entry, lang, ui),
         'thumbnailUrl': f'{media}.jpg',
         'contentUrl': f'{media}.{audio_lang(entry, lang)}.mp4',
         'uploadDate': entry.get('published', entry['recorded']),
