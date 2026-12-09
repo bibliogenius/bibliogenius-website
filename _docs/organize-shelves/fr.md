@@ -7,9 +7,9 @@ group: library
 
 **Étagère : où vous rangez un livre.** Par thème, par pièce, par genre. Un livre peut être sur plusieurs étagères, et une étagère peut en contenir d'autres.
 
-**Collection : une liste de livres qui vont ensemble, dans un ordre.** Les tomes d'une série, une sélection à prêter, vos favoris. Voir [Mes collections](collections.html).
+**Collection : une liste de livres qui vont ensemble.** Les tomes d'une série, une sélection à prêter, vos favoris. Voir [Mes collections](collections.html).
 
-L'ordre compte ? Une collection. Sinon, une étagère.
+Une étagère, c'est un rayon. Une collection, c'est une liste.
 
 ![L'onglet Étagères sur téléphone : chaque étagère en carte, avec ses couvertures et son nombre de livres, et le bouton Organiser](images/shelves-tab-mobile.jpg)
 
@@ -70,3 +70,7 @@ Une étagère dont tous les livres sont hors de la vue par défaut reste listée
 À l'ajout comme à la modification d'un livre, BiblioGenius propose une liste fermée de genres (roman policier, science-fiction, biographie, bande dessinée...), avec un second niveau pour préciser. Choisir un genre range le livre sur l'étagère correspondante ; un nouveau genre crée son étagère au premier niveau.
 
 C'est un raccourci, pas une obligation : l'étagère n'est créée qu'au moment où vous choisissez le genre, et vos propres étagères ne sont jamais modifiées. Vous pouvez ignorer les suggestions et continuer à classer entièrement à la main.
+
+## Pour aller plus loin
+
+Le billet [Comment ranger ses livres et les retrouver, en cinq questions](https://bibliogenius.org/blog/comment-ranger-ses-livres/) reprend ces gestes dans l'ordre où l'on se pose les questions.

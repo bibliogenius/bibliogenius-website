@@ -7,9 +7,9 @@ group: library
 
 **Regal: wo Sie ein Buch einordnen.** Nach Thema, nach Raum, nach Genre. Ein Buch kann in mehreren Regalen stehen, und ein Regal kann weitere enthalten.
 
-**Sammlung: eine Liste von Büchern, die zusammengehören, in einer Reihenfolge.** Die Bände einer Reihe, eine Auswahl zum Verleihen, Ihre Favoriten.
+**Sammlung: eine Liste von Büchern, die zusammengehören.** Die Bände einer Reihe, eine Auswahl zum Verleihen, Ihre Favoriten.
 
-Zählt die Reihenfolge? Eine Sammlung. Sonst ein Regal.
+Ein Regal ist ein Ort. Eine Sammlung ist eine Liste.
 
 ![Der Reiter Regale auf dem Smartphone: jedes Regal als Karte, mit seinen Covern und der Zahl der Bücher, und die Schaltfläche Organisieren (französische Oberfläche)](images/shelves-tab-mobile.jpg)
 

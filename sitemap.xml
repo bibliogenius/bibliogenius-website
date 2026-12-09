@@ -227,7 +227,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/en/docs/reading-progress.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -287,7 +287,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/es/docs/reading-progress.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -397,7 +397,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/docs/reading-progress.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -483,6 +483,16 @@
   <url>
     <loc>https://bibliogenius.org/blog/bibliotheque-partout/</loc>
     <lastmod>2026-07-06</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bibliogenius.org/blog/en/how-to-organize-your-books/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bibliogenius.org/blog/es/como-organizar-tus-libros/</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
   </url>
   <url>

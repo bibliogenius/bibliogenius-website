@@ -42,3 +42,7 @@ Under the book's title, tap the status shown, for example "To Read", then pick a
 The **Statistics** screen counts the books you have read and tracks your reading goal for the year. Enough to watch the pile go down and the counter go up.
 
 ![Statistics screen with the number of books read and the yearly goal](images/statistics.png)
+
+## Going further
+
+The post [How to organize your books and find them again, in five questions](https://bibliogenius.org/blog/en/how-to-organize-your-books/) ties the to-read pile to the way you shelve your books.

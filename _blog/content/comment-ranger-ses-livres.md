@@ -6,6 +6,7 @@ updated = 2026-12-09
 template = "blog/page.html"
 
 [extra]
+og_image = "https://bibliogenius.org/blog/images/ranger-ses-livres-fr.png"
 tags = ["guide", "étagères"]
 +++
 

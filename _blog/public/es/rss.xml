@@ -7,7 +7,49 @@
       <generator>Zola</generator>
       <language>es</language>
       <atom:link href="https://bibliogenius.org/blog/es/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Wed, 19 Aug 2026 00:00:00 +0000</lastBuildDate>
+      <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>Cómo organizar tus libros y encontrarlos, en cinco preguntas</title>
+          <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://bibliogenius.org/blog/es/como-organizar-tus-libros/</link>
+          <guid>https://bibliogenius.org/blog/es/como-organizar-tus-libros/</guid>
+          <description xml:base="https://bibliogenius.org/blog/es/como-organizar-tus-libros/">&lt;p&gt;Para organizar tus libros y encontrarlos, basta con anotar una vez dónde está cada uno, por tema o por habitación, y mantener ese orden al día sin dedicarle las tardes. BiblioGenius, la aplicación gratuita para catalogar, ordenar y prestar tus libros, lo hace con estanterías: una estantería es un lugar, donde guardas un libro.&lt;&#x2F;p&gt;
+&lt;p&gt;Aquí van cinco preguntas que surgen al ordenar una biblioteca en casa. Vienen del seminario web celebrado en francés el 7 de diciembre de 2026, de su programa y de la conversación de esa tarde. Cada respuesta remite a la guía paso a paso, con un vídeo corto cuando existe.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;como-colocar-cincuenta-libros-de-una-vez&quot;&gt;¿Cómo colocar cincuenta libros de una vez?&lt;&#x2F;h2&gt;
+&lt;p&gt;En BiblioGenius colocas varios libros de una sola vez con la tarjeta &lt;strong&gt;«Por colocar»&lt;&#x2F;strong&gt;. Está arriba de la pestaña &lt;strong&gt;Estanterías&lt;&#x2F;strong&gt; y cuenta los libros que no están en ninguna estantería, por ejemplo después de escanear toda una caja.&lt;&#x2F;p&gt;
+&lt;ol&gt;
+&lt;li&gt;Toca la tarjeta &lt;strong&gt;«Por colocar»&lt;&#x2F;strong&gt;: los libros se abren ya en modo selección.&lt;&#x2F;li&gt;
+&lt;li&gt;Marca los libros que quieras, o toca &lt;strong&gt;«Seleccionar todo»&lt;&#x2F;strong&gt;.&lt;&#x2F;li&gt;
+&lt;li&gt;Toca &lt;strong&gt;«Añadir a…»&lt;&#x2F;strong&gt; y elige la estantería.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;p&gt;El número baja a medida que colocas, y la tarjeta desaparece cuando todo está colocado. En el resto de la biblioteca, una pulsación larga sobre un libro abre el mismo modo selección.&lt;&#x2F;p&gt;
+&lt;p&gt;¿Una novela que también es un libro de historia? Va en las dos estanterías. En BiblioGenius, un libro puede estar en varias estanterías a la vez.&lt;&#x2F;p&gt;
+&lt;p&gt;La guía y su vídeo de menos de dos minutos: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;es&#x2F;docs&#x2F;organize-shelves.html#colocar-los-libros-que-no-tienen-estanteria&quot;&gt;Colocar los libros que no tienen estantería&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;se-pueden-crear-estanterias-dentro-de-estanterias&quot;&gt;¿Se pueden crear estanterías dentro de estanterías?&lt;&#x2F;h2&gt;
+&lt;p&gt;Sí. En BiblioGenius, una estantería puede contener otras, en varios niveles: «Novelas», luego «Policiacas» dentro, luego «Nórdicas».&lt;&#x2F;p&gt;
+&lt;p&gt;Para crear una sub-estantería, entra en la estantería, abre el menú &lt;strong&gt;«…»&lt;&#x2F;strong&gt; de su página y elige &lt;strong&gt;«Añadir sub-estantería»&lt;&#x2F;strong&gt;. Así es como «Historia» acoge una estantería «Revolución francesa».&lt;&#x2F;p&gt;
+&lt;p&gt;Para revisar el conjunto, el botón &lt;strong&gt;«Organizar»&lt;&#x2F;strong&gt; de la pestaña Estanterías abre la pantalla &lt;strong&gt;«Organizar las estanterías»&lt;&#x2F;strong&gt;, que muestra todas tus estanterías en árbol. Arrastra una estantería sobre otra para guardarla dentro (en el móvil, con una pulsación larga). Tras un movimiento o una eliminación, &lt;strong&gt;«Deshacer»&lt;&#x2F;strong&gt; devuelve la estantería a su sitio.&lt;&#x2F;p&gt;
+&lt;p&gt;La guía y su vídeo de un minuto: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;es&#x2F;docs&#x2F;organize-shelves.html#cada-estanteria-tiene-su-pagina&quot;&gt;Cada estantería tiene su página&lt;&#x2F;a&gt;, y después &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;es&#x2F;docs&#x2F;organize-shelves.html#reorganizar-tus-estanterias&quot;&gt;Reorganizar tus estanterías&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;como-ordenar-por-habitacion-para-encontrar-un-libro-en-casa&quot;&gt;¿Cómo ordenar por habitación para encontrar un libro en casa?&lt;&#x2F;h2&gt;
+&lt;p&gt;Crea una estantería por habitación, «Salón» o «Dormitorio», y, si quieres afinar, una sub-estantería por mueble: «Salón» y, dentro, «Librería de arriba». Conserva al lado tus estanterías por tema: un libro de historia puede estar a la vez en «Historia» y en «Salón».&lt;&#x2F;p&gt;
+&lt;p&gt;El día que busques un libro, búscalo por su título en tu biblioteca y abre su ficha. Sus estanterías aparecen arriba, en etiquetas. Toca una etiqueta para ver todo lo que está guardado en el mismo sitio.&lt;&#x2F;p&gt;
+&lt;p&gt;Un detalle útil: la aplicación no ve que un libro cambie de sitio. Cuando lo muevas en casa, muévelo también en la aplicación. Funciona muy bien con los libros que no se mueven, menos con los que circulan sin parar, como la pila de la mesilla.&lt;&#x2F;p&gt;
+&lt;p&gt;La guía: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;es&#x2F;docs&#x2F;organize-shelves.html#ordenar-por-habitacion-para-encontrar-un-libro-en-casa&quot;&gt;Ordenar por habitación para encontrar un libro en casa&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;como-encontrar-los-libros-que-aun-no-has-leido&quot;&gt;¿Cómo encontrar los libros que aún no has leído?&lt;&#x2F;h2&gt;
+&lt;p&gt;En BiblioGenius, cada libro tiene un estado de lectura: &lt;strong&gt;Por leer&lt;&#x2F;strong&gt;, &lt;strong&gt;Leyendo&lt;&#x2F;strong&gt;, &lt;strong&gt;Leído&lt;&#x2F;strong&gt; o &lt;strong&gt;Abandonado&lt;&#x2F;strong&gt;. Los libros en estado «Por leer» forman tu pila por leer.&lt;&#x2F;p&gt;
+&lt;p&gt;En el panel de control (pestaña «Resumen» en el móvil), la sección &lt;strong&gt;Por leer&lt;&#x2F;strong&gt; muestra cuántos libros te esperan, y &lt;strong&gt;«Ver todos por leer»&lt;&#x2F;strong&gt; abre la lista completa. Cuando empieces uno, pulsa &lt;strong&gt;«Empezar a leer»&lt;&#x2F;strong&gt; en su ficha: el libro pasa a «Leyendo» y sale de la pila él solo.&lt;&#x2F;p&gt;
+&lt;p&gt;La guía: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;es&#x2F;docs&#x2F;reading-progress.html#tu-pila-por-leer-por-fin-contada&quot;&gt;Tu pila por leer, por fin contada&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;estanteria-o-coleccion&quot;&gt;¿Estantería o colección?&lt;&#x2F;h2&gt;
+&lt;p&gt;Una estantería es un lugar. Una colección es una lista.&lt;&#x2F;p&gt;
+&lt;p&gt;La estantería dice dónde está guardado un libro: por tema, por género, por habitación. La colección agrupa libros que van juntos: una saga, un tema, un reto de lectura, una selección para pasar a alguien. Una colección también puede marcarse como serie: sus tomos aparecen entonces en orden.&lt;&#x2F;p&gt;
+&lt;p&gt;La guía, por ahora en inglés, con un vídeo de menos de un minuto: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;en&#x2F;docs&#x2F;collections.html&quot;&gt;How to use Collections&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;por-donde-empezar&quot;&gt;¿Por dónde empezar?&lt;&#x2F;h2&gt;
+&lt;p&gt;Empieza por la tarjeta «Por colocar», para dar una estantería a cada libro ya escaneado. Si te quedan libros por añadir, la guía &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;es&#x2F;docs&#x2F;add-book.html#escanear-un-codigo-de-barras&quot;&gt;Escanear un código de barras&lt;&#x2F;a&gt; muestra el gesto.&lt;&#x2F;p&gt;
+&lt;p&gt;¿Aún no tienes la aplicación? BiblioGenius es gratuita, en el móvil y en el ordenador: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;es&#x2F;#tester&quot;&gt;descargar BiblioGenius&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;Una estantería ordenada es un libro que se encuentra.&lt;&#x2F;p&gt;
+</description>
+      </item>
       <item>
           <title>BiblioGenius ya está en el App Store y Google Play</title>
           <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>

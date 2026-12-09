@@ -7,7 +7,49 @@
       <generator>Zola</generator>
       <language>en</language>
       <atom:link href="https://bibliogenius.org/blog/en/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Wed, 19 Aug 2026 00:00:00 +0000</lastBuildDate>
+      <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>How to organize your books and find them again, in five questions</title>
+          <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://bibliogenius.org/blog/en/how-to-organize-your-books/</link>
+          <guid>https://bibliogenius.org/blog/en/how-to-organize-your-books/</guid>
+          <description xml:base="https://bibliogenius.org/blog/en/how-to-organize-your-books/">&lt;p&gt;To organize your books and find them again, note once where each one lives, by theme or by room, then keep that order up to date without spending your evenings on it. BiblioGenius, the free app to catalogue, shelve and lend your books, does it with shelves: a shelf is a place, where you put a book.&lt;&#x2F;p&gt;
+&lt;p&gt;Here are five questions people ask when sorting their home library. They come from the webinar held in French on 7 December 2026, from its programme and from the conversation that evening. Each answer points to the step-by-step guide, with a short video when there is one.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;how-do-you-shelve-fifty-books-at-once&quot;&gt;How do you shelve fifty books at once?&lt;&#x2F;h2&gt;
+&lt;p&gt;In BiblioGenius, you shelve several books in one go with the &lt;strong&gt;&quot;To shelve&quot;&lt;&#x2F;strong&gt; card. It sits at the top of the &lt;strong&gt;Shelves&lt;&#x2F;strong&gt; tab and counts the books that are on no shelf, for instance after scanning a whole box.&lt;&#x2F;p&gt;
+&lt;ol&gt;
+&lt;li&gt;Tap the &lt;strong&gt;&quot;To shelve&quot;&lt;&#x2F;strong&gt; card: the books open already in selection mode.&lt;&#x2F;li&gt;
+&lt;li&gt;Tick the books you want, or tap &lt;strong&gt;&quot;Select all&quot;&lt;&#x2F;strong&gt;.&lt;&#x2F;li&gt;
+&lt;li&gt;Tap &lt;strong&gt;&quot;Add to…&quot;&lt;&#x2F;strong&gt; and pick the shelf.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;p&gt;The count goes down as you shelve, and the card disappears once everything is shelved. Elsewhere in the library, a long press on a book opens the same selection mode.&lt;&#x2F;p&gt;
+&lt;p&gt;A novel that is also a history book? It goes on both shelves. In BiblioGenius, a book can sit on several shelves at once.&lt;&#x2F;p&gt;
+&lt;p&gt;The guide and its video, under two minutes: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;en&#x2F;docs&#x2F;organize-shelves.html#shelving-books-that-have-no-shelf&quot;&gt;Shelving books that have no shelf&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;can-you-put-shelves-inside-shelves&quot;&gt;Can you put shelves inside shelves?&lt;&#x2F;h2&gt;
+&lt;p&gt;Yes. In BiblioGenius, a shelf can hold other shelves, over several levels: &quot;Novels&quot;, then &quot;Crime&quot; inside, then &quot;Nordic&quot;.&lt;&#x2F;p&gt;
+&lt;p&gt;To create a sub-shelf, step into the shelf, open the &lt;strong&gt;&quot;…&quot;&lt;&#x2F;strong&gt; menu of its page and choose &lt;strong&gt;&quot;Add Sub-Shelf&quot;&lt;&#x2F;strong&gt;. That is how &quot;History&quot; gets a &quot;French Revolution&quot; shelf.&lt;&#x2F;p&gt;
+&lt;p&gt;To review the whole picture, the &lt;strong&gt;&quot;Organize&quot;&lt;&#x2F;strong&gt; button of the Shelves tab opens the &lt;strong&gt;&quot;Organize shelves&quot;&lt;&#x2F;strong&gt; screen, which shows all your shelves as a tree. Drag a shelf onto another to file it inside (on a phone, with a long press). After a move or a deletion, &lt;strong&gt;&quot;Undo&quot;&lt;&#x2F;strong&gt; puts the shelf back where it was.&lt;&#x2F;p&gt;
+&lt;p&gt;The guide and its one-minute video: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;en&#x2F;docs&#x2F;organize-shelves.html#every-shelf-has-its-page&quot;&gt;Every shelf has its page&lt;&#x2F;a&gt;, then &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;en&#x2F;docs&#x2F;organize-shelves.html#rearranging-your-shelves&quot;&gt;Rearranging your shelves&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;how-do-you-shelve-by-room-to-find-a-book-at-home&quot;&gt;How do you shelve by room to find a book at home?&lt;&#x2F;h2&gt;
+&lt;p&gt;Create one shelf per room, &quot;Living room&quot; or &quot;Bedroom&quot;, then, if you want to be precise, one sub-shelf per bookcase: &quot;Living room&quot;, then &quot;Top bookcase&quot; inside it. Keep your topic shelves alongside: a history book can be on both &quot;History&quot; and &quot;Living room&quot;.&lt;&#x2F;p&gt;
+&lt;p&gt;The day you look for a book, search for its title in your library and open its page. Its shelves show at the top, as pills. Tap a pill to see everything stored in the same place.&lt;&#x2F;p&gt;
+&lt;p&gt;One useful caveat: the app does not see a book move. When you move it at home, move it in the app too. This works very well for books that stay put, less so for books that keep travelling, such as the bedside pile.&lt;&#x2F;p&gt;
+&lt;p&gt;The guide: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;en&#x2F;docs&#x2F;organize-shelves.html#shelving-by-room-to-find-a-book-at-home&quot;&gt;Shelving by room to find a book at home&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;how-do-you-find-the-books-you-have-not-read-yet&quot;&gt;How do you find the books you have not read yet?&lt;&#x2F;h2&gt;
+&lt;p&gt;In BiblioGenius, every book has a reading status: &lt;strong&gt;To Read&lt;&#x2F;strong&gt;, &lt;strong&gt;Reading&lt;&#x2F;strong&gt;, &lt;strong&gt;Read&lt;&#x2F;strong&gt; or &lt;strong&gt;Abandoned&lt;&#x2F;strong&gt;. The books marked &quot;To Read&quot; make up your to-read pile.&lt;&#x2F;p&gt;
+&lt;p&gt;On the dashboard (the &quot;Insights&quot; tab on a phone), the &lt;strong&gt;To Read&lt;&#x2F;strong&gt; section shows how many books are waiting for you, and &lt;strong&gt;&quot;See all to read&quot;&lt;&#x2F;strong&gt; opens the full list. When you start one, tap &lt;strong&gt;&quot;Start Reading&quot;&lt;&#x2F;strong&gt; on its page: the book moves to &quot;Reading&quot; and leaves the pile on its own.&lt;&#x2F;p&gt;
+&lt;p&gt;The guide: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;en&#x2F;docs&#x2F;reading-progress.html#your-to-read-pile-counted-at-last&quot;&gt;Your to-read pile, counted at last&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;shelf-or-collection-which-one&quot;&gt;Shelf or collection: which one?&lt;&#x2F;h2&gt;
+&lt;p&gt;A shelf is a place. A collection is a list.&lt;&#x2F;p&gt;
+&lt;p&gt;A shelf says where a book is kept: by theme, by genre, by room. A collection groups books that belong together: a saga, a theme, a reading challenge, a list to hand to someone. A collection can also be marked as a series: its volumes then appear in order.&lt;&#x2F;p&gt;
+&lt;p&gt;The guide and its video, under a minute: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;en&#x2F;docs&#x2F;collections.html&quot;&gt;How to use Collections&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;where-to-start&quot;&gt;Where to start?&lt;&#x2F;h2&gt;
+&lt;p&gt;Start with the &quot;To shelve&quot; card, to give a shelf to every book you have already scanned. If you still have books to add, the guide &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;en&#x2F;docs&#x2F;add-book.html#scan-a-barcode&quot;&gt;Scan a barcode&lt;&#x2F;a&gt; shows how.&lt;&#x2F;p&gt;
+&lt;p&gt;Not using the app yet? BiblioGenius is free, on phone and computer: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;en&#x2F;#tester&quot;&gt;download BiblioGenius&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;A tidy shelf is a book you can find.&lt;&#x2F;p&gt;
+</description>
+      </item>
       <item>
           <title>BiblioGenius is on the App Store and Google Play</title>
           <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>

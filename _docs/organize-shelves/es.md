@@ -7,9 +7,9 @@ group: library
 
 **Estantería: donde guardas un libro.** Por tema, por habitación, por género. Un libro puede estar en varias estanterías, y una estantería puede contener otras.
 
-**Colección: una lista de libros que van juntos, en un orden.** Los tomos de una serie, una selección para prestar, tus favoritos.
+**Colección: una lista de libros que van juntos.** Los tomos de una serie, una selección para prestar, tus favoritos.
 
-¿Importa el orden? Una colección. Si no, una estantería.
+Una estantería es un lugar. Una colección es una lista.
 
 ![La pestaña Estanterías en el móvil: cada estantería en una tarjeta, con sus portadas y su número de libros, y el botón Organizar (interfaz en francés)](images/shelves-tab-mobile.jpg)
 
@@ -64,3 +64,7 @@ En la página de una estantería, **«Reordenar estantería»** cambia el orden 
 Al añadir o editar un libro, BiblioGenius propone una lista cerrada de géneros (novela negra, ciencia ficción, biografía, cómic y demás), con un segundo nivel para afinar. Elegir un género coloca el libro en la estantería correspondiente.
 
 Es un atajo, no una obligación: la estantería solo se crea en el momento en que eliges el género, y tus propias estanterías nunca se tocan. Puedes ignorar las sugerencias y seguir clasificando todo a mano.
+
+## Para ir más lejos
+
+La entrada [Cómo organizar tus libros y encontrarlos, en cinco preguntas](https://bibliogenius.org/blog/es/como-organizar-tus-libros/) repasa estos gestos en el orden en que surgen las preguntas.

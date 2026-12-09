@@ -7,9 +7,9 @@ group: library
 
 **Shelf: where you put a book.** By theme, by room, by genre. A book can sit on several shelves, and a shelf can hold other shelves.
 
-**Collection: a list of books that belong together, in an order.** The volumes of a series, a selection to lend, your favorites. See [My collections](collections.html).
+**Collection: a list of books that belong together.** The volumes of a series, a selection to lend, your favorites. See [My collections](collections.html).
 
-Does the order matter? A collection. Otherwise, a shelf.
+A shelf is a place. A collection is a list.
 
 ![The Shelves tab on a phone: each shelf as a card, with its covers and book count, and the Organize button (French interface)](images/shelves-tab-mobile.jpg)
 
@@ -70,3 +70,7 @@ A shelf whose books all sit outside the default view stays listed, at zero, and 
 When adding or editing a book, BiblioGenius offers a closed list of genres (crime, science fiction, biography, comics and so on), with a second level to refine. Picking a genre files the book on the matching shelf.
 
 It is a shortcut, not an obligation: the shelf is only created when you pick the genre, and your own shelves are never touched. You can ignore the suggestions and keep filing everything by hand.
+
+## Going further
+
+The post [How to organize your books and find them again, in five questions](https://bibliogenius.org/blog/en/how-to-organize-your-books/) walks through these steps in the order the questions come up.

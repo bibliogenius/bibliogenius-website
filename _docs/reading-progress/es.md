@@ -42,3 +42,7 @@ Debajo del título del libro, toca el estado que aparece, por ejemplo «Por leer
 La pantalla **Estadísticas** cuenta los libros que has leído y sigue tu meta de lectura del año. Para ver cómo baja la pila y sube el contador.
 
 ![Pantalla de estadísticas con el número de libros leídos y la meta anual](images/statistics.png)
+
+## Para ir más lejos
+
+La entrada [Cómo organizar tus libros y encontrarlos, en cinco preguntas](https://bibliogenius.org/blog/es/como-organizar-tus-libros/) relaciona la pila por leer con la forma de colocar tus libros.

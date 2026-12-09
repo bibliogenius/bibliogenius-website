@@ -42,3 +42,7 @@ Sous le titre du livre, touchez le statut affiché, par exemple « À lire », p
 L'écran **Statistiques** compte vos livres lus et suit votre objectif de lecture de l'année. De quoi voir la pile descendre et le compteur monter.
 
 ![Écran Statistiques avec le nombre de livres lus et l'objectif annuel](images/statistics.png)
+
+## Pour aller plus loin
+
+Le billet [Comment ranger ses livres et les retrouver, en cinq questions](https://bibliogenius.org/blog/comment-ranger-ses-livres/) relie la pile à lire au rangement de vos étagères.
