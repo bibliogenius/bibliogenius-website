@@ -508,7 +508,7 @@ a {
 /* Test App Section */
 .test-app {
     padding: 4rem 1.5rem;
-    background-color: var(--bg-color);
+    background-color: var(--secondary-bg);
     text-align: center;
 }
 
