@@ -7,7 +7,7 @@ group: library
 
 **Regal: wo Sie ein Buch einordnen.** Nach Thema, nach Raum, nach Genre. Ein Buch kann in mehreren Regalen stehen, und ein Regal kann weitere enthalten.
 
-**Sammlung: eine Liste von Büchern, die zusammengehören.** Die Bände einer Reihe, eine Auswahl zum Verleihen, Ihre Favoriten.
+**Sammlung: eine Liste von Büchern, die zusammengehören.** Die Bände einer Reihe, eine Auswahl zum Verleihen, Ihre Favoriten. Siehe [Meine Sammlungen](collections.html).
 
 Ein Regal ist ein Ort. Eine Sammlung ist eine Liste.
 

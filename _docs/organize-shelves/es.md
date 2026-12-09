@@ -7,7 +7,7 @@ group: library
 
 **Estantería: donde guardas un libro.** Por tema, por habitación, por género. Un libro puede estar en varias estanterías, y una estantería puede contener otras.
 
-**Colección: una lista de libros que van juntos.** Los tomos de una serie, una selección para prestar, tus favoritos.
+**Colección: una lista de libros que van juntos.** Los tomos de una serie, una selección para prestar, tus favoritos. Ver [Mis colecciones](collections.html).
 
 Una estantería es un lugar. Una colección es una lista.
 

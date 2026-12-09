@@ -96,6 +96,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://bibliogenius.org/de/docs/collections.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://bibliogenius.org/de/docs/connect-friends.html</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
@@ -262,6 +267,11 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/es/docs/add-book.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bibliogenius.org/es/docs/collections.html</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
   </url>

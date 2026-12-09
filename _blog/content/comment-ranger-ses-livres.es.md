@@ -63,7 +63,7 @@ Una estantería es un lugar. Una colección es una lista.
 
 La estantería dice dónde está guardado un libro: por tema, por género, por habitación. La colección agrupa libros que van juntos: una saga, un tema, un reto de lectura, una selección para pasar a alguien. Una colección también puede marcarse como serie: sus tomos aparecen entonces en orden.
 
-La guía, por ahora en inglés, con un vídeo de menos de un minuto: [How to use Collections](https://bibliogenius.org/en/docs/collections.html).
+La guía y su vídeo de menos de un minuto, en francés con subtítulos: [Cómo usar las Colecciones](https://bibliogenius.org/es/docs/collections.html).
 
 ## ¿Por dónde empezar?
 

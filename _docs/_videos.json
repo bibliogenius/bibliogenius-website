@@ -140,11 +140,19 @@
     ],
     "title": {
       "fr": "Étagères et collections : la différence",
-      "en": "Shelves and collections: the difference"
+      "en": "Shelves and collections: the difference",
+      "es": "Estanterías y colecciones: la diferencia",
+      "de": "Regale und Sammlungen: der Unterschied"
     },
+    "subtitled": [
+      "es",
+      "de"
+    ],
     "description": {
       "fr": "La différence entre les étagères, organisées sur plusieurs niveaux avec des sous-étagères, et les collections, simples listes à un seul niveau, avec l'exemple d'une série en trois tomes.",
-      "en": "The difference between shelves, organised on several levels with sub-shelves, and collections, plain single-level lists, with the example of a three-volume series."
+      "en": "The difference between shelves, organised on several levels with sub-shelves, and collections, plain single-level lists, with the example of a three-volume series.",
+      "es": "La diferencia entre las estanterías, organizadas en varios niveles con sub-estanterías, y las colecciones, listas sencillas de un solo nivel, con el ejemplo de una serie de tres tomos.",
+      "de": "Der Unterschied zwischen Regalen, die sich mit Unterregalen über mehrere Ebenen gliedern, und Sammlungen, einfachen Listen mit einer Ebene, am Beispiel einer Reihe mit drei Bänden."
     }
   },
   "add-contact": {
