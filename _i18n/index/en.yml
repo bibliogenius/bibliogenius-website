@@ -43,7 +43,7 @@ feature_local_desc: Your data belongs to you. Everything stays on your device by
 feature_p2p_title: Network Sharing
 feature_p2p_desc: Lend your books to trusted friends or neighbors. Create a local and decentralized reading network.
 feature_e2ee_title: Encrypted & Private
-feature_e2ee_desc: "No tracking, no ads. Your data is end-to-end encrypted: no one can read it, not even the server."
+feature_e2ee_desc: "No tracking, no ads. Your library lives on your device, and the content of your account and backups is end-to-end encrypted. The guide “Where is my data stored” says everything our server sees."
 feature_modular_title: Modular
 feature_modular_desc: "An app that adapts to your needs: reader, family, association, librarian, bookseller, or teacher."
 
