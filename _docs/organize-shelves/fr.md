@@ -57,7 +57,7 @@ Rien n'est définitif sur le moment : après un déplacement ou une suppression,
 
 ## L'ordre des livres sur une étagère
 
-Sur la page d'une étagère, **« Réordonner l'étagère »** change l'ordre des livres par glisser-déposer, ou les trie par auteur avec A-Z. Une fois enregistré, cet ordre est celui de l'étagère : il tient quand vous la quittez et la rouvrez, et la modification d'un livre ne le défait pas. L'ordre est enregistré sur le livre, pas sur l'étagère : si un livre est rangé sur deux étagères, le déplacer dans l'une peut aussi changer sa place dans l'autre. Le menu de tri propose « Ordre de l'étagère » tant qu'une étagère est ouverte ; ailleurs, la bibliothèque reste triée par auteur ou par titre.
+Sur la page d'une étagère, le bouton aux deux flèches <svg aria-hidden="true" viewBox="0 0 24 24" width="1.2em" height="1.2em" style="vertical-align:-0.25em;fill:currentColor"><path d="M16 17.01V10h-2v7.01h-3L15 21l4-3.99h-3zM9 3L5 6.99h3V14h2V6.99h3L9 3z"/></svg>, à côté de **« Rangés ici »**, s'appelle **« Réordonner l'étagère »** (son nom s'affiche dans l'infobulle). Il change l'ordre des livres par glisser-déposer, ou les trie par auteur avec A-Z. Une fois enregistré, cet ordre est celui de l'étagère : il tient quand vous la quittez et la rouvrez, et la modification d'un livre ne le défait pas. L'ordre est enregistré sur le livre, pas sur l'étagère : si un livre est rangé sur deux étagères, le déplacer dans l'une peut aussi changer sa place dans l'autre. Le menu de tri propose « Ordre de l'étagère » tant qu'une étagère est ouverte ; ailleurs, la bibliothèque reste triée par auteur ou par titre.
 
 ## Une étagère qui paraît vide
 

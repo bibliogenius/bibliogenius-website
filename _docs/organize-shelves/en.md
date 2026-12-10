@@ -57,7 +57,7 @@ Nothing is final on the spot: after a move or a deletion, **"Undo"** puts the sh
 
 ## The order of books on a shelf
 
-On a shelf's page, **"Reorder shelf"** changes the order of books by drag-and-drop, or sorts them by author with A-Z. Once saved, that order is the shelf's: it holds when you leave and reopen the shelf, and editing a book does not undo it. The order is saved on the book, not on the shelf: if a book sits on two shelves, moving it in one can also change its place in the other. The sort menu offers "Shelf order" while a shelf is open; elsewhere, the library stays sorted by author or by title.
+On a shelf's page, the two-arrow button <svg aria-hidden="true" viewBox="0 0 24 24" width="1.2em" height="1.2em" style="vertical-align:-0.25em;fill:currentColor"><path d="M16 17.01V10h-2v7.01h-3L15 21l4-3.99h-3zM9 3L5 6.99h3V14h2V6.99h3L9 3z"/></svg> next to **"Shelved here"** is **"Reorder shelf"** (its name shows in the tooltip). It changes the order of books by drag-and-drop, or sorts them by author with A-Z. Once saved, that order is the shelf's: it holds when you leave and reopen the shelf, and editing a book does not undo it. The order is saved on the book, not on the shelf: if a book sits on two shelves, moving it in one can also change its place in the other. The sort menu offers "Shelf order" while a shelf is open; elsewhere, the library stays sorted by author or by title.
 
 ## A shelf that looks empty
 
