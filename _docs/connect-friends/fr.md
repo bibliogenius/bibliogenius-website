@@ -31,4 +31,4 @@ Le lien contient les informations nécessaires pour établir la connexion, y com
 
 ## Connexion sécurisée
 
-La connexion entre bibliothèques est chiffrée de bout en bout, quelle que soit la méthode utilisée. Seuls les livres que vous choisissez de partager sont visibles par vos contacts.
+Une fois la connexion établie, vos échanges passent d'abord par un canal chiffré de bout en bout, en Wi-Fi comme à distance. Sur le Wi-Fi, votre catalogue partagé reste aussi lisible sans chiffrement par les appareils du même réseau : voir [Où sont stockées mes données](privacy-data.html). Vos contacts voient tous vos livres, sauf ceux que vous marquez comme privés.

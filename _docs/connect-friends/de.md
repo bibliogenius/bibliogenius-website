@@ -31,4 +31,4 @@ Der Link enthält alles, was für die Verbindung nötig ist, einschließlich der
 
 ## Eine sichere Verbindung
 
-Die Verbindung zwischen Bibliotheken ist Ende-zu-Ende verschlüsselt, unabhängig vom gewählten Weg. Ihre Kontakte sehen nur die Bücher, die Sie zum Teilen freigeben.
+Sobald die Verbindung steht, läuft Ihr Austausch zuerst über einen Ende-zu-Ende verschlüsselten Kanal, im WLAN wie aus der Ferne. Im WLAN bleibt Ihr geteilter Katalog zusätzlich unverschlüsselt für Geräte im selben Netz lesbar: siehe [Wo meine Daten gespeichert sind](privacy-data.html). Ihre Kontakte sehen alle Ihre Bücher, außer denen, die Sie als privat markieren.

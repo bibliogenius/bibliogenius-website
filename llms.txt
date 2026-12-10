@@ -56,7 +56,7 @@ BiblioGenius in its current form dates from November 2025: a mobile-first applic
 Yes. The application is entirely free and open source, published under the AGPL-3.0 license.
 
 **Where is my data stored?**
-Locally on your device. Nothing is sent to a server without an action on your part. If you create the optional account, the copy held on the server is end-to-end encrypted and unreadable by the server.
+Locally on your device. The online features (exchanging with contacts at a distance, following a library, the directory, the optional account) ask before registering the device on the BiblioGenius server. Two things work without any action: once the library holds five books read, rated or in favourites, reading suggestions send that server, at most once a day per series or author, one to three ISBNs, the series or author name and your languages; and on the same Wi-Fi, other devices can read your shared catalogue unencrypted. An installation that already used an online feature before the question was asked is taken as having agreed. If you create the optional account, the server keeps your email address and an end-to-end encrypted copy of your library that it cannot read. Who sees what, channel by channel: https://bibliogenius.org/en/docs/privacy-data.html
 
 **What platforms does BiblioGenius run on?**
 iOS, Android, macOS, Windows and Linux.

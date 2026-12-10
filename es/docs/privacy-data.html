@@ -733,18 +733,99 @@
         <div class="doc-layout">
             <article class="doc-content">
                 <h1>Dónde se guardan mis datos</h1>
-<p>BiblioGenius es local primero: tu biblioteca vive en una base de datos de tu dispositivo, y la aplicación funciona sin cuenta y sin conexión. Lo que sale del dispositivo sale porque tú lo has pedido, y esta página dice exactamente qué, cuándo y hacia dónde.</p>
+<p>BiblioGenius es local primero: tu biblioteca vive en una base de datos de tu dispositivo, y la aplicación funciona sin cuenta y sin conexión. Esta página dice exactamente qué sale del dispositivo, cuándo, hacia dónde y quién puede leerlo.</p>
 <h2 id="en-tu-dispositivo">En tu dispositivo</h2>
 <p>Tus libros, estanterías, colecciones, etiquetas, ejemplares, préstamos y contactos se guardan en local. Puedes usar toda la aplicación sin conexión: añadir libros a mano, organizarlos, seguir tus lecturas.</p>
 <h2 id="lo-que-sale-del-dispositivo-y-cuando">Lo que sale del dispositivo, y cuándo</h2>
 <ul>
 <li><strong>Las búsquedas en catálogos externos.</strong> Cuando escaneas un ISBN o buscas un título, la consulta sale hacia las fuentes activadas (BNF, OpenLibrary, Inventaire y otras). Esas fuentes ven, por tanto, lo que buscas. Tú eliges cuáles consultar en Configuración &gt; Fuentes de búsqueda.</li>
 <li><strong>Las portadas y los metadatos</strong> se descargan de esas mismas fuentes y luego se quedan en tu dispositivo.</li>
-<li><strong>Lo que compartes con tus contactos.</strong> Cuando una biblioteca conectada consulta tu catálogo, tu dispositivo le responde directamente, cifrado de extremo a extremo. En una red wifi local el intercambio no sale de esa red. A distancia pasa por un relé que solo ve datos cifrados.</li>
+<li><strong>Las sugerencias de lectura.</strong> Al arrancar, si tienes al menos cinco libros leídos, en curso, valorados o favoritos, la aplicación puede enviar a nuestro servidor, como máximo una vez al día por cada serie o autor, de uno a tres ISBN de tus libros (libros privados incluidos), el nombre de la serie o del autor y tus idiomas, sin ningún identificador de tu biblioteca. Hace lo mismo cuando abres la página de un autor. El servidor transmite la búsqueda a Wikidata y a Inventaire. Los envíos del arranque no requieren ninguna acción por tu parte.</li>
+<li><strong>La red wifi.</strong> En la misma red, los demás dispositivos pueden leer sin cifrar, aunque no estén conectados a tu biblioteca: su nombre, tu catálogo compartido (incluidos los libros que deseas), sus portadas y, si los juegos están activados, tus mejores puntuaciones. Ese catálogo no incluye tus libros privados, ni tus notas, valoraciones, precios o estado de lectura.</li>
+<li><strong>Lo que compartes con tus contactos.</strong> Con una biblioteca conectada, el intercambio pasa primero por un canal cifrado de extremo a extremo. En una red wifi local se hace directamente entre los dispositivos; si tu dispositivo está inscrito en nuestro servidor, unos avisos cortos y cifrados señalan además tus cambios de catálogo a través del relé. A distancia, el intercambio pasa por un relé de nuestro servidor, que no puede leer su contenido. Solo la solicitud de conexión inicial pasa por él sin cifrar: el nombre de tu biblioteca, sus identificadores y sus claves públicas.</li>
+<li><strong>La inscripción en nuestro servidor.</strong> Las funciones en línea (intercambiar a distancia con tus contactos, seguir una biblioteca, el directorio, la cuenta cifrada) requieren inscribir el dispositivo en nuestro servidor. La aplicación te lo pregunta en la primera acción que lo necesita. Si ya usabas una de estas funciones antes de que la aplicación lo preguntara, tu acuerdo se deduce de ese uso. La inscripción envía el perfil de tu biblioteca, el modelo del dispositivo, la versión de la aplicación, una huella del dispositivo (forma resumida de un identificador que proporciona el sistema), tus seguimientos, la lista de tus libros compartidos y sus fotos de portada. La tabla de abajo dice quién puede leerlos; la página <a href="../data-deletion.html">Eliminación de datos</a> explica cómo pedir su eliminación.</li>
 <li><strong>El directorio en línea</strong>, si lo activas con "Hacer visible mi biblioteca para otras bibliotecas". Puedes exigir tu aprobación antes de que un nuevo seguidor acceda a tus libros compartidos. Tu ciudad sigue siendo una preferencia local mientras no elijas compartirla.</li>
-<li><strong>La cuenta cifrada</strong>, si creas una. El servidor solo guarda bloques cifrados, ilegibles para él. Consulta <a href="../../en/docs/account-sync.html">Cuenta cifrada y varios dispositivos</a> (en inglés).</li>
+<li><strong>Las solicitudes de préstamo a través del directorio.</strong> Una solicitud enviada a una biblioteca del directorio pasa sin cifrar por nuestro servidor: las dos bibliotecas, el ISBN y el título del libro. Caduca 30 días después de su envío, haya recibido respuesta o no; su eliminación tras la caducidad no tiene fecha garantizada. Se elimina antes si una de las dos bibliotecas retira su inscripción.</li>
+<li><strong>La cuenta cifrada</strong>, si creas una. El servidor guarda tu dirección de correo electrónico, el contenido de tu biblioteca en bloques cifrados que no puede leer y la lista de los dispositivos de la cuenta (el nombre de cada dispositivo y sus claves públicas), firmada pero no cifrada. Consulta <a href="../../en/docs/account-sync.html">Cuenta cifrada y varios dispositivos</a> (en inglés).</li>
 </ul>
-<p>Nada de esto se activa en tu lugar.</p>
+<p>Las sugerencias del arranque y la lectura por wifi funcionan sin ninguna acción por tu parte. Lo demás solo sale después de una elección tuya. Como cualquier servidor, el nuestro ve la dirección IP de los dispositivos que lo contactan.</p>
+<h2 id="quien-ve-que">Quién ve qué</h2>
+<table>
+<thead>
+<tr>
+<th>Canal</th>
+<th>Qué pasa</th>
+<th>En qué forma</th>
+<th>Quién puede leerlo</th>
+<th>Durante cuánto tiempo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fuentes de búsqueda (BNF, OpenLibrary, Inventaire...)</td>
+<td>El ISBN o las palabras buscadas</td>
+<td>Sin cifrar</td>
+<td>Esas fuentes</td>
+<td>Según sus propias reglas</td>
+</tr>
+<tr>
+<td>Sugerencias de lectura</td>
+<td>De uno a tres ISBN por serie o autor (libros privados incluidos), su nombre, tus idiomas</td>
+<td>Sin cifrar, sin identificador de biblioteca</td>
+<td>Nuestro servidor, y después Wikidata e Inventaire</td>
+<td>ISBN recibidos y respuestas guardados 30 días como máximo, sin vínculo con tu dispositivo</td>
+</tr>
+<tr>
+<td>Red wifi, dispositivo no conectado</td>
+<td>Nombre de la biblioteca, catálogo compartido, portadas, mejores puntuaciones en los juegos</td>
+<td>Sin cifrar</td>
+<td>Cualquier dispositivo de la misma red</td>
+<td>Lo que ese dispositivo conserve</td>
+</tr>
+<tr>
+<td>Contactos conectados (wifi o relé)</td>
+<td>Catálogo compartido, préstamos, mensajes</td>
+<td>Cifrado de extremo a extremo, salvo la solicitud de conexión inicial; por wifi, el catálogo compartido sigue siendo legible sin cifrar (fila anterior)</td>
+<td>Tus contactos. El relé ve la solicitud de conexión inicial, y el tamaño y la hora de los demás mensajes</td>
+<td>7 días como máximo en el relé</td>
+</tr>
+<tr>
+<td>Directorio: perfil y seguimientos</td>
+<td>Nombre, descripción, avatar, sitio web, número de libros, ciudad si la compartes; quién sigue a quién; modelo, huella del dispositivo y versión de la aplicación</td>
+<td>Sin cifrar</td>
+<td>Nuestro servidor. El perfil es público si la biblioteca está en el directorio</td>
+<td>Mientras el dispositivo esté inscrito</td>
+</tr>
+<tr>
+<td>Directorio: lista de libros compartidos</td>
+<td>ISBN, título, autor</td>
+<td>Cifrada para tus seguidores; sin cifrar si la biblioteca está publicada sin aprobación, o si uno de tus seguidores no puede descifrarla (por ejemplo, una versión demasiado antigua de la aplicación)</td>
+<td>Cifrada: tus seguidores. Sin cifrar: nuestro servidor, y todo el mundo si la biblioteca está publicada sin aprobación</td>
+<td>Mientras el dispositivo esté inscrito, como máximo</td>
+</tr>
+<tr>
+<td>Directorio: fotos de portada</td>
+<td>Las portadas de tus libros compartidos</td>
+<td>Sin cifrar</td>
+<td>Nuestro servidor; se sirven como imágenes públicas</td>
+<td>Mientras el dispositivo esté inscrito, como máximo</td>
+</tr>
+<tr>
+<td>Directorio: solicitudes de préstamo</td>
+<td>Las dos bibliotecas, el ISBN y el título</td>
+<td>Sin cifrar</td>
+<td>Nuestro servidor y las dos bibliotecas</td>
+<td>Caduca a los 30 días; después, eliminación sin fecha garantizada</td>
+</tr>
+<tr>
+<td>Cuenta cifrada</td>
+<td>Correo electrónico; contenido de la biblioteca; lista de dispositivos</td>
+<td>Correo sin cifrar; contenido cifrado de extremo a extremo; lista firmada, no cifrada</td>
+<td>Correo, nombres y claves públicas de los dispositivos: nuestro servidor. Contenido: solo tú</td>
+<td>Mientras exista la cuenta</td>
+</tr>
+</tbody>
+</table>
 <h2 id="los-permisos-de-la-aplicacion">Los permisos de la aplicación</h2>
 <p>Dos permisos de Android están clasificados como "peligrosos" por el sistema. Esto es para lo que sirven.</p>
 <p><strong>Cámara.</strong> El escaneo de códigos de barras para añadir un libro, y la lectura de los códigos QR de emparejamiento entre bibliotecas.</p>
@@ -766,7 +847,8 @@
 <h2 id="copias-de-seguridad">Copias de seguridad</h2>
 <p>Puedes sacar tus datos cuando quieras desde <strong>Configuración &gt; Copia de seguridad y recuperación</strong>: exportación portátil, exportación CSV legible en una hoja de cálculo, o archivo cifrado restaurable. Consulta <a href="../../en/docs/export-backup.html">Guardar y exportar</a> (en inglés).</p>
 <h2 id="cifrado">Cifrado</h2>
-<p>Los intercambios entre bibliotecas están cifrados de extremo a extremo. La cuenta cifrada y las copias completas también, con una clave derivada de tu frase secreta: no tenemos ningún medio técnico de leer tus datos.</p>
+<p>Los intercambios con una biblioteca conectada pasan primero por un canal cifrado de extremo a extremo, por wifi como por el relé. El contenido de la cuenta cifrada y las copias completas están cifrados con una clave derivada de tu frase secreta o de tu código de recuperación: no podemos leerlos.</p>
+<p>No están cifrados de extremo a extremo: la solicitud de conexión inicial, el catálogo compartido leído por wifi por un dispositivo no conectado, las fotos de portada enviadas al directorio, las solicitudes de préstamo a través del directorio y la lista de libros de una biblioteca publicada sin aprobación. La tabla "Quién ve qué" de arriba dice quién puede leerlos.</p>
 <h2 id="borrar-mis-datos">Borrar mis datos</h2>
 <p>En el dispositivo, la configuración permite borrar tus libros o empezar de cero. Para eliminar una cuenta en línea, sigue el procedimiento descrito en la página <a href="../data-deletion.html">Eliminación de datos</a>.</p>
             </article>

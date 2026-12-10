@@ -31,4 +31,4 @@ El enlace contiene lo necesario para establecer la conexión, incluidas las clav
 
 ## Una conexión segura
 
-La conexión entre bibliotecas está cifrada de extremo a extremo, sea cual sea el método. Tus contactos solo ven los libros que decides compartir.
+Una vez establecida la conexión, tus intercambios pasan primero por un canal cifrado de extremo a extremo, por wifi como a distancia. Por wifi, tu catálogo compartido sigue siendo legible sin cifrar para los dispositivos de la misma red: consulta [Dónde se guardan mis datos](privacy-data.html). Tus contactos ven todos tus libros, salvo los que marcas como privados.

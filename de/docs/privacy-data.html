@@ -733,18 +733,99 @@
         <div class="doc-layout">
             <article class="doc-content">
                 <h1>Wo meine Daten gespeichert sind</h1>
-<p>BiblioGenius ist local-first: Ihre Bibliothek liegt in einer Datenbank auf Ihrem Gerät, und die App funktioniert ohne Konto und ohne Verbindung. Was das Gerät verlässt, verlässt es, weil Sie es verlangt haben, und diese Seite sagt genau was, wann und wohin.</p>
+<p>BiblioGenius ist local-first: Ihre Bibliothek liegt in einer Datenbank auf Ihrem Gerät, und die App funktioniert ohne Konto und ohne Verbindung. Diese Seite sagt genau, was das Gerät verlässt, wann, wohin und wer es lesen kann.</p>
 <h2 id="auf-ihrem-gerat">Auf Ihrem Gerät</h2>
 <p>Ihre Bücher, Regale, Sammlungen, Schlagwörter, Exemplare, Ausleihen und Kontakte liegen lokal. Sie können die gesamte App offline nutzen: Bücher von Hand erfassen, ordnen, Ihre Lektüre verfolgen.</p>
 <h2 id="was-das-gerat-verlasst-und-wann">Was das Gerät verlässt, und wann</h2>
 <ul>
 <li><strong>Die Suchen in externen Katalogen.</strong> Wenn Sie eine ISBN scannen oder nach einem Titel suchen, geht die Anfrage an die aktivierten Quellen (BNF, OpenLibrary, Inventaire und weitere). Diese Quellen sehen also, wonach Sie suchen. Welche abgefragt werden, bestimmen Sie unter Einstellungen &gt; Suchquellen.</li>
 <li><strong>Cover und Metadaten</strong> werden von denselben Quellen geladen und bleiben danach auf Ihrem Gerät.</li>
-<li><strong>Das Teilen mit Ihren Kontakten.</strong> Wenn eine verbundene Bibliothek Ihren Katalog durchsieht, antwortet Ihr Gerät ihr direkt, Ende-zu-Ende verschlüsselt. Im lokalen WLAN verlässt der Austausch dieses Netz nicht. Aus der Ferne läuft er über ein Relais, das ausschließlich verschlüsselte Daten sieht.</li>
+<li><strong>Die Lesevorschläge.</strong> Beim Start kann die App, wenn Sie mindestens fünf gelesene, angefangene, bewertete oder favorisierte Bücher haben, höchstens einmal am Tag pro Reihe oder Autor an unseren Server senden: ein bis drei ISBN Ihrer Bücher (private Bücher eingeschlossen), den Namen der Reihe oder des Autors und Ihre Sprachen, ohne Kennung Ihrer Bibliothek. Dasselbe geschieht, wenn Sie die Seite eines Autors öffnen. Der Server gibt die Suche an Wikidata und Inventaire weiter. Die Anfragen beim Start brauchen keine Handlung von Ihnen.</li>
+<li><strong>Das WLAN.</strong> Im selben Netz können andere Geräte unverschlüsselt lesen, auch wenn sie nicht mit Ihrer Bibliothek verbunden sind: ihren Namen, Ihren geteilten Katalog (einschließlich der Bücher, die Sie sich wünschen), seine Cover und, wenn die Spiele eingeschaltet sind, Ihre besten Ergebnisse. Dieser Katalog enthält weder Ihre privaten Bücher noch Ihre Notizen, Bewertungen, Preise oder Ihren Lesestand.</li>
+<li><strong>Das Teilen mit Ihren Kontakten.</strong> Mit einer verbundenen Bibliothek läuft der Austausch zuerst über einen Ende-zu-Ende verschlüsselten Kanal. Im lokalen WLAN geschieht er direkt zwischen den Geräten; ist Ihr Gerät auf unserem Server angemeldet, melden kurze verschlüsselte Hinweise Ihre Katalogänderungen zusätzlich über das Relais. Aus der Ferne läuft der Austausch über ein Relais unseres Servers, das seinen Inhalt nicht lesen kann. Nur die erste Verbindungsanfrage läuft unverschlüsselt darüber: der Name Ihrer Bibliothek, ihre Kennungen und ihre öffentlichen Schlüssel.</li>
+<li><strong>Die Anmeldung auf unserem Server.</strong> Die Online-Funktionen (Austausch mit Ihren Kontakten aus der Ferne, einer Bibliothek folgen, das Verzeichnis, das verschlüsselte Konto) erfordern, dass das Gerät auf unserem Server angemeldet wird. Die App fragt Sie bei der ersten Aktion, die das braucht. Haben Sie eine dieser Funktionen schon genutzt, bevor die App gefragt hat, wird Ihre Zustimmung aus dieser Nutzung abgeleitet. Die Anmeldung sendet das Profil Ihrer Bibliothek, das Gerätemodell, die App-Version, einen Gerätefingerabdruck (eine gehashte Form einer vom System bereitgestellten Kennung), Ihre Abonnements, die Liste Ihrer geteilten Bücher und deren Coverfotos. Die Tabelle unten sagt, wer sie lesen kann; die Seite <a href="../data-deletion.html">Datenlöschung</a> erklärt, wie Sie ihre Löschung verlangen.</li>
 <li><strong>Das Online-Verzeichnis</strong>, wenn Sie es mit "Meine Bibliothek für andere Bibliotheken sichtbar machen" einschalten. Sie können Ihre Zustimmung verlangen, bevor ein neuer Follower Ihre geteilten Bücher erreicht. Ihre Stadt bleibt eine lokale Einstellung, solange Sie sie nicht teilen möchten.</li>
-<li><strong>Das verschlüsselte Konto</strong>, wenn Sie eines anlegen. Der Server speichert dann nur verschlüsselte Blöcke, für ihn unlesbar. Siehe <a href="../../en/docs/account-sync.html">Verschlüsseltes Konto und mehrere Geräte</a> (auf Englisch).</li>
+<li><strong>Ausleihanfragen über das Verzeichnis.</strong> Eine Anfrage an eine Bibliothek des Verzeichnisses läuft unverschlüsselt über unseren Server: beide Bibliotheken, die ISBN und der Titel des Buches. Sie läuft 30 Tage nach dem Senden ab, ob sie beantwortet wurde oder nicht; ihre Löschung nach dem Ablauf hat kein garantiertes Datum. Sie wird früher gelöscht, wenn eine der beiden Bibliotheken ihre Anmeldung zurückzieht.</li>
+<li><strong>Das verschlüsselte Konto</strong>, wenn Sie eines anlegen. Der Server speichert Ihre E-Mail-Adresse, den Inhalt Ihrer Bibliothek in verschlüsselten Blöcken, die er nicht lesen kann, und die Liste der Geräte des Kontos (den Namen jedes Geräts und seine öffentlichen Schlüssel), signiert, aber nicht verschlüsselt. Siehe <a href="../../en/docs/account-sync.html">Verschlüsseltes Konto und mehrere Geräte</a> (auf Englisch).</li>
 </ul>
-<p>Nichts davon wird für Sie eingeschaltet.</p>
+<p>Die Vorschläge beim Start und das Lesen im WLAN funktionieren ohne Handlung von Ihnen. Alles andere geht erst nach einer Entscheidung von Ihnen hinaus. Wie jeder Server sieht unserer die IP-Adresse der Geräte, die ihn kontaktieren.</p>
+<h2 id="wer-sieht-was">Wer sieht was</h2>
+<table>
+<thead>
+<tr>
+<th>Kanal</th>
+<th>Was übertragen wird</th>
+<th>In welcher Form</th>
+<th>Wer es lesen kann</th>
+<th>Wie lange</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Suchquellen (BNF, OpenLibrary, Inventaire...)</td>
+<td>Die ISBN oder die Suchbegriffe</td>
+<td>Unverschlüsselt</td>
+<td>Diese Quellen</td>
+<td>Nach deren eigenen Regeln</td>
+</tr>
+<tr>
+<td>Lesevorschläge</td>
+<td>Ein bis drei ISBN pro Reihe oder Autor (private Bücher eingeschlossen), deren Name, Ihre Sprachen</td>
+<td>Unverschlüsselt, ohne Bibliothekskennung</td>
+<td>Unser Server, danach Wikidata und Inventaire</td>
+<td>Empfangene ISBN und Antworten höchstens 30 Tage gespeichert, ohne Bezug zu Ihrem Gerät</td>
+</tr>
+<tr>
+<td>WLAN, nicht verbundenes Gerät</td>
+<td>Name der Bibliothek, geteilter Katalog, Cover, beste Spielergebnisse</td>
+<td>Unverschlüsselt</td>
+<td>Jedes Gerät im selben Netz</td>
+<td>Was dieses Gerät davon behält</td>
+</tr>
+<tr>
+<td>Verbundene Kontakte (WLAN oder Relais)</td>
+<td>Geteilter Katalog, Ausleihen, Nachrichten</td>
+<td>Ende-zu-Ende verschlüsselt, außer der ersten Verbindungsanfrage; im WLAN bleibt der geteilte Katalog zusätzlich unverschlüsselt lesbar (Zeile darüber)</td>
+<td>Ihre Kontakte. Das Relais sieht die erste Verbindungsanfrage sowie Größe und Uhrzeit der übrigen Nachrichten</td>
+<td>Höchstens 7 Tage auf dem Relais</td>
+</tr>
+<tr>
+<td>Verzeichnis: Profil und Abonnements</td>
+<td>Name, Beschreibung, Avatar, Website, Anzahl der Bücher, Stadt, wenn Sie sie teilen; wer wem folgt; Gerätemodell, Gerätefingerabdruck und App-Version</td>
+<td>Unverschlüsselt</td>
+<td>Unser Server. Das Profil ist öffentlich, wenn die Bibliothek im Verzeichnis steht</td>
+<td>Solange das Gerät angemeldet ist</td>
+</tr>
+<tr>
+<td>Verzeichnis: Liste der geteilten Bücher</td>
+<td>ISBN, Titel, Autor</td>
+<td>Für Ihre Follower verschlüsselt; unverschlüsselt, wenn die Bibliothek ohne Zustimmung veröffentlicht ist oder einer Ihrer Follower sie nicht entschlüsseln kann (zum Beispiel mit einer zu alten App-Version)</td>
+<td>Verschlüsselt: Ihre Follower. Unverschlüsselt: unser Server, und alle, wenn die Bibliothek ohne Zustimmung veröffentlicht ist</td>
+<td>Höchstens solange das Gerät angemeldet ist</td>
+</tr>
+<tr>
+<td>Verzeichnis: Coverfotos</td>
+<td>Die Cover Ihrer geteilten Bücher</td>
+<td>Unverschlüsselt</td>
+<td>Unser Server; sie werden als öffentliche Bilder ausgeliefert</td>
+<td>Höchstens solange das Gerät angemeldet ist</td>
+</tr>
+<tr>
+<td>Verzeichnis: Ausleihanfragen</td>
+<td>Beide Bibliotheken, die ISBN und der Titel</td>
+<td>Unverschlüsselt</td>
+<td>Unser Server und beide Bibliotheken</td>
+<td>Läuft nach 30 Tagen ab; Löschung danach ohne garantiertes Datum</td>
+</tr>
+<tr>
+<td>Verschlüsseltes Konto</td>
+<td>E-Mail-Adresse; Inhalt der Bibliothek; Geräteliste</td>
+<td>E-Mail unverschlüsselt; Inhalt Ende-zu-Ende verschlüsselt; Liste signiert, nicht verschlüsselt</td>
+<td>E-Mail, Gerätenamen und öffentliche Schlüssel: unser Server. Inhalt: nur Sie</td>
+<td>Solange das Konto besteht</td>
+</tr>
+</tbody>
+</table>
 <h2 id="die-berechtigungen-der-app">Die Berechtigungen der App</h2>
 <p>Zwei Android-Berechtigungen gelten dem System als "gefährlich". Wofür sie da sind:</p>
 <p><strong>Kamera.</strong> Das Scannen von Barcodes, um ein Buch zu erfassen, und das Lesen der QR-Codes zum Koppeln von Bibliotheken.</p>
@@ -766,7 +847,8 @@
 <h2 id="sicherungen">Sicherungen</h2>
 <p>Sie können Ihre Daten jederzeit unter <strong>Einstellungen &gt; Sicherung und Wiederherstellung</strong> herausholen: portabler Export, CSV-Export für die Tabellenkalkulation oder ein wiederherstellbares verschlüsseltes Archiv. Siehe <a href="../../en/docs/export-backup.html">Sichern und exportieren</a> (auf Englisch).</p>
 <h2 id="verschlusselung">Verschlüsselung</h2>
-<p>Der Austausch zwischen Bibliotheken ist Ende-zu-Ende verschlüsselt. Das verschlüsselte Konto und die vollständigen Sicherungen ebenfalls, mit einem Schlüssel aus Ihrer Passphrase: Wir haben keine technische Möglichkeit, Ihre Daten zu lesen.</p>
+<p>Der Austausch mit einer verbundenen Bibliothek läuft zuerst über einen Ende-zu-Ende verschlüsselten Kanal, im WLAN wie über das Relais. Der Inhalt des verschlüsselten Kontos und die vollständigen Sicherungen sind mit einem Schlüssel aus Ihrer Passphrase oder Ihrem Wiederherstellungscode verschlüsselt: Wir können sie nicht lesen.</p>
+<p>Nicht Ende-zu-Ende verschlüsselt sind: die erste Verbindungsanfrage, der geteilte Katalog, den ein nicht verbundenes Gerät im WLAN liest, die an das Verzeichnis gesendeten Coverfotos, Ausleihanfragen über das Verzeichnis und die Bücherliste einer Bibliothek, die ohne Zustimmung veröffentlicht ist. Die Tabelle "Wer sieht was" oben sagt, wer sie lesen kann.</p>
 <h2 id="meine-daten-loschen">Meine Daten löschen</h2>
 <p>Auf dem Gerät können Sie in den Einstellungen Ihre Bücher löschen oder ganz von vorn anfangen. Für die Löschung eines Online-Kontos folgen Sie dem Ablauf auf der Seite <a href="../data-deletion.html">Datenlöschung</a>.</p>
             </article>

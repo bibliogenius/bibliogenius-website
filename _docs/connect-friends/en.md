@@ -31,4 +31,4 @@ The link contains the information needed to establish the connection, including 
 
 ## Secure connection
 
-The connection between libraries is end-to-end encrypted, regardless of the method used. Only the books you choose to share are visible to your contacts.
+Once the connection is made, your exchanges go first through an end-to-end encrypted channel, on Wi-Fi as at a distance. On Wi-Fi, your shared catalogue also stays readable unencrypted by devices on the same network: see [Where is my data stored](privacy-data.html). Your contacts see all your books, except those you mark as private.

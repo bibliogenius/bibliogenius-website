@@ -5,7 +5,7 @@ order: 12
 group: data
 ---
 
-BiblioGenius est local d'abord : votre bibliothèque vit dans une base de données sur votre appareil, et l'application fonctionne sans compte et sans connexion. Ce qui sort de l'appareil ne sort que parce que vous l'avez demandé, et cette page dit exactement quoi, quand et vers où.
+BiblioGenius est local d'abord : votre bibliothèque vit dans une base de données sur votre appareil, et l'application fonctionne sans compte et sans connexion. Cette page dit exactement ce qui sort de l'appareil, quand, vers où, et qui peut le lire.
 
 ## Sur votre appareil
 
@@ -15,11 +15,30 @@ Vos livres, étagères, collections, étiquettes, exemplaires, prêts et contact
 
 - **Les recherches dans les catalogues externes.** Quand vous scannez un ISBN ou cherchez un titre, la requête part vers les sources activées (BnF, OpenLibrary, Inventaire et d'autres). Ces sources voient donc ce que vous cherchez. Vous choisissez lesquelles interroger dans Paramètres > Sources de recherche.
 - **Les couvertures et métadonnées** sont téléchargées depuis ces mêmes sources, puis conservées sur votre appareil.
-- **Le partage avec vos contacts.** Quand une bibliothèque connectée consulte votre catalogue, votre appareil lui répond directement, chiffré de bout en bout. En Wi-Fi local, l'échange ne sort pas du réseau. À distance, il passe par un relais qui ne voit que des données chiffrées.
+- **Les suggestions de lecture.** Au démarrage, si vous avez au moins cinq livres lus, en cours, notés ou favoris, l'application peut envoyer à notre serveur, au plus une fois par jour pour chaque série ou auteur, un à trois ISBN de vos livres (livres privés compris), le nom de la série ou de l'auteur et vos langues, sans identifiant de votre bibliothèque. Elle fait de même quand vous ouvrez la page d'un auteur. Le serveur transmet la recherche à Wikidata et à Inventaire. Les envois du démarrage ne demandent aucune action de votre part.
+- **Le réseau Wi-Fi.** Sur le même réseau, les autres appareils peuvent lire sans chiffrement, même s'ils ne sont pas connectés à votre bibliothèque : son nom, votre catalogue partagé (y compris les livres que vous souhaitez), ses couvertures et, si les jeux sont activés, vos meilleurs scores. Ce catalogue ne contient pas vos livres privés, ni vos notes, évaluations, prix ou état de lecture.
+- **Le partage avec vos contacts.** Avec une bibliothèque connectée, l'échange passe d'abord par un canal chiffré de bout en bout. En Wi-Fi local, il se fait directement entre les appareils ; si votre appareil est inscrit sur notre serveur, de courts avis chiffrés signalent aussi vos changements de catalogue par le relais. À distance, l'échange passe par un relais de notre serveur, qui ne peut pas en lire le contenu. Seule la demande de connexion initiale y passe en clair : le nom de votre bibliothèque, ses identifiants et ses clés publiques.
+- **L'inscription sur notre serveur.** Les fonctions en ligne (échanger à distance avec vos contacts, suivre une bibliothèque, l'annuaire, le compte chiffré) demandent d'inscrire l'appareil sur notre serveur. L'application vous le demande à la première action qui en a besoin. Si vous utilisiez déjà l'une de ces fonctions avant que l'application pose la question, votre accord est déduit de cet usage. L'inscription envoie le profil de votre bibliothèque, le modèle de l'appareil, la version de l'application, une empreinte de l'appareil (forme hachée d'un identifiant fourni par le système), vos abonnements, la liste de vos livres partagés et leurs photos de couverture. Le tableau ci-dessous dit qui peut les lire ; la page [Suppression des données](../data-deletion.html) explique comment en demander la suppression.
 - **L'annuaire en ligne**, si vous l'activez avec « Me rendre visible auprès des autres bibliothèques ». Vous pouvez exiger votre approbation avant qu'un nouvel abonné accède à vos livres partagés. Votre ville reste une préférence locale tant que vous ne choisissez pas de la partager.
-- **Le compte chiffré**, si vous en créez un. Le serveur ne stocke alors que des blocs chiffrés, illisibles pour lui. Voir [Compte chiffré et plusieurs appareils](account-sync.html).
+- **Les demandes d'emprunt via l'annuaire.** Une demande envoyée à une bibliothèque de l'annuaire passe en clair par notre serveur : les deux bibliothèques, l'ISBN et le titre du livre. Elle expire 30 jours après son envoi, qu'elle ait reçu une réponse ou non ; sa suppression après l'expiration n'a pas de date garantie. Elle est supprimée plus tôt si l'une des deux bibliothèques retire son inscription.
+- **Le compte chiffré**, si vous en créez un. Le serveur stocke votre adresse e-mail, le contenu de votre bibliothèque en blocs chiffrés qu'il ne peut pas lire, et la liste des appareils du compte (le nom de chaque appareil et ses clés publiques), signée mais non chiffrée. Voir [Compte chiffré et plusieurs appareils](account-sync.html).
 
-Rien de tout cela n'est activé à votre place.
+Les suggestions du démarrage et la lecture sur le Wi-Fi fonctionnent sans action de votre part. Le reste ne part qu'après un choix de votre part. Comme tout serveur, le nôtre voit l'adresse IP des appareils qui le contactent.
+
+## Qui voit quoi
+
+| Canal | Ce qui passe | Sous quelle forme | Qui peut le lire | Combien de temps |
+|---|---|---|---|---|
+| Sources de recherche (BnF, OpenLibrary, Inventaire...) | L'ISBN ou les mots cherchés | En clair | Ces sources | Selon leurs propres règles |
+| Suggestions de lecture | Un à trois ISBN par série ou auteur (livres privés compris), son nom, vos langues | En clair, sans identifiant de bibliothèque | Notre serveur, puis Wikidata et Inventaire | ISBN reçus et réponses gardés 30 jours au plus, sans lien avec votre appareil |
+| Réseau Wi-Fi, appareil non connecté | Nom de la bibliothèque, catalogue partagé, couvertures, meilleurs scores aux jeux | En clair | Tout appareil du même réseau | Ce que cet appareil en garde |
+| Contacts connectés (Wi-Fi ou relais) | Catalogue partagé, prêts, messages | Chiffré de bout en bout, sauf la demande de connexion initiale ; sur le Wi-Fi, le catalogue partagé reste aussi lisible en clair (ligne ci-dessus) | Vos contacts. Le relais voit la demande de connexion initiale, et la taille et l'heure des autres messages | 7 jours au plus sur le relais |
+| Annuaire : profil et abonnements | Nom, description, avatar, site web, nombre de livres, ville si vous la partagez ; qui suit qui ; modèle, empreinte de l'appareil et version de l'application | En clair | Notre serveur. Le profil est public si la bibliothèque est dans l'annuaire | Tant que l'appareil est inscrit |
+| Annuaire : liste des livres partagés | ISBN, titre, auteur | Chiffrée pour vos abonnés ; en clair si la bibliothèque est publiée sans approbation, ou si l'un de vos abonnés ne peut pas la déchiffrer (version trop ancienne de l'application, par exemple) | Chiffrée : vos abonnés. En clair : notre serveur, et tout le monde si la bibliothèque est publiée sans approbation | Tant que l'appareil est inscrit, au plus |
+| Annuaire : photos de couverture | Les couvertures de vos livres partagés | En clair | Notre serveur ; elles sont servies comme des images publiques | Tant que l'appareil est inscrit, au plus |
+| Annuaire : demandes d'emprunt | Les deux bibliothèques, l'ISBN et le titre | En clair | Notre serveur et les deux bibliothèques | Expire après 30 jours ; suppression ensuite sans date garantie |
+| Compte chiffré | Adresse e-mail ; contenu de la bibliothèque ; liste des appareils | E-mail en clair ; contenu chiffré de bout en bout ; liste signée, non chiffrée | E-mail, noms et clés publiques des appareils : notre serveur. Contenu : vous seul | Tant que le compte existe |
+
 ## Les permissions de l'application
 
 Deux permissions Android sont classées « dangereuses » par le système. Voici ce qu'elles servent à faire.
@@ -49,7 +68,9 @@ Vous pouvez sortir vos données à tout moment depuis **Paramètres > Sauvegarde
 
 ## Chiffrement
 
-Les échanges entre bibliothèques sont chiffrés de bout en bout. Le compte chiffré et les sauvegardes complètes le sont également, avec une clé dérivée de votre phrase secrète : nous n'avons aucun moyen technique de lire vos données.
+Les échanges avec une bibliothèque connectée passent d'abord par un canal chiffré de bout en bout, en Wi-Fi comme par le relais. Le contenu du compte chiffré et les sauvegardes complètes sont chiffrés avec une clé dérivée de votre phrase secrète ou de votre code de récupération : nous ne pouvons pas les lire.
+
+Ne sont pas chiffrés de bout en bout : la demande de connexion initiale, le catalogue partagé lu sur le Wi-Fi par un appareil non connecté, les photos de couverture envoyées à l'annuaire, les demandes d'emprunt via l'annuaire, et la liste des livres d'une bibliothèque publiée sans approbation. Le tableau « Qui voit quoi » ci-dessus dit qui peut les lire.
 
 ## Effacer mes données
 
