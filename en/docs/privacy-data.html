@@ -745,7 +745,7 @@
 <li><strong>Sharing with your contacts.</strong> With a connected library, the exchange goes first through an end-to-end encrypted channel. On a local Wi-Fi network it happens directly between the devices; if your device is registered on our server, short encrypted notices also report your catalogue changes through the relay. Remotely, the exchange goes through a relay on our server, which cannot read its content. Only the initial connection request goes through it unencrypted: your library's name, its identifiers and its public keys.</li>
 <li><strong>Registering on our server.</strong> The online features (exchanging with your contacts at a distance, following a library, the directory, the encrypted account) need the device to be registered on our server. The app asks you at the first action that needs it. If you already used one of these features before the app asked, your agreement is inferred from that use. Registration sends your library's profile, the device model, the app version, a device fingerprint (a hashed form of an identifier provided by the system), your follows, the list of your shared books and their cover photos. The table below says who can read them; the <a href="../data-deletion.html">Data deletion</a> page explains how to ask for their deletion.</li>
 <li><strong>The online directory</strong>, if you enable "Make me visible to other libraries". You can require your approval before a new follower reaches your shared books. Your city stays a local preference until you choose to share it.</li>
-<li><strong>Borrow requests through the directory.</strong> A request sent to a library of the directory goes through our server unencrypted: both libraries, the ISBN and the title of the book. It expires 30 days after it was sent, whether or not it was answered; its deletion after expiry has no guaranteed date. It is deleted sooner if either library withdraws its registration.</li>
+<li><strong>Borrow requests through the directory.</strong> A request sent to a library of the directory goes through our server unencrypted: both libraries, the ISBN and the title of the book. It expires 30 days after it was sent, whether or not it was answered, then it is deleted within 24 hours. It is deleted sooner if either library withdraws its registration.</li>
 <li><strong>The encrypted account</strong>, if you create one. The server stores your email address, the content of your library as encrypted blocks it cannot read, and the list of the account's devices (each device's name and public keys), signed but not encrypted. See <a href="account-sync.html">Encrypted account and multiple devices</a>.</li>
 </ul>
 <p>Start-up suggestions and reading over Wi-Fi work without any action on your part. Everything else only leaves after a choice you make. Like any server, ours sees the IP address of the devices that contact it.</p>
@@ -815,7 +815,7 @@
 <td>Both libraries, the ISBN and the title</td>
 <td>Unencrypted</td>
 <td>Our server and both libraries</td>
-<td>Expires after 30 days; deletion afterwards has no guaranteed date</td>
+<td>Deleted within 24 hours after its 30 days</td>
 </tr>
 <tr>
 <td>Encrypted account</td>

@@ -745,7 +745,7 @@
 <li><strong>Lo que compartes con tus contactos.</strong> Con una biblioteca conectada, el intercambio pasa primero por un canal cifrado de extremo a extremo. En una red wifi local se hace directamente entre los dispositivos; si tu dispositivo está inscrito en nuestro servidor, unos avisos cortos y cifrados señalan además tus cambios de catálogo a través del relé. A distancia, el intercambio pasa por un relé de nuestro servidor, que no puede leer su contenido. Solo la solicitud de conexión inicial pasa por él sin cifrar: el nombre de tu biblioteca, sus identificadores y sus claves públicas.</li>
 <li><strong>La inscripción en nuestro servidor.</strong> Las funciones en línea (intercambiar a distancia con tus contactos, seguir una biblioteca, el directorio, la cuenta cifrada) requieren inscribir el dispositivo en nuestro servidor. La aplicación te lo pregunta en la primera acción que lo necesita. Si ya usabas una de estas funciones antes de que la aplicación lo preguntara, tu acuerdo se deduce de ese uso. La inscripción envía el perfil de tu biblioteca, el modelo del dispositivo, la versión de la aplicación, una huella del dispositivo (forma resumida de un identificador que proporciona el sistema), tus seguimientos, la lista de tus libros compartidos y sus fotos de portada. La tabla de abajo dice quién puede leerlos; la página <a href="../data-deletion.html">Eliminación de datos</a> explica cómo pedir su eliminación.</li>
 <li><strong>El directorio en línea</strong>, si lo activas con "Hacer visible mi biblioteca para otras bibliotecas". Puedes exigir tu aprobación antes de que un nuevo seguidor acceda a tus libros compartidos. Tu ciudad sigue siendo una preferencia local mientras no elijas compartirla.</li>
-<li><strong>Las solicitudes de préstamo a través del directorio.</strong> Una solicitud enviada a una biblioteca del directorio pasa sin cifrar por nuestro servidor: las dos bibliotecas, el ISBN y el título del libro. Caduca 30 días después de su envío, haya recibido respuesta o no; su eliminación tras la caducidad no tiene fecha garantizada. Se elimina antes si una de las dos bibliotecas retira su inscripción.</li>
+<li><strong>Las solicitudes de préstamo a través del directorio.</strong> Una solicitud enviada a una biblioteca del directorio pasa sin cifrar por nuestro servidor: las dos bibliotecas, el ISBN y el título del libro. Caduca 30 días después de su envío, haya recibido respuesta o no, y después se elimina en un plazo de 24 horas. Se elimina antes si una de las dos bibliotecas retira su inscripción.</li>
 <li><strong>La cuenta cifrada</strong>, si creas una. El servidor guarda tu dirección de correo electrónico, el contenido de tu biblioteca en bloques cifrados que no puede leer y la lista de los dispositivos de la cuenta (el nombre de cada dispositivo y sus claves públicas), firmada pero no cifrada. Consulta <a href="../../en/docs/account-sync.html">Cuenta cifrada y varios dispositivos</a> (en inglés).</li>
 </ul>
 <p>Las sugerencias del arranque y la lectura por wifi funcionan sin ninguna acción por tu parte. Lo demás solo sale después de una elección tuya. Como cualquier servidor, el nuestro ve la dirección IP de los dispositivos que lo contactan.</p>
@@ -815,7 +815,7 @@
 <td>Las dos bibliotecas, el ISBN y el título</td>
 <td>Sin cifrar</td>
 <td>Nuestro servidor y las dos bibliotecas</td>
-<td>Caduca a los 30 días; después, eliminación sin fecha garantizada</td>
+<td>Se elimina en las 24 horas siguientes a sus 30 días</td>
 </tr>
 <tr>
 <td>Cuenta cifrada</td>

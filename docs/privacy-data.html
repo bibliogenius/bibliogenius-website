@@ -745,7 +745,7 @@
 <li><strong>Le partage avec vos contacts.</strong> Avec une bibliothèque connectée, l'échange passe d'abord par un canal chiffré de bout en bout. En Wi-Fi local, il se fait directement entre les appareils ; si votre appareil est inscrit sur notre serveur, de courts avis chiffrés signalent aussi vos changements de catalogue par le relais. À distance, l'échange passe par un relais de notre serveur, qui ne peut pas en lire le contenu. Seule la demande de connexion initiale y passe en clair : le nom de votre bibliothèque, ses identifiants et ses clés publiques.</li>
 <li><strong>L'inscription sur notre serveur.</strong> Les fonctions en ligne (échanger à distance avec vos contacts, suivre une bibliothèque, l'annuaire, le compte chiffré) demandent d'inscrire l'appareil sur notre serveur. L'application vous le demande à la première action qui en a besoin. Si vous utilisiez déjà l'une de ces fonctions avant que l'application pose la question, votre accord est déduit de cet usage. L'inscription envoie le profil de votre bibliothèque, le modèle de l'appareil, la version de l'application, une empreinte de l'appareil (forme hachée d'un identifiant fourni par le système), vos abonnements, la liste de vos livres partagés et leurs photos de couverture. Le tableau ci-dessous dit qui peut les lire ; la page <a href="../data-deletion.html">Suppression des données</a> explique comment en demander la suppression.</li>
 <li><strong>L'annuaire en ligne</strong>, si vous l'activez avec « Me rendre visible auprès des autres bibliothèques ». Vous pouvez exiger votre approbation avant qu'un nouvel abonné accède à vos livres partagés. Votre ville reste une préférence locale tant que vous ne choisissez pas de la partager.</li>
-<li><strong>Les demandes d'emprunt via l'annuaire.</strong> Une demande envoyée à une bibliothèque de l'annuaire passe en clair par notre serveur : les deux bibliothèques, l'ISBN et le titre du livre. Elle expire 30 jours après son envoi, qu'elle ait reçu une réponse ou non ; sa suppression après l'expiration n'a pas de date garantie. Elle est supprimée plus tôt si l'une des deux bibliothèques retire son inscription.</li>
+<li><strong>Les demandes d'emprunt via l'annuaire.</strong> Une demande envoyée à une bibliothèque de l'annuaire passe en clair par notre serveur : les deux bibliothèques, l'ISBN et le titre du livre. Elle expire 30 jours après son envoi, qu'elle ait reçu une réponse ou non , puis elle est supprimée dans les 24 heures. Elle est supprimée plus tôt si l'une des deux bibliothèques retire son inscription.</li>
 <li><strong>Le compte chiffré</strong>, si vous en créez un. Le serveur stocke votre adresse e-mail, le contenu de votre bibliothèque en blocs chiffrés qu'il ne peut pas lire, et la liste des appareils du compte (le nom de chaque appareil et ses clés publiques), signée mais non chiffrée. Voir <a href="account-sync.html">Compte chiffré et plusieurs appareils</a>.</li>
 </ul>
 <p>Les suggestions du démarrage et la lecture sur le Wi-Fi fonctionnent sans action de votre part. Le reste ne part qu'après un choix de votre part. Comme tout serveur, le nôtre voit l'adresse IP des appareils qui le contactent.</p>
@@ -815,7 +815,7 @@
 <td>Les deux bibliothèques, l'ISBN et le titre</td>
 <td>En clair</td>
 <td>Notre serveur et les deux bibliothèques</td>
-<td>Expire après 30 jours ; suppression ensuite sans date garantie</td>
+<td>Supprimée dans les 24 heures après ses 30 jours</td>
 </tr>
 <tr>
 <td>Compte chiffré</td>
