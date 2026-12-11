@@ -38,7 +38,7 @@ showcase_alt: BiblioGenius screenshot showing the library view with book covers
 # -- Features --
 features_title: Features
 features_lead: "BiblioGenius is an app to catalog your books, track your reading and lend them to the people you trust. It is free, open source, and works without an account."
-feature_local_title: Local-First
+feature_local_title: On your device
 feature_local_desc: Your data belongs to you. Everything stays on your device by default.
 feature_p2p_title: Network Sharing
 feature_p2p_desc: Lend your books to trusted friends or neighbors. Create a local and decentralized reading network.

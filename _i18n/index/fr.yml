@@ -38,7 +38,7 @@ showcase_alt: Capture d'écran de BiblioGenius montrant la vue bibliothèque ave
 # -- Features --
 features_title: Fonctionnalités
 features_lead: "BiblioGenius est une application pour cataloguer vos livres, suivre vos lectures et les prêter à vos proches. Elle est gratuite, libre, et fonctionne sans compte."
-feature_local_title: Local-First
+feature_local_title: Sur votre appareil
 feature_local_desc: Vos données vous appartiennent. Tout reste sur votre appareil par défaut.
 feature_p2p_title: Partage Réseau
 feature_p2p_desc: Prêtez vos livres à vos amis ou voisins de confiance. Créez un réseau de lecture local et décentralisé.
