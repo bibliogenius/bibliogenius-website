@@ -43,7 +43,7 @@ feature_local_desc: Tus datos te pertenecen. Todo permanece en tu dispositivo po
 feature_p2p_title: Compartir en Red
 feature_p2p_desc: Presta tus libros a amigos o vecinos de confianza. Crea una red de lectura local y descentralizada.
 feature_e2ee_title: Cifrado y Privado
-feature_e2ee_desc: "Sin rastreo, sin publicidad. Tu biblioteca vive en tu dispositivo, y el contenido de tu cuenta y de tus copias de seguridad está cifrado de extremo a extremo. La guía “Dónde se guardan mis datos” dice todo lo que ve nuestro servidor."
+feature_e2ee_desc: "Sin rastreo, sin publicidad. El contenido de tu cuenta y tus copias de seguridad están cifrados de extremo a extremo."
 feature_modular_title: Modular
 feature_modular_desc: "Una aplicación que se adapta a tu uso: lector, familia, asociación, bibliotecario, librero o profesor."
 
