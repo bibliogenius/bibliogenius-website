@@ -50,6 +50,11 @@ idea_title: Eine Idee für die Zukunft?
 idea_desc: "Sagen Sie uns, was Ihnen fehlt, auch in einem Satz."
 btn_idea: Idee vorschlagen
 
+# -- Translate --
+translate_title: Die App übersetzen
+translate_desc: "Korrigieren oder ergänzen Sie Übersetzungen im Browser, ganz ohne Programmieren. Gehostet von Weblate, kostenlos für freie Software."
+btn_translate: Auf Weblate übersetzen
+
 # -- Entwickler-Karte --
 dev_title: Mitwirkende
 dev_desc: Der Code ist 100% Open Source.
