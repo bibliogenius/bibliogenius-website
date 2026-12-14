@@ -348,6 +348,7 @@
 
             <nav class="changelog-nav" id="changelog-nav" aria-label="Versions">
                 <h2>Versions</h2>
+                <a href="#1-6-0">1.6.0</a>
                 <a href="#1-5-1">1.5.1</a>
                 <a href="#1-5-0">1.5.0</a>
                 <a href="#1-4-1">1.4.1</a>
@@ -394,6 +395,25 @@
             </nav>
 
             <article class="changelog-content">
+<h2 id="1-6-0">1.6.0 <small>13 décembre 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.5.1...v1.6.0" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.6.0" class="changelog-link">release</a></h2>
+<ul>
+<li><strong>Bibliothèque</strong> : elle s'ouvre sur une vue d'ensemble, avec une rangée de couvertures par état (en cours, à lire, envies, prêtés, empruntés, lus, abandonnés, sans statut) et un lien « Voir les N livres » quand la rangée ne peut pas tout montrer. Cette vue remplace le réglage « Grouper par statut de lecture ». Le segment Activité, qui répétait les livres déjà listés, est retiré</li>
+<li><strong>Couvertures chiffrées</strong> : les couvertures envoyées à l'annuaire sont chiffrées dès que tous vos contacts peuvent les lire, comme la liste de vos livres. Les textes de consentement, des réglages et de l'aide de l'annuaire le disent désormais</li>
+<li><strong>Demandes d'emprunt</strong> : une demande passée par le serveur est scellée quand l'application du prêteur le permet, et le serveur ne voit plus quel livre est demandé. Une demande acceptée enregistre le prêt des deux côtés. Entre bibliothèques connectées, la demande passe par le prêt direct. Une demande illisible sur cet appareil s'affiche comme telle et peut être refusée, et un échec à l'acceptation est expliqué</li>
+<li><strong>Avis de mise à jour</strong> : l'application demande une fois si elle peut vérifier les nouvelles versions. Si vous acceptez, elle consulte au plus une fois par jour un fichier public du site et affiche un bandeau qui ne bloque rien. Réglages &gt; Avancé garde l'interrupteur et ajoute « Vérifier maintenant »</li>
+<li><strong>Signaler un problème</strong> : le formulaire prépare un e-mail que vous relisez puis envoyez depuis votre messagerie, au lieu de passer par le serveur. Sans application de messagerie, l'adresse et le texte peuvent être copiés. « Nous contacter » profite du même repli</li>
+<li><strong>Rayons</strong> : en rangeant une sélection, l'application propose les rayons récents et, depuis un rayon, ses sous-rayons. La liste « À ranger » reste en mode sélection après un rangement</li>
+<li><strong>Couvertures</strong> : une couverture proche du format 2:3 est recadrée pour remplir le cadre, sans bandes vides chez vos contacts. Les couvertures dans des cadres larges, comme le taquin, sont plus nettes</li>
+<li><strong>Fiche livre</strong> : modifier un livre emprunté ou prêté ne supprime plus l'exemplaire, et la disponibilité est masquée pour un livre non possédé. Les dates de lecture passent en bas du formulaire</li>
+<li><strong>Statuts d'inventaire</strong> : quand ils sont activés, ils ne sont plus proposés comme statut de lecture, et les étapes de lecture (« Commencer », « Marquer comme lu ») sont masquées</li>
+<li><strong>Liste d'envies et annuaire</strong> : les bibliothèques suivies apparaissent sous leur nom, même hors connexion, et non plus sous un identifiant. Les cartes de contact sont accessibles même avec l'annuaire désactivé</li>
+<li><strong>Vie privée</strong> : la position de la bibliothèque n'est plus transmise sur le réseau local quand vous ne la partagez pas</li>
+<li><strong>Réseau</strong> : les contacts existants ne sont plus annoncés comme nouveaux après un démarrage difficile</li>
+<li><strong>Scan</strong> : les boutons de scan de l'accueil, de l'aide et du jeu du pendu ne plantent plus et gardent l'ISBN scanné</li>
+<li><strong>Démarrage</strong> : l'application se lance sur iOS 27, et ne montre plus d'« erreur interne » au lancement sur macOS 14</li>
+<li><strong>Sites d'éditeurs</strong> : ajout de Maelström reEvolution et Fluide Glacial, et de meilleurs résultats quand le titre du site diffère de celui de la notice (L'Échappée, Allary, Trédaniel)</li>
+<li><strong>Sécurité</strong> : mise à jour de dépendances visées par des avis de sécurité</li>
+</ul>
 <h2 id="1-5-1">1.5.1 <small>1er décembre 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.5.0...v1.5.1" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.5.1" class="changelog-link">release</a></h2>
 <ul>
 <li><strong>Recherche par ISBN</strong> : toutes les sources de notices sont interrogées en même temps, et la recherche aboutit plus vite. Quand un résumé arrive après l'enregistrement du livre, il complète la fiche : le formulaire d'ajout prévient que le résumé va suivre, la fiche du livre l'affiche à son arrivée avec la possibilité d'annuler, et le lecteur d'écran l'annonce. Seuls les champs restés vides sont remplis</li>

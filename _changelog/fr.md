@@ -14,6 +14,25 @@ lang_name: Français
 footer_text: "BiblioGenius - Open Source, local, chiffré."
 ---
 
+## 1.6.0 <small>13 décembre 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.5.1...v1.6.0" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.6.0" class="changelog-link">release</a>
+
+- **Bibliothèque** : elle s'ouvre sur une vue d'ensemble, avec une rangée de couvertures par état (en cours, à lire, envies, prêtés, empruntés, lus, abandonnés, sans statut) et un lien « Voir les N livres » quand la rangée ne peut pas tout montrer. Cette vue remplace le réglage « Grouper par statut de lecture ». Le segment Activité, qui répétait les livres déjà listés, est retiré
+- **Couvertures chiffrées** : les couvertures envoyées à l'annuaire sont chiffrées dès que tous vos contacts peuvent les lire, comme la liste de vos livres. Les textes de consentement, des réglages et de l'aide de l'annuaire le disent désormais
+- **Demandes d'emprunt** : une demande passée par le serveur est scellée quand l'application du prêteur le permet, et le serveur ne voit plus quel livre est demandé. Une demande acceptée enregistre le prêt des deux côtés. Entre bibliothèques connectées, la demande passe par le prêt direct. Une demande illisible sur cet appareil s'affiche comme telle et peut être refusée, et un échec à l'acceptation est expliqué
+- **Avis de mise à jour** : l'application demande une fois si elle peut vérifier les nouvelles versions. Si vous acceptez, elle consulte au plus une fois par jour un fichier public du site et affiche un bandeau qui ne bloque rien. Réglages > Avancé garde l'interrupteur et ajoute « Vérifier maintenant »
+- **Signaler un problème** : le formulaire prépare un e-mail que vous relisez puis envoyez depuis votre messagerie, au lieu de passer par le serveur. Sans application de messagerie, l'adresse et le texte peuvent être copiés. « Nous contacter » profite du même repli
+- **Rayons** : en rangeant une sélection, l'application propose les rayons récents et, depuis un rayon, ses sous-rayons. La liste « À ranger » reste en mode sélection après un rangement
+- **Couvertures** : une couverture proche du format 2:3 est recadrée pour remplir le cadre, sans bandes vides chez vos contacts. Les couvertures dans des cadres larges, comme le taquin, sont plus nettes
+- **Fiche livre** : modifier un livre emprunté ou prêté ne supprime plus l'exemplaire, et la disponibilité est masquée pour un livre non possédé. Les dates de lecture passent en bas du formulaire
+- **Statuts d'inventaire** : quand ils sont activés, ils ne sont plus proposés comme statut de lecture, et les étapes de lecture (« Commencer », « Marquer comme lu ») sont masquées
+- **Liste d'envies et annuaire** : les bibliothèques suivies apparaissent sous leur nom, même hors connexion, et non plus sous un identifiant. Les cartes de contact sont accessibles même avec l'annuaire désactivé
+- **Vie privée** : la position de la bibliothèque n'est plus transmise sur le réseau local quand vous ne la partagez pas
+- **Réseau** : les contacts existants ne sont plus annoncés comme nouveaux après un démarrage difficile
+- **Scan** : les boutons de scan de l'accueil, de l'aide et du jeu du pendu ne plantent plus et gardent l'ISBN scanné
+- **Démarrage** : l'application se lance sur iOS 27, et ne montre plus d'« erreur interne » au lancement sur macOS 14
+- **Sites d'éditeurs** : ajout de Maelström reEvolution et Fluide Glacial, et de meilleurs résultats quand le titre du site diffère de celui de la notice (L'Échappée, Allary, Trédaniel)
+- **Sécurité** : mise à jour de dépendances visées par des avis de sécurité
+
 ## 1.5.1 <small>1er décembre 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.5.0...v1.5.1" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.5.1" class="changelog-link">release</a>
 
 - **Recherche par ISBN** : toutes les sources de notices sont interrogées en même temps, et la recherche aboutit plus vite. Quand un résumé arrive après l'enregistrement du livre, il complète la fiche : le formulaire d'ajout prévient que le résumé va suivre, la fiche du livre l'affiche à son arrivée avec la possibilité d'annuler, et le lecteur d'écran l'annonce. Seuls les champs restés vides sont remplis

@@ -14,6 +14,25 @@ lang_name: English
 footer_text: "BiblioGenius - Open Source, local, encrypted."
 ---
 
+## 1.6.0 <small>December 13, 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.5.1...v1.6.0" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.6.0" class="changelog-link">release</a>
+
+- **Library**: it opens on an overview, with one row of covers per state (reading, to read, wanted, lent, borrowed, read, abandoned, no status) and a "See the N books" link when a row cannot show them all. This replaces the "Group by reading status" setting. The Activity segment, which repeated the books listed below it, is gone
+- **Encrypted covers**: covers sent to the directory are encrypted as soon as all your contacts can read them, like your list of books. The consent dialog, the settings and the directory help now say so
+- **Borrow requests**: a request sent through the server is sealed when the lender's app supports it, so the server no longer sees which book is asked for. An accepted request records the loan on both sides. Between connected libraries, the request goes through the direct loan flow. A request this device cannot open shows as such and can be declined, and a failed acceptance is explained
+- **Update notice**: the app asks once whether it may check for new versions. If you agree, it reads a public file on the website at most once a day and shows a banner that never blocks the app. Settings > Advanced keeps the switch and adds "Check now"
+- **Report a problem**: the form prepares an email you review and send from your own mail app, instead of going through the server. Without a mail app, the address and text can be copied. "Contact us" gets the same fallback
+- **Shelves**: when filing a selection, the app offers recent shelves and, from a shelf, its sub-shelves. The "To shelve" list stays in selection mode after filing
+- **Covers**: a cover close to 2:3 is cropped to fill the frame, with no empty bands on your contacts' devices. Covers in wide frames, such as the sliding puzzle, are sharper
+- **Book page**: editing a borrowed or lent book no longer deletes the copy, and availability is hidden for a book you do not own. Reading dates move to the bottom of the form
+- **Inventory statuses**: when they are on, they are no longer offered as a reading status, and the reading steps ("Start reading", "Mark as finished") are hidden
+- **Wishlist and directory**: followed libraries show under their name, even offline, instead of an identifier. Contact cards can be reached with the directory switched off
+- **Privacy**: the library's location is no longer sent on the local network when you do not share it
+- **Network**: existing contacts are no longer announced as new after a rough startup
+- **Scan**: the scan buttons on the home screen, in help and in the hangman game no longer crash and keep the scanned ISBN
+- **Launch**: the app starts on iOS 27, and no longer shows an "Internal error" at launch on macOS 14
+- **Publisher sites**: Maelström reEvolution and Fluide Glacial added, and better matches when the site's title differs from the record's (L'Échappée, Allary, Trédaniel)
+- **Security**: dependencies covered by security advisories updated
+
 ## 1.5.1 <small>December 1, 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.5.0...v1.5.1" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.5.1" class="changelog-link">release</a>
 
 - **ISBN lookup**: every record source is asked at once, so lookups finish sooner. When a summary arrives after the book is saved, it completes the book: the add form says the summary will follow, the book page shows it when it arrives with an undo, and the screen reader announces it. Only fields left empty are filled
