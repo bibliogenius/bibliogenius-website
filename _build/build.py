@@ -1425,7 +1425,7 @@ def get_latest_blog_post(lang):
             with open(filepath, encoding='utf-8') as f:
                 raw = f.read()
             meta, _ = parse_toml_frontmatter(raw)
-            if 'date' not in meta or 'title' not in meta:
+            if meta.get('draft') == 'true' or 'date' not in meta or 'title' not in meta:
                 continue
             slug = meta.get('slug', base)
             posts.append({
