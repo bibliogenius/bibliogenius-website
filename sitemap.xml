@@ -571,6 +571,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://bibliogenius.org/blog/en/translate-on-weblate/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bibliogenius.org/blog/traduction-weblate/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://bibliogenius.org/blog/en/validation-google-apple/</loc>
     <lastmod>2026-05-30</lastmod>
     <priority>0.6</priority>

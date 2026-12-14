@@ -7,7 +7,32 @@
       <generator>Zola</generator>
       <language>en</language>
       <atom:link href="https://bibliogenius.org/blog/en/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>Translate BiblioGenius into your language, no coding needed</title>
+          <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://bibliogenius.org/blog/en/translate-on-weblate/</link>
+          <guid>https://bibliogenius.org/blog/en/translate-on-weblate/</guid>
+          <description xml:base="https://bibliogenius.org/blog/en/translate-on-weblate/">&lt;p&gt;BiblioGenius speaks eight languages today: French, English, Spanish, German, Italian, Brazilian Portuguese, Turkish and Bulgarian. Until now, fixing one or offering a new one meant writing to us, or knowing your way around code files. From today, a browser is all you need.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;what-changes&quot;&gt;What changes&lt;&#x2F;h2&gt;
+&lt;p&gt;The app&#x27;s translations are now managed on &lt;strong&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;hosted.weblate.org&#x2F;engage&#x2F;bibliogenius&#x2F;&quot;&gt;Hosted Weblate&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt;, a collaborative translation platform used by many free software projects.&lt;&#x2F;p&gt;
+&lt;p&gt;In practice, you see each sentence of the app in English, with its translation in your language next to it. You fix what sounds wrong, fill in what is missing, and your changes reach the app in the next release. No file to download, no tool to install.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;how-to-take-part&quot;&gt;How to take part&lt;&#x2F;h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Open the &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;hosted.weblate.org&#x2F;engage&#x2F;bibliogenius&#x2F;&quot;&gt;BiblioGenius page on Weblate&lt;&#x2F;a&gt;.&lt;&#x2F;li&gt;
+&lt;li&gt;Create a Weblate account (free).&lt;&#x2F;li&gt;
+&lt;li&gt;Pick your language, and translate.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;p&gt;A typo in the German version, an awkward phrase in Italian? A few words of correction count as much as a full translation.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;what-about-a-new-language&quot;&gt;What about a new language?&lt;&#x2F;h2&gt;
+&lt;p&gt;It is welcome. A new language shows up in the app once it is almost fully translated and reviewed by a native speaker. Meanwhile, nothing can break: a sentence not yet translated simply shows in English.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;thank-you-weblate&quot;&gt;Thank you, Weblate&lt;&#x2F;h2&gt;
+&lt;p&gt;Weblate hosts free software projects at no cost, and accepted BiblioGenius into that programme. That hosting still costs them money: if you can, consider &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;weblate.org&#x2F;donate&#x2F;&quot;&gt;supporting them with a donation&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;And thank you to the translators who already gave their time to the app, by email, before this tool existed. Your translations are all on Weblate, and that is where you can keep them alive from now on.&lt;&#x2F;p&gt;
+&lt;p&gt;A question before you start? Write to us at &lt;a href=&quot;mailto:contact@bibliogenius.org&quot;&gt;contact@bibliogenius.org&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+</description>
+      </item>
       <item>
           <title>How to organize your books and find them again, in five questions</title>
           <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
