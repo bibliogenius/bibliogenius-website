@@ -745,7 +745,7 @@
 <li><strong>Le partage avec vos contacts.</strong> Avec une bibliothèque connectée, l'échange passe d'abord par un canal chiffré de bout en bout. En Wi-Fi local, il se fait directement entre les appareils ; si votre appareil est inscrit sur notre serveur, de courts avis chiffrés signalent aussi vos changements de catalogue par le relais. À distance, l'échange passe par un relais de notre serveur, qui ne peut pas en lire le contenu. Seule la demande de connexion initiale y passe en clair : le nom de votre bibliothèque, ses identifiants et ses clés publiques.</li>
 <li><strong>L'inscription sur notre serveur.</strong> Les fonctions en ligne (échanger à distance avec vos contacts, suivre une bibliothèque, l'annuaire, le compte chiffré) demandent d'inscrire l'appareil sur notre serveur. L'application vous le demande à la première action qui en a besoin. Si vous utilisiez déjà l'une de ces fonctions avant que l'application pose la question, votre accord est déduit de cet usage. L'inscription envoie le profil de votre bibliothèque, le modèle de l'appareil, la version de l'application, une empreinte de l'appareil (forme hachée d'un identifiant fourni par le système), vos abonnements, la liste de vos livres partagés et leurs photos de couverture. Le tableau ci-dessous dit qui peut les lire ; la page <a href="../data-deletion.html">Suppression des données</a> explique comment en demander la suppression.</li>
 <li><strong>L'annuaire en ligne</strong>, si vous l'activez avec « Me rendre visible auprès des autres bibliothèques ». Vous pouvez exiger votre approbation avant qu'un nouvel abonné accède à vos livres partagés. Votre ville reste une préférence locale tant que vous ne choisissez pas de la partager.</li>
-<li><strong>Les demandes d'emprunt via l'annuaire.</strong> Une demande envoyée à une bibliothèque de l'annuaire passe en clair par notre serveur : les deux bibliothèques, l'ISBN et le titre du livre. Elle expire 30 jours après son envoi, qu'elle ait reçu une réponse ou non , puis elle est supprimée dans les 24 heures. Elle est supprimée plus tôt si l'une des deux bibliothèques retire son inscription.</li>
+<li><strong>Les demandes d'emprunt via l'annuaire.</strong> Une demande envoyée à une bibliothèque de l'annuaire passe par notre serveur. Quand les applications des deux bibliothèques le permettent (version 1.6.0 ou suivante), l'ISBN et le titre du livre sont chiffrés pour les deux bibliothèques : notre serveur ne les lit pas, mais il voit toujours les deux bibliothèques, les dates et la réponse. Sinon, la demande passe en clair : les deux bibliothèques, l'ISBN et le titre du livre. Elle expire 30 jours après son envoi, qu'elle ait reçu une réponse ou non, puis elle est supprimée dans les 24 heures. Elle est supprimée plus tôt si l'une des deux bibliothèques retire son inscription.</li>
 <li><strong>Le compte chiffré</strong>, si vous en créez un. Le serveur stocke votre adresse e-mail, le contenu de votre bibliothèque en blocs chiffrés qu'il ne peut pas lire, et la liste des appareils du compte (le nom de chaque appareil et ses clés publiques), signée mais non chiffrée. Voir <a href="account-sync.html">Compte chiffré et plusieurs appareils</a>.</li>
 </ul>
 <p>Les suggestions du démarrage et la lecture sur le Wi-Fi fonctionnent sans action de votre part. Le reste ne part qu'après un choix de votre part. Comme tout serveur, le nôtre voit l'adresse IP des appareils qui le contactent.</p>
@@ -806,15 +806,15 @@
 <tr>
 <td>Annuaire : photos de couverture</td>
 <td>Les couvertures de vos livres partagés</td>
-<td>En clair</td>
-<td>Notre serveur ; elles sont servies comme des images publiques</td>
+<td>Chiffrées pour vos abonnés ; en clair si la bibliothèque est publiée sans approbation, ou si l'un de vos abonnés ou de vos contacts connectés ne peut pas les déchiffrer (version trop ancienne de l'application, ou contact connecté qui n'utilise pas les services en ligne, par exemple)</td>
+<td>Chiffrées : vos abonnés ; notre serveur voit seulement quels livres ont une photo, leur poids et la date d'envoi. En clair : notre serveur, et tout le monde, car elles sont servies comme des images publiques</td>
 <td>Tant que l'appareil est inscrit, au plus</td>
 </tr>
 <tr>
 <td>Annuaire : demandes d'emprunt</td>
 <td>Les deux bibliothèques, l'ISBN et le titre</td>
-<td>En clair</td>
-<td>Notre serveur et les deux bibliothèques</td>
+<td>ISBN et titre chiffrés pour les deux bibliothèques si leurs deux applications le permettent (1.6.0 ou suivante) ; sinon en clair</td>
+<td>Les deux bibliothèques. Notre serveur : les deux bibliothèques, les dates et la réponse, plus l'ISBN et le titre quand la demande passe en clair</td>
 <td>Supprimée dans les 24 heures après ses 30 jours</td>
 </tr>
 <tr>
@@ -848,7 +848,7 @@
 <p>Vous pouvez sortir vos données à tout moment depuis <strong>Paramètres &gt; Sauvegarde et récupération</strong> : export portable, export CSV lisible dans un tableur, ou archive chiffrée restaurable. Voir <a href="export-backup.html">Exporter et sauvegarder</a>.</p>
 <h2 id="chiffrement">Chiffrement</h2>
 <p>Les échanges avec une bibliothèque connectée passent d'abord par un canal chiffré de bout en bout, en Wi-Fi comme par le relais. Le contenu du compte chiffré et les sauvegardes complètes sont chiffrés avec une clé dérivée de votre phrase secrète ou de votre code de récupération : nous ne pouvons pas les lire.</p>
-<p>Ne sont pas chiffrés de bout en bout : la demande de connexion initiale, le catalogue partagé lu sur le Wi-Fi par un appareil non connecté, les photos de couverture envoyées à l'annuaire, les demandes d'emprunt via l'annuaire, et la liste des livres d'une bibliothèque publiée sans approbation. Le tableau « Qui voit quoi » ci-dessus dit qui peut les lire.</p>
+<p>Ne sont pas chiffrés de bout en bout : la demande de connexion initiale, le catalogue partagé lu sur le Wi-Fi par un appareil non connecté, et la liste des livres d'une bibliothèque publiée sans approbation. Les photos de couverture envoyées à l'annuaire et les demandes d'emprunt via l'annuaire ne sont chiffrées que dans les cas décrits plus haut. Le tableau « Qui voit quoi » ci-dessus dit qui peut les lire.</p>
 <h2 id="effacer-mes-donnees">Effacer mes données</h2>
 <p>Sur l'appareil, les Paramètres permettent d'effacer vos livres ou de repartir de zéro. Pour la suppression d'un compte en ligne, suivez la procédure décrite sur la page <a href="../data-deletion.html">Suppression des données</a>.</p>
             </article>
