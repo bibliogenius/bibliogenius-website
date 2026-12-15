@@ -53,7 +53,7 @@ btn_idea: Idee vorschlagen
 
 # -- Translate --
 translate_title: Die App übersetzen
-translate_desc: "Korrigieren oder ergänzen Sie Übersetzungen im Browser, ganz ohne Programmieren. Gehostet von Weblate, kostenlos für freie Software."
+translate_desc: "Korrigieren oder ergänzen Sie Übersetzungen im Browser, ganz ohne Programmieren."
 btn_translate: Auf Weblate übersetzen
 
 # -- Entwickler-Karte --
@@ -69,8 +69,8 @@ where_to_start_desc: "Schauen Sie sich unsere "Good First Issue"-Issues an, zug�
 # -- Good First Issues --
 gfi_aria: Good First Issues nach Projekt
 gfi_app_title: Flutter-App
-gfi_app_desc: Übersetzungen, Tests, UI
-gfi_app_aria: "Good First Issues, Flutter-App: Übersetzungen, Tests, UI"
+gfi_app_desc: Tests, UI
+gfi_app_aria: "Good First Issues, Flutter-App: Tests, UI"
 gfi_web_title: Webseite
 gfi_web_desc: Barrierefreiheit, Übersetzung
 gfi_web_aria: "Good First Issues, Webseite: Barrierefreiheit, Übersetzung"

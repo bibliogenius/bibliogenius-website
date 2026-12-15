@@ -276,6 +276,23 @@
         .feedback-card h3 {
             margin-top: 0;
         }
+        /* Each item is a column whose buttons sit at the bottom, so the three
+           button rows line up whatever the length of the text above them. */
+        .feedback-item {
+            display: flex;
+            flex-direction: column;
+        }
+        .feedback-item p {
+            margin-bottom: 0;
+        }
+        .feedback-item .btn-row {
+            margin-top: auto;
+            padding-top: 1rem;
+        }
+        /* Narrower pills, so the two bug buttons stay on one line. */
+        .feedback-item .btn {
+            padding: 0.65rem 1.4rem;
+        }
         .btn-row {
             display: flex;
             flex-wrap: wrap;
@@ -521,11 +538,11 @@
                     <ul class="download-list" aria-label="Good First Issues par projet">
                         <li>
                             <a href="https://codeberg.org/bibliogenius/bibliogenius-app/issues?q=is%3Aopen+label%3A%22good+first+issue%22"
-                                class="download-btn" aria-label="Good First Issues, Application Flutter : traductions, tests, UI">
+                                class="download-btn" aria-label="Good First Issues, Application Flutter : tests, UI">
                                 <span class="download-icon" aria-hidden="true">📱</span>
                                 <div>
                                     <strong>App Flutter</strong><br>
-                                    <small>Traductions, tests, UI</small>
+                                    <small>Tests, UI</small>
                                 </div>
                             </a>
                         </li>
@@ -560,7 +577,7 @@
                 <h3><span aria-hidden="true">🐛</span> Un bug ?</h3>
                 <p>Signalez-le simplement :</p>
                 <div class="btn-row">
-                    <a href="mailto:contact@bibliogenius.org" class="btn btn-secondary btn-small">Par Email</a>
+                    <a href="mailto:contact@bibliogenius.org" class="btn btn-secondary btn-small">Par e-mail</a>
                     <a href="https://codeberg.org/bibliogenius/bibliogenius-app/issues" class="btn btn-secondary btn-small">Sur Codeberg</a>
                 </div>
             </div>
@@ -573,7 +590,7 @@
             </div>
             <div class="feedback-item">
                 <h3><span aria-hidden="true">🌍</span> Traduire l'application</h3>
-                <p>Corrigez ou complétez les traductions dans votre navigateur, sans coder. Hébergé par Weblate, gratuit pour les logiciels libres.</p>
+                <p>Corrigez ou complétez les traductions dans votre navigateur, sans coder.</p>
                 <div class="btn-row">
                     <a href="https://hosted.weblate.org/engage/bibliogenius/" class="btn btn-secondary btn-small" rel="noopener">Traduire sur Weblate</a>
                 </div>

@@ -43,7 +43,7 @@ android_desc: Google Play
 # -- Bug Report --
 bug_title: Un bug ?
 bug_desc: "Signalez-le simplement :"
-btn_email: Par Email
+btn_email: Par e-mail
 btn_github: Sur Codeberg
 
 # -- Idea --
@@ -53,7 +53,7 @@ btn_idea: Proposer une idée
 
 # -- Translate --
 translate_title: Traduire l'application
-translate_desc: "Corrigez ou complétez les traductions dans votre navigateur, sans coder. Hébergé par Weblate, gratuit pour les logiciels libres."
+translate_desc: "Corrigez ou complétez les traductions dans votre navigateur, sans coder."
 btn_translate: Traduire sur Weblate
 
 # -- Developer Card --
@@ -69,8 +69,8 @@ where_to_start_desc: "Consultez nos issues "Good First Issue", des tâches acces
 # -- Good First Issues --
 gfi_aria: Good First Issues par projet
 gfi_app_title: App Flutter
-gfi_app_desc: Traductions, tests, UI
-gfi_app_aria: "Good First Issues, Application Flutter : traductions, tests, UI"
+gfi_app_desc: Tests, UI
+gfi_app_aria: "Good First Issues, Application Flutter : tests, UI"
 gfi_web_title: Site Web
 gfi_web_desc: Accessibilité, traduction
 gfi_web_aria: "Good First Issues, Site web : accessibilité, traduction"

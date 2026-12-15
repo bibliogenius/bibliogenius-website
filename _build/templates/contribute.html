@@ -126,6 +126,23 @@
         .feedback-card h3 {
             margin-top: 0;
         }
+        /* Each item is a column whose buttons sit at the bottom, so the three
+           button rows line up whatever the length of the text above them. */
+        .feedback-item {
+            display: flex;
+            flex-direction: column;
+        }
+        .feedback-item p {
+            margin-bottom: 0;
+        }
+        .feedback-item .btn-row {
+            margin-top: auto;
+            padding-top: 1rem;
+        }
+        /* Narrower pills, so the two bug buttons stay on one line. */
+        .feedback-item .btn {
+            padding: 0.65rem 1.4rem;
+        }
         .btn-row {
             display: flex;
             flex-wrap: wrap;
