@@ -12,13 +12,17 @@
 PORT ?= 8000
 DEPLOY_HOST ?= hub-vps
 DEPLOY_PATH ?= /var/www/bibliogenius.org/
+# build.py needs the `markdown` module (see requirements.txt). Use the first
+# interpreter that has it (macOS system python3 does not, Homebrew's does);
+# override with `make site PYTHON=...`.
+PYTHON ?= $(firstword $(foreach p,python3 $(wildcard /opt/homebrew/bin/python3.1*),$(if $(shell $(p) -c 'import markdown' 2>/dev/null && echo y),$(p))) python3)
 
 .PHONY: build site blog clean serve new deploy deploy-videos
 
 build: site blog
 
 site:
-	python3 _build/build.py
+	$(PYTHON) _build/build.py
 
 blog:
 	cd _blog && zola build
