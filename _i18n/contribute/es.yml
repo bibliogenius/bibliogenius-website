@@ -37,6 +37,7 @@ downloads_aria: Descargas
 macos_desc: Chip Apple (M1/M2) e Intel
 windows_desc: Instalador .exe · beta
 linux_desc: AppImage (Ubuntu/Debian) · beta
+snap_desc: Snap Store, canal edge · beta
 android_desc: Google Play
 
 # -- Reporte de Errores --
