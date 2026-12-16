@@ -107,7 +107,7 @@
             {
                 "@type": "TechArticle",
                 "@id": "https://bibliogenius.org/en/docs/audio.html#article",
-                "headline": "How to use audio features",
+                "headline": "How to listen to your books as audiobooks",
                 "description": "The BiblioGenius audio module looks for a free audio version of your books on LibriVox, Litterature Audio and Internet Archive, and plays it in the app.",
                 "url": "https://bibliogenius.org/en/docs/audio.html",
                 "mainEntityOfPage": {
@@ -132,17 +132,17 @@
     }
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How to use audio features - Documentation - BiblioGenius</title>
+    <title>How to listen to your books as audiobooks - Documentation - BiblioGenius</title>
     <meta name="description" content="The BiblioGenius audio module looks for a free audio version of your books on LibriVox, Litterature Audio and Internet Archive, and plays it in the app.">
 
     <meta property="og:type" content="article">
-    <meta property="og:title" content="How to use audio features - Documentation - BiblioGenius">
+    <meta property="og:title" content="How to listen to your books as audiobooks - Documentation - BiblioGenius">
     <meta property="og:description" content="The BiblioGenius audio module looks for a free audio version of your books on LibriVox, Litterature Audio and Internet Archive, and plays it in the app.">
     <meta property="og:url" content="https://bibliogenius.org/en/docs/audio.html">
     <meta property="og:site_name" content="BiblioGenius">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="How to use audio features - Documentation - BiblioGenius">
+    <meta name="twitter:title" content="How to listen to your books as audiobooks - Documentation - BiblioGenius">
     <meta name="twitter:description" content="The BiblioGenius audio module looks for a free audio version of your books on LibriVox, Litterature Audio and Internet Archive, and plays it in the app.">
 
     <link rel="canonical" href="https://bibliogenius.org/en/docs/audio.html">
@@ -428,6 +428,17 @@
             box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 10px 24px -10px rgba(15, 23, 42, 0.22);
         }
 
+        /* Small source logo inline in a list item: no screenshot frame. */
+        .doc-content img.doc-source-logo {
+            height: 1.5rem;
+            max-height: none;
+            margin-right: 0.5rem;
+            border: 0;
+            border-radius: 0.25rem;
+            background: none;
+            box-shadow: none;
+        }
+
         .doc-content p:has(> img) {
             margin: 1.75rem 0 2.25rem;
             padding: clamp(0.75rem, 3vw, 1.5rem);
@@ -674,7 +685,7 @@
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "BiblioGenius", "item": "https://bibliogenius.org/en/"},
             {"@type": "ListItem", "position": 2, "name": "Documentation", "item": "https://bibliogenius.org/en/docs/"},
-            {"@type": "ListItem", "position": 3, "name": "How to use audio features"}
+            {"@type": "ListItem", "position": 3, "name": "How to listen to your books as audiobooks"}
         ]
     }
     </script>
@@ -710,23 +721,35 @@
     <main id="main-content">
         <div class="doc-layout">
             <article class="doc-content">
-                <h1>How to use audio features</h1>
-<p>The Audio module automatically searches for free audio versions of your books on open online libraries: LibriVox, Litteratureaudio.com and Internet Archive. Enable the module in your settings, then listen directly from the app.</p>
-<h2 id="enable-the-audio-module">Enable the Audio module</h2>
+                <h1>How to listen to your books as audiobooks</h1>
+<p>The Audio module checks whether a book in your library exists as a free audiobook on open audiobook sites. When it finds one, you listen to it straight from the book's page.</p>
+<p>These sites mostly offer public-domain works: classics, usually recorded by volunteers. For a recent book, finding nothing is normal.</p>
+<h2 id="turn-on-the-audio-module">Turn on the Audio module</h2>
+<p>The module is off by default. It is turned on for you if you choose the "Reader" profile. To turn it on yourself:</p>
 <ol>
-<li>Go to your Profile</li>
-<li>Open settings</li>
-<li>Enable the "Audio" module</li>
+<li>Open "Settings"</li>
+<li>Under "Features", turn on "Audio Module"</li>
 </ol>
-<p><img alt="Module settings" src="images/audio/settings-modules.png" /></p>
-<h2 id="available-sources">Available sources</h2>
-<ul>
-<li><strong>LibriVox</strong>: the largest free audiobook catalog, available in multiple languages</li>
-<li><strong>Litteratureaudio.com</strong>: high-quality French classics</li>
-<li><strong>Internet Archive</strong>: very large catalog, varied quality</li>
-</ul>
+<p>You can also type "audio" in the settings search bar.</p>
+<p><img alt="The &quot;Audio Module&quot; setting under Features in the settings, on a phone" src="images/audio/audio-settings-mobile.png" /> <img loading="lazy" alt="The &quot;Audio Module&quot; setting under Features in the settings, on a computer" src="images/audio/audio-settings-desktop.png" /></p>
 <h2 id="listen-to-an-audiobook">Listen to an audiobook</h2>
-<p>When a free audiobook is available for a book in your library, BiblioGenius detects it automatically. You can then listen directly from the book details page, chapter by chapter.</p>
+<p>Open a book's page. BiblioGenius then searches in the book's language and in your reading languages.</p>
+<ul>
+<li>If an audio version exists, the "Audiobook Available" section appears with a player.</li>
+<li>If several versions exist, for example in two languages, you choose the one to play.</li>
+<li>If nothing is found, the section does not appear.</li>
+</ul>
+<p>Playback streams the audio and needs a Wi-Fi connection. Without Wi-Fi, the page says so.</p>
+<p>The search uses the title and the author. It can sometimes offer another text by the same author, or miss a recording whose title is spelled differently.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><img loading="lazy" class="doc-source-logo" src="images/audio/logo-librivox.png" alt="LibriVox"><br>Volunteer recordings of public-domain works, mostly in English.</li>
+<li><img loading="lazy" class="doc-source-logo" src="images/audio/logo-litteratureaudio.png" alt="Litteratureaudio.com"><br>Free audiobooks in French. Only queried when the search includes French.</li>
+<li><img loading="lazy" class="doc-source-logo" src="images/audio/logo-internet-archive.png" alt=""> <strong>Internet Archive</strong><br>A very large digital library, queried last. Recording quality varies.</li>
+</ul>
+<p>The recordings stay hosted by these sites. BiblioGenius plays them as they are.</p>
+<h2 id="what-is-sent">What is sent</h2>
+<p>To look for an audio version, your device sends the book's title and author, along with the language searched, to these sites, which also see your IP address, as with any connection. Nothing else is sent. If you do not want these searches, leave the module off.</p>
             </article>
 
             <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="doc-sidebar">
@@ -764,7 +787,7 @@
                 <div class="sidebar-group">
                     <div class="sidebar-group-label">Advanced</div>
                     <a href="collections.html" class="sidebar-link">How to use Collections</a>
-                    <a href="audio.html" class="sidebar-link active" aria-current="page">How to use audio features</a>
+                    <a href="audio.html" class="sidebar-link active" aria-current="page">How to listen to your books as audiobooks</a>
                 </div>
                 <div class="sidebar-group">
                     <div class="sidebar-group-label">Games</div>
