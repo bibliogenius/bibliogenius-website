@@ -19,8 +19,8 @@ intro_text: BiblioGenius wurde entwickelt, um Ihre digitale Souveränität zu re
 
 # -- Gleeph --
 gleeph_title: Gleeph
-gleeph_desc: Exportieren Sie Ihre Bibliothek im CSV-Format:
-gleeph_steps: <li>Öffnen Sie die Gleeph-App auf Ihrem Handy.</li><li>Gehen Sie zum Tab <strong>Profil</strong>.</li><li>Tippen Sie auf das Zahnrad-Symbol (Einstellungen) oben rechts.</li><li>Wählen Sie <strong>Meine Daten exportieren</strong>.</li><li>Sie erhalten eine CSV-Datei per E-Mail oder können sie direkt speichern.</li>
+gleeph_desc: Fordern Sie den Export Ihrer Bibliothek per E-Mail an:
+gleeph_steps: <li>Die Gleeph-App hat keine Export-Schaltfläche. Schreiben Sie Gleeph eine E-Mail und bitten Sie um einen Export Ihrer Bibliothek.</li><li>Sie erhalten eine Excel-Datei (XLSX) mit Ihren Büchern, deren ISBN, deren Lesestatus und Ihren Regalen.</li><li>Diese Datei enthält keine Autorennamen. Ihre Bücher kommen daher vorerst ohne Autor an.</li>
 
 # -- Babelio --
 babelio_title: Babelio
