@@ -102,12 +102,12 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/de/docs/connect-friends.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://bibliogenius.org/de/docs/lending.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/de/docs/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -157,7 +157,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/en/docs/connect-friends.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -197,7 +197,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/en/docs/lending.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -242,7 +242,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/en/docs/requests.html</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -262,7 +262,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/en/docs/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -277,12 +277,12 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/es/docs/connect-friends.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://bibliogenius.org/es/docs/lending.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -302,7 +302,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/es/docs/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -332,7 +332,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/docs/connect-friends.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -372,7 +372,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/docs/lending.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -417,7 +417,7 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/docs/requests.html</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -437,7 +437,17 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/docs/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bibliogenius.org/en/use-case/lend-your-books.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bibliogenius.org/usage/preter-ses-livres.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -452,17 +462,17 @@
   </url>
   <url>
     <loc>https://bibliogenius.org/blog/en/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://bibliogenius.org/blog/es/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://bibliogenius.org/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -538,6 +548,11 @@
   <url>
     <loc>https://bibliogenius.org/blog/migration-codeberg/</loc>
     <lastmod>2026-05-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bibliogenius.org/blog/quitter-babelio/</loc>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>

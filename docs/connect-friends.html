@@ -756,7 +756,7 @@
         <div class="doc-layout">
             <article class="doc-content">
                 <h1>Comment se connecter avec des amis</h1>
-<p>Vous pouvez vous connecter avec d'autres lecteurs de deux manières : en scannant un QR code ou en partageant un lien d'invitation.</p>
+<p>Vous pouvez vous connecter avec d'autres lecteurs de deux manières : en scannant un QR code ou en partageant un lien d'invitation. Les deux partent du même écran : dans <strong>Contacts</strong>, touchez <strong>« + »</strong> puis <strong>« Inviter quelqu'un »</strong>. L'écran <strong>« Mon invitation »</strong> affiche votre QR code et votre lien.</p>
 <figure class="doc-video">
 <video controls preload="none" playsinline width="640" height="1068" poster="../media/tutorials/add-contact.jpg" aria-label="Ajouter un contact">
 <source src="../media/tutorials/add-contact.fr.mp4" type="video/mp4">
@@ -767,23 +767,25 @@
 </figure>
 <h2 id="par-qr-code-en-personne">Par QR code (en personne)</h2>
 <ol>
-<li>Ouvrez la section Réseau</li>
-<li>Appuyez sur "Connecter une bibliothèque"</li>
-<li>Montrez votre QR code à votre ami, ou scannez le sien</li>
+<li>Dans <strong>Contacts</strong>, touchez <strong>« + »</strong> puis <strong>« Inviter quelqu'un »</strong> : votre QR code s'affiche</li>
+<li>Votre ami ouvre <strong>Contacts</strong> sur son appareil, touche <strong>« + »</strong> puis <strong>« Scanner son code »</strong>, et scanne votre QR code</li>
+<li>La connexion est immédiate : un bandeau <strong>« Jumelé avec »</strong> suivi du nom de la bibliothèque le confirme, et chacun apparaît dans les contacts de l'autre</li>
 <li>Une fois connectés, vous pouvez consulter vos catalogues respectifs</li>
 </ol>
 <p>C'est la méthode la plus simple quand vous êtes au même endroit.</p>
 <h2 id="par-lien-dinvitation-a-distance">Par lien d'invitation (à distance)</h2>
 <p>Vous pouvez aussi envoyer un lien d'invitation par messagerie, email ou tout autre moyen :</p>
 <ol>
-<li>Ouvrez la section Réseau</li>
-<li>Appuyez sur "Partager un lien d'invitation"</li>
+<li>Dans <strong>Contacts</strong>, touchez <strong>« + »</strong> puis <strong>« Inviter quelqu'un »</strong></li>
+<li>Sous <strong>« À distance »</strong>, touchez <strong>« Envoyer »</strong> pour partager le lien, ou <strong>« Copier »</strong> pour le coller où vous voulez</li>
 <li>Envoyez le lien à votre ami via votre app de messagerie préférée</li>
 <li>Quand votre ami ouvre le lien, BiblioGenius s'ouvre et lui propose d'accepter la connexion</li>
 </ol>
 <p>Le lien contient les informations nécessaires pour établir la connexion, y compris les clés de chiffrement.</p>
+<p>Quand vous n'avez encore aucun contact, l'écran <strong>Contacts</strong> propose aussi directement <strong>« Inviter une bibliothèque »</strong>, et le même écran s'ouvre depuis <strong>« Inviter »</strong> dans les <strong>« Actions rapides »</strong> (l'icône en forme d'éclair).</p>
 <h2 id="connexion-securisee">Connexion sécurisée</h2>
 <p>Une fois la connexion établie, vos échanges passent d'abord par un canal chiffré de bout en bout, en Wi-Fi comme à distance. Sur le Wi-Fi, votre catalogue partagé reste aussi lisible sans chiffrement par les appareils du même réseau : voir <a href="privacy-data.html">Où sont stockées mes données</a>. Vos contacts voient tous vos livres, sauf ceux que vous marquez comme privés.</p>
+<p>Une fois connectés, votre proche peut vous emprunter un livre. Le parcours complet : <a href="/usage/preter-ses-livres.html">prêter ses livres à ses proches sans perdre le fil</a>.</p>
             </article>
 
             <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="doc-sidebar">
@@ -869,6 +871,7 @@
             <p>BiblioGenius - Open-source, local-first.</p>
         </div>
     
+<nav class="legal-line usecase-line" aria-label="Pour qui ?">Pour qui ? <a href="/usage/preter-ses-livres.html">Prêter ses livres à ses proches sans perdre le fil</a></nav>
 <nav class="legal-line" aria-label="Informations légales"><a href="/privacy.html">Confidentialité</a> &middot; <a href="/data-deletion.html">Suppression des données</a> &middot; <a href="/#contact">Contact</a> &middot; <a href="https://codeberg.org/bibliogenius">Code source</a></nav>
 </footer>
 
@@ -922,7 +925,10 @@
   if(sessionStorage.getItem('lang_chosen'))return;
   var l=navigator.language||navigator.userLanguage||'';
   if(l.substring(0,2)==='fr')return;
-  var target=location.pathname.replace(/^\/(?!en\/|de\/|es\/)/,'/en/');
+  // A page whose English address is not the French one under /en/ (the
+  // use-case pages translate their path) says so in its hreflang link.
+  var alt=document.querySelector('link[rel="alternate"][hreflang="en"]');
+  var target=alt?new URL(alt.href).pathname:location.pathname.replace(/^\/(?!en\/|de\/|es\/)/,'/en/');
   if(target===location.pathname)return;
   function remember(){try{sessionStorage.setItem('lang_chosen','1');}catch(e){}}
   function show(){

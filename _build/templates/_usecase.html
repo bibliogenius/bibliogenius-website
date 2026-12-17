@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{page_title}}</title>
+    <meta name="description" content="{{page_description}}">
+
+    <link rel="canonical" href="{{canonical_url}}">
+{{hreflang}}
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="{{canonical_url}}">
+    <meta property="og:title" content="{{page_title}}">
+    <meta property="og:description" content="{{page_description}}">
+    <meta property="og:image" content="https://bibliogenius.org/assets/home-bibliogenius-{{lang}}.jpg">
+    {{social_image_meta}}
+    <meta property="og:locale" content="{{og_locale}}">
+    <meta property="article:modified_time" content="{{updated}}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{page_title}}">
+    <meta name="twitter:description" content="{{page_description}}">
+    <meta name="twitter:image" content="https://bibliogenius.org/assets/home-bibliogenius-{{lang}}.jpg">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="{{root}}favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{root}}favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{root}}apple-touch-icon.png">
+
+    <link rel="author" type="text/markdown" href="{{root}}llms.txt">
+    <link rel="stylesheet" href="{{root}}styles.css">
+    <style>
+        /* One reading column: a use-case page is read top to bottom, it has
+           no guide list beside it. Shares the guide masthead, store block
+           and help block (styles.css); the rules below cover the article. */
+        .usecase-layout {
+            max-width: 47.5rem;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 4.5rem;
+        }
+
+        .usecase-content {
+            font-size: 1.0625rem;
+            line-height: 1.7;
+            overflow-wrap: break-word;
+        }
+
+        .usecase-content h1 {
+            margin-bottom: 1.25rem;
+            font-size: clamp(1.875rem, 1.35rem + 2.4vw, 2.75rem);
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.022em;
+            text-wrap: balance;
+        }
+
+        /* The lead is the self-contained answer: it reads as a standfirst */
+        .usecase-lead {
+            font-size: 1.1875rem;
+            line-height: 1.6;
+            color: #374151;
+        }
+
+        .usecase-updated {
+            margin: 0.75rem 0 0;
+            font-size: 0.9375rem;
+            color: #4b5563;
+        }
+
+        .usecase-content h2 {
+            margin: 2.75rem 0 0.75rem;
+            font-size: 1.5rem;
+            letter-spacing: -0.012em;
+            text-wrap: balance;
+            scroll-margin-top: 1rem;
+        }
+
+        .usecase-content h3 {
+            margin: 1.75rem 0 0.5rem;
+            font-size: 1.1875rem;
+        }
+
+        .usecase-content p,
+        .usecase-content ul,
+        .usecase-content ol {
+            margin-bottom: 1rem;
+        }
+
+        .usecase-content strong {
+            color: var(--heading-color);
+        }
+
+        .usecase-content a {
+            color: var(--primary-hover);
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+        }
+
+        .usecase-content a:hover {
+            text-decoration-thickness: 2px;
+        }
+
+        .usecase-content ul {
+            padding-left: 1.25rem;
+        }
+
+        .usecase-content ul > li {
+            margin-bottom: 0.5rem;
+            padding-left: 0.25rem;
+        }
+
+        .usecase-content ul > li::marker {
+            color: var(--primary-color);
+        }
+
+        /* Scenario steps: numbered discs, same pattern as the guides. The
+           native marker stays, only transparent, so the list keeps its
+           semantics for assistive technology. */
+        .usecase-content ol {
+            margin-top: 1.25rem;
+            padding-left: 0;
+            counter-reset: usecase-step;
+        }
+
+        .usecase-content ol > li {
+            position: relative;
+            min-height: 2rem;
+            margin: 0 0 1rem 2.75rem;
+            padding-top: 0.1rem;
+            counter-increment: usecase-step;
+            scroll-margin-top: 1rem;
+        }
+
+        .usecase-content ol > li::marker {
+            color: transparent;
+        }
+
+        .usecase-content ol > li::before {
+            content: counter(usecase-step);
+            content: counter(usecase-step) / "";
+            position: absolute;
+            top: 0;
+            left: -2.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background: var(--secondary-bg);
+            color: var(--secondary-text);
+            font-size: 0.9375rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        /* What the app does not do yet: set apart so it is not skimmed over */
+        .usecase-limits {
+            margin-top: 2.75rem;
+            padding: 0.25rem 1.25rem 0.5rem;
+            border-left: 3px solid #d97706;
+            border-radius: 0 0.5rem 0.5rem 0;
+            background: #fffbeb;
+        }
+
+        .usecase-limits h2 {
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 899px) {
+            .usecase-layout {
+                padding: 1.75rem 1rem 3rem;
+            }
+
+            .usecase-content h2 {
+                margin-top: 2.25rem;
+                font-size: 1.375rem;
+            }
+
+            .usecase-lead {
+                font-size: 1.125rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="doc-page usecase-page">
+    <a href="#main-content" class="skip-link">{{skip_link}}</a>
+
+    <header class="doc-masthead">
+        <nav class="site-nav" aria-label="{{nav_site_label}}">
+            <a href="../index.html" class="site-nav-logo">BiblioGenius</a>
+            <button class="site-nav-toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <div class="site-nav-menu" id="site-nav-menu">
+                <a href="../index.html" class="site-nav-link">{{nav_home}}</a>
+                <a href="../story.html" class="site-nav-link">{{nav_story}}</a>
+                <a href="../docs/index.html" class="site-nav-link">{{nav_docs}}</a>
+                <a href="../contribute.html" class="site-nav-link">{{nav_contribute}}</a>
+                <a href="../blog/" class="site-nav-link">{{nav_blog}}</a>
+                <a href="{{changelog_url}}" class="site-nav-link">{{nav_changelog}}</a>
+                <select onchange="location.href=this.value" class="lang-select" aria-label="{{lang_label}}">
+{{lang_switcher}}
+                </select>
+            </div>
+        </nav>
+        <p class="doc-signature"><span class="doc-signature-text">{{app_pitch}}</span> <a href="#get-app">{{app_download}}<span aria-hidden="true"> &darr;</span></a></p>
+    </header>
+
+    <main id="main-content">
+        <div class="usecase-layout">
+            <article class="usecase-content">
+{{content}}
+            </article>
+
+            <div class="usecase-end">
+                <aside class="doc-app" id="get-app" aria-labelledby="doc-app-title">
+                    <p class="doc-app-eyebrow">BiblioGenius</p>
+                    <h2 id="doc-app-title">{{app_block_title}}</h2>
+                    <p class="doc-app-desc">{{app_block_desc}}</p>
+                    <div class="doc-app-actions">
+                        <a href="https://apps.apple.com/app/bibliogenius/id6757465461" class="btn btn-primary">
+                            <svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:1.2em;height:1.2em;fill:currentColor;flex-shrink:0;"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg> <span>App Store</span>
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.bibliogenius.app" class="btn btn-primary">
+                            <svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:1.2em;height:1.2em;fill:currentColor;flex-shrink:0;"><path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/></svg> <span>Google Play</span>
+                        </a>
+                    </div>
+                    <a href="../contribute.html#downloads" class="doc-app-more">{{app_block_desktop}}</a>
+                </aside>
+                <aside class="doc-help" aria-labelledby="doc-help-title">
+                    <h2 id="doc-help-title">{{help_title}}</h2>
+                    <p>{{help_desc}}</p>
+                    <a href="{{support_url}}">{{help_cta}}<span aria-hidden="true"> &rarr;</span></a>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>{{footer_text}}</p>
+        </div>
+    </footer>
+
+    <script>
+    (function() {
+        var navToggle = document.querySelector('.site-nav-toggle');
+        var navMenu = document.getElementById('site-nav-menu');
+        if (navToggle && navMenu) {
+            navToggle.addEventListener('click', function() {
+                var isOpen = navMenu.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', isOpen);
+            });
+            navMenu.querySelectorAll('.site-nav-link').forEach(function(a) {
+                a.addEventListener('click', function() {
+                    navMenu.classList.remove('open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+    })();
+    </script>
+</body>
+
+</html>

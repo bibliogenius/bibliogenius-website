@@ -1,0 +1,8 @@
+# UI strings for use-case pages (French)
+# URL folder of the use-case pages in this language: /usage/{slug}.html
+path_segment: usage
+# Home page block and footer line that list the use-case pages
+section_title: "Pour qui ?"
+section_intro: "Une situation, un parcours de 10 minutes dans l'application."
+card_cta: "Voir le parcours"
+updated_label: "Mis à jour le"

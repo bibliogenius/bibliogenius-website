@@ -34,3 +34,5 @@ Quand vous n'avez encore aucun contact, l'écran **Contacts** propose aussi dire
 ## Connexion sécurisée
 
 Une fois la connexion établie, vos échanges passent d'abord par un canal chiffré de bout en bout, en Wi-Fi comme à distance. Sur le Wi-Fi, votre catalogue partagé reste aussi lisible sans chiffrement par les appareils du même réseau : voir [Où sont stockées mes données](privacy-data.html). Vos contacts voient tous vos livres, sauf ceux que vous marquez comme privés.
+
+Une fois connectés, votre proche peut vous emprunter un livre. Le parcours complet : [prêter ses livres à ses proches sans perdre le fil](/usage/preter-ses-livres.html).

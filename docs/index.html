@@ -370,7 +370,7 @@
                 </a>
                 <a href="lending.html" class="doc-card">
                     <h4>Comment prêter un livre</h4>
-                    <p>Dans BiblioGenius, un prêt se note depuis la fiche du livre, avec Gérer les copies puis Prêter, et l'application suit qui a le livre jusqu'au retour.</p>
+                    <p>Dans BiblioGenius, un prêt se note depuis la fiche du livre avec le bouton Prêter, et l'application suit qui a le livre jusqu'au retour.</p>
                 </a>
                 <a href="notifications.html" class="doc-card">
                     <h4>Notifications</h4>
@@ -378,7 +378,7 @@
                 </a>
                 <a href="requests.html" class="doc-card">
                     <h4>Gérer les demandes</h4>
-                    <p>L'écran Demandes de BiblioGenius rassemble les emprunts qu'on vous demande et ceux que vous demandez : acceptez, refusez ou marquez un livre comme rendu.</p>
+                    <p>L'onglet Demandes de BiblioGenius, dans Prêts, rassemble les emprunts qu'on vous demande et ceux que vous demandez : acceptez ou refusez une demande, puis suivez le prêt jusqu'au retour.</p>
                 </a>
                 <a href="directory.html" class="doc-card">
                     <h4>L'annuaire des bibliothèques</h4>
@@ -464,6 +464,7 @@
             <p>BiblioGenius - Open-source, local-first.</p>
         </div>
     
+<nav class="legal-line usecase-line" aria-label="Pour qui ?">Pour qui ? <a href="/usage/preter-ses-livres.html">Prêter ses livres à ses proches sans perdre le fil</a></nav>
 <nav class="legal-line" aria-label="Informations légales"><a href="/privacy.html">Confidentialité</a> &middot; <a href="/data-deletion.html">Suppression des données</a> &middot; <a href="/#contact">Contact</a> &middot; <a href="https://codeberg.org/bibliogenius">Code source</a></nav>
 </footer>
     <script>
@@ -488,7 +489,10 @@
   if(sessionStorage.getItem('lang_chosen'))return;
   var l=navigator.language||navigator.userLanguage||'';
   if(l.substring(0,2)==='fr')return;
-  var target=location.pathname.replace(/^\/(?!en\/|de\/|es\/)/,'/en/');
+  // A page whose English address is not the French one under /en/ (the
+  // use-case pages translate their path) says so in its hreflang link.
+  var alt=document.querySelector('link[rel="alternate"][hreflang="en"]');
+  var target=alt?new URL(alt.href).pathname:location.pathname.replace(/^\/(?!en\/|de\/|es\/)/,'/en/');
   if(target===location.pathname)return;
   function remember(){try{sessionStorage.setItem('lang_chosen','1');}catch(e){}}
   function show(){

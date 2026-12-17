@@ -38,3 +38,5 @@ Un livre emprunté à la médiathèque ou à un proche s'enregistre aussi. Si vo
 4. Indiquez une date de retour si vous le souhaitez
 
 Quand vous le rendez, touchez **« Rendre ce livre »** sur sa fiche.
+
+Vous prêtez souvent à vos proches ? Le parcours complet, de la connexion au retour du livre, tient en 10 minutes : [prêter ses livres à ses proches sans perdre le fil](/usage/preter-ses-livres.html).

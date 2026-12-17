@@ -313,6 +313,23 @@
         </div>
     </section>
 
+    <!-- Use-case pages ("Who is it for?"), generated from _usecases/ -->
+    <section class="usecases" aria-labelledby="usecases-title">
+        <div class="container">
+            <h2 id="usecases-title">Pour qui ?</h2>
+            <p class="usecases-intro">Une situation, un parcours de 10 minutes dans l'application.</p>
+            <ul class="usecase-cards">
+                <li>
+                    <a href="/usage/preter-ses-livres.html" class="usecase-card">
+                        <h3>Prêter ses livres à ses proches sans perdre le fil</h3>
+                        <p>Lecteurs qui prêtent leurs livres à leur famille, leurs amis ou leurs collègues</p>
+                        <span class="usecase-card-cta">Voir le parcours<span aria-hidden="true"> &rarr;</span></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
     <!-- Experimentation Section -->
     <section class="experiment">
         <div class="container">
@@ -331,10 +348,10 @@
     <section class="latest-post">
         <div class="container">
             <h2>Dernières nouvelles</h2>
-            <a href="blog/traduction-weblate/" class="latest-post-card">
-                <time datetime="14 décembre 2026">14 décembre 2026</time>
-                <h3>Traduire BiblioGenius dans sa langue, sans écrire une ligne de code</h3>
-                <p>BiblioGenius rejoint Hosted Weblate, la plateforme de traduction collaborative des logiciels libres. Corriger une traduction ou en commencer une nouvelle se fait désormais dans le navigateur, sans compétence technique.</p>
+            <a href="blog/quitter-babelio/" class="latest-post-card">
+                <time datetime="17 décembre 2026">17 décembre 2026</time>
+                <h3>Quitter Babelio sans tout ressaisir</h3>
+                <p>Vous voulez garder vos livres mais changer d'application ? Babelio permet d'exporter votre bibliothèque, et BiblioGenius l'importe avec vos statuts de lecture et vos notes. Ce qui suit vos livres, ce qui reste derrière, et comment faire.</p>
                 <span class="latest-post-cta">Lire l'article &rarr;</span>
             </a>
         </div>
@@ -392,6 +409,7 @@
             </div>
         </div>
     
+<nav class="legal-line usecase-line" aria-label="Pour qui ?">Pour qui ? <a href="/usage/preter-ses-livres.html">Prêter ses livres à ses proches sans perdre le fil</a></nav>
 <nav class="legal-line" aria-label="Informations légales"><a href="/privacy.html">Confidentialité</a> &middot; <a href="/data-deletion.html">Suppression des données</a> &middot; <a href="/#contact">Contact</a> &middot; <a href="https://codeberg.org/bibliogenius">Code source</a></nav>
 </footer>
 
@@ -419,7 +437,10 @@
   if(sessionStorage.getItem('lang_chosen'))return;
   var l=navigator.language||navigator.userLanguage||'';
   if(l.substring(0,2)==='fr')return;
-  var target=location.pathname.replace(/^\/(?!en\/|de\/|es\/)/,'/en/');
+  // A page whose English address is not the French one under /en/ (the
+  // use-case pages translate their path) says so in its hreflang link.
+  var alt=document.querySelector('link[rel="alternate"][hreflang="en"]');
+  var target=alt?new URL(alt.href).pathname:location.pathname.replace(/^\/(?!en\/|de\/|es\/)/,'/en/');
   if(target===location.pathname)return;
   function remember(){try{sessionStorage.setItem('lang_chosen','1');}catch(e){}}
   function show(){

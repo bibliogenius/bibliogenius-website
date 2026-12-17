@@ -38,3 +38,5 @@ A book borrowed from your public library or from someone close can be recorded t
 4. Add a return date if you wish
 
 When you give it back, tap **"Give back this book"** on its page.
+
+Do you often lend to friends and family? The whole walkthrough, from connecting to getting the book back, takes 10 minutes: [lend your books to friends and family without losing track](/en/use-case/lend-your-books.html).

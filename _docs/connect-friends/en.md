@@ -34,3 +34,5 @@ When you have no contacts yet, the **Contacts** screen also offers **"Invite a l
 ## Secure connection
 
 Once the connection is made, your exchanges go first through an end-to-end encrypted channel, on Wi-Fi as at a distance. On Wi-Fi, your shared catalogue also stays readable unencrypted by devices on the same network: see [Where is my data stored](privacy-data.html). Your contacts see all your books, except those you mark as private.
+
+Once connected, your friend can borrow a book from you. The whole walkthrough: [lend your books to friends and family without losing track](/en/use-case/lend-your-books.html).

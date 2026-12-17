@@ -29,6 +29,7 @@ from datetime import datetime
 
 from app_version import write_manifest as write_app_version_manifest
 import doc_video
+import usecase
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 SITE_DIR = os.path.dirname(SCRIPT_DIR)
@@ -38,6 +39,7 @@ I18N_DIR = os.path.join(SITE_DIR, '_i18n')
 BASE_URL = 'https://bibliogenius.org'
 DEFAULT_LANG = 'fr'
 DOCS_DIR = os.path.join(SITE_DIR, '_docs')
+USECASES_DIR = os.path.join(SITE_DIR, '_usecases')
 CHANGELOG_DIR = os.path.join(SITE_DIR, '_changelog')
 VERSION_FILE = os.path.join(SCRIPT_DIR, 'version.txt')
 
@@ -71,6 +73,7 @@ SITEMAP_PRIORITY = {
 SITEMAP_EXCLUDE = {'invite'}
 DOC_PRIORITY = '0.6'
 DOC_INDEX_PRIORITY = '0.7'
+USECASE_PRIORITY = '0.7'
 BLOG_PRIORITY = '0.6'
 BLOG_INDEX_PRIORITY = '0.7'
 
@@ -155,7 +158,10 @@ LANG_SUGGEST_SCRIPT = '''<script>
   if(sessionStorage.getItem('lang_chosen'))return;
   var l=navigator.language||navigator.userLanguage||'';
   if(l.substring(0,2)==='fr')return;
-  var target=location.pathname.replace(/^\\/(?!en\\/|de\\/|es\\/)/,'/en/');
+  // A page whose English address is not the French one under /en/ (the
+  // use-case pages translate their path) says so in its hreflang link.
+  var alt=document.querySelector('link[rel="alternate"][hreflang="en"]');
+  var target=alt?new URL(alt.href).pathname:location.pathname.replace(/^\\/(?!en\\/|de\\/|es\\/)/,'/en/');
   if(target===location.pathname)return;
   function remember(){try{sessionStorage.setItem('lang_chosen','1');}catch(e){}}
   function show(){
@@ -201,7 +207,8 @@ def finalize_html(html, lang, has_english, schema='', robots=ROBOTS_META):
     else:
         html = html.replace('<head>', '<head>\n' + head_extras, 1)
     if '</footer>' in html:
-        html = html.replace('</footer>', build_legal_line(lang) + '</footer>', 1)
+        html = html.replace(
+            '</footer>', build_usecase_line(lang) + build_legal_line(lang) + '</footer>', 1)
     if lang == DEFAULT_LANG and has_english:
         html = html.replace('</body>', LANG_SUGGEST_SCRIPT + '\n</body>', 1)
     return canonicalize_index_links(inject_lang_chosen(html))
@@ -427,7 +434,8 @@ def build_website_node(lang):
 
 
 def build_software_node(t):
-    """The product. Only the homepage carries it; the rest reference its @id."""
+    """The product. The homepage and the use-case pages carry it; the rest
+    reference its @id."""
     return {
         '@type': 'SoftwareApplication',
         '@id': SOFTWARE_ID,
@@ -1203,6 +1211,312 @@ def build_docs():
     return total
 
 
+# Use-case pages ("situation" pages), see _build/usecase.py for the source
+# shape. Loaded once: the footer of every generated page lists them.
+_USECASES = None
+
+
+def load_usecases():
+    """Use-case UI strings and pages, as {'ui': {lang: dict}, 'pages': [...]}.
+
+    A page exists in a language only when `_usecases/{id}/{lang}.md` exists,
+    the same rule as the guides (see doc_langs). Each page carries its own
+    translated slug, and the URL folder comes from `_usecases/_ui/{lang}.yml`.
+    """
+    global _USECASES
+    if _USECASES is not None:
+        return _USECASES
+    ui, pages = {}, []
+    ui_dir = os.path.join(USECASES_DIR, '_ui')
+    if os.path.isdir(ui_dir):
+        for fname in sorted(os.listdir(ui_dir)):
+            if fname.endswith('.yml'):
+                ui[fname[:-4]] = load_yaml(os.path.join(ui_dir, fname))
+    if os.path.isdir(USECASES_DIR):
+        for uid in sorted(os.listdir(USECASES_DIR)):
+            src_dir = os.path.join(USECASES_DIR, uid)
+            if uid.startswith(('_', '.')) or not os.path.isdir(src_dir):
+                continue
+            for fname in sorted(os.listdir(src_dir)):
+                if not fname.endswith('.md'):
+                    continue
+                lang = fname[:-3]
+                where = f'_usecases/{uid}/{fname}'
+                if lang not in ui:
+                    sys.exit(f'ERROR: {where}: no _usecases/_ui/{lang}.yml')
+                with open(os.path.join(src_dir, fname), encoding='utf-8') as f:
+                    meta, body = parse_frontmatter(f.read())
+                for key in ('slug', 'title', 'description', 'audience',
+                            'link_text', 'updated'):
+                    if not meta.get(key):
+                        sys.exit(f'ERROR: {where}: frontmatter needs "{key}"')
+                try:
+                    datetime.strptime(meta['updated'], '%Y-%m-%d')
+                    page = usecase.split_sections(body)
+                except (ValueError, usecase.UsecaseError) as err:
+                    sys.exit(f'ERROR: {where}: {err}')
+                pages.append({
+                    'id': uid,
+                    'lang': lang,
+                    'meta': meta,
+                    'page': page,
+                    'url': usecase.usecase_url(
+                        ui[lang]['path_segment'], meta['slug'], lang, DEFAULT_LANG),
+                })
+    pages.sort(key=lambda p: (p['meta'].get('order', 99), p['id']))
+    _USECASES = {'ui': ui, 'pages': pages}
+    return _USECASES
+
+
+def usecases_in(lang):
+    """The use-case pages published in `lang`, in display order."""
+    return [p for p in load_usecases()['pages'] if p['lang'] == lang]
+
+
+def build_usecase_line(lang):
+    """Footer line linking the use-case pages of `lang`; empty if none.
+
+    Injected by finalize_html into every generated footer, next to the legal
+    line, so each situation page is one click from anywhere on the site.
+    """
+    pages = usecases_in(lang)
+    if not pages:
+        return ''
+    label = load_usecases()['ui'][lang].get('section_title', '')
+    links = ' &middot; '.join(
+        f'<a href="{p["url"]}">{html_escape(p["meta"]["link_text"], quote=False)}</a>'
+        for p in pages
+    )
+    return (f'\n<nav class="legal-line usecase-line" aria-label="{html_escape(label)}">'
+            f'{label} {links}</nav>')
+
+
+def build_usecase_home_section(lang):
+    """The "Who is it for?" block of the home page; empty if no page in `lang`."""
+    pages = usecases_in(lang)
+    if not pages:
+        return ''
+    ui = load_usecases()['ui'][lang]
+    cards = []
+    for p in pages:
+        cards.append(
+            '                <li>\n'
+            f'                    <a href="{p["url"]}" class="usecase-card">\n'
+            f'                        <h3>{html_escape(p["page"].title, quote=False)}</h3>\n'
+            f'                        <p>{html_escape(p["meta"]["audience"], quote=False)}</p>\n'
+            f'                        <span class="usecase-card-cta">{ui.get("card_cta", "")}'
+            '<span aria-hidden="true"> &rarr;</span></span>\n'
+            '                    </a>\n'
+            '                </li>'
+        )
+    return (
+        '    <section class="usecases" aria-labelledby="usecases-title">\n'
+        '        <div class="container">\n'
+        f'            <h2 id="usecases-title">{ui.get("section_title", "")}</h2>\n'
+        f'            <p class="usecases-intro">{ui.get("section_intro", "")}</p>\n'
+        '            <ul class="usecase-cards">\n'
+        + '\n'.join(cards) + '\n'
+        '            </ul>\n'
+        '        </div>\n'
+        '    </section>\n'
+    )
+
+
+def build_usecase_schema(entry, url, steps, faq_pairs, software_values):
+    """JSON-LD graph of a use-case page: WebPage, HowTo, FAQPage, the app.
+
+    Google no longer shows HowTo rich results (see build_doc_schema), but the
+    node still gives answer engines the scenario as ordered steps. The app
+    node is restated in full: the page is about using it.
+    """
+    lang, meta, page = entry['lang'], entry['meta'], entry['page']
+    home = BASE_URL + page_url('index', lang)
+    page_node = {
+        '@type': 'WebPage',
+        '@id': url + '#webpage',
+        'name': page.title,
+        'description': _plain(meta['description']),
+        'url': url,
+        'inLanguage': lang,
+        'dateModified': meta['updated'],
+        'isPartOf': {'@id': WEBSITE_ID},
+        'about': {'@id': SOFTWARE_ID},
+        'publisher': {'@id': ORG_ID},
+        'audience': {'@type': 'Audience', 'audienceType': meta['audience']},
+        'breadcrumb': {'@id': url + '#breadcrumb'},
+        'mainEntity': {'@id': url + '#howto'},
+    }
+    breadcrumb = {
+        '@type': 'BreadcrumbList',
+        '@id': url + '#breadcrumb',
+        'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'BiblioGenius', 'item': home},
+            {'@type': 'ListItem', 'position': 2, 'name': page.title, 'item': url},
+        ],
+    }
+    howto = {
+        '@type': 'HowTo',
+        '@id': url + '#howto',
+        'name': page.title,
+        'description': usecase.markdown_to_plain(page.lead),
+        'inLanguage': lang,
+        'totalTime': 'PT10M',
+        'tool': [{'@type': 'HowToTool', 'name': 'BiblioGenius'}],
+        'about': {'@id': SOFTWARE_ID},
+        'step': [
+            {'@type': 'HowToStep', 'position': n, 'name': s['name'],
+             'text': s['text'], 'url': f'{url}#step-{n}'}
+            for n, s in enumerate(steps, 1)
+        ],
+    }
+    faq_values = {}
+    for n, (question, answer) in enumerate(faq_pairs, 1):
+        faq_values[f'faq_q{n}'] = question
+        faq_values[f'faq_a{n}'] = answer
+    faq = build_faq_nodes(faq_values, url)
+    if faq:
+        page_node['hasPart'] = [{'@id': faq['@id']}]
+    return build_entity_graph(
+        lang, build_software_node(software_values), page_node, breadcrumb, howto, faq)
+
+
+def render_usecase_content(entry, md, ui):
+    """Article HTML of a use-case page: title, lead, date, fixed sections."""
+    page, meta, lang = entry['page'], entry['meta'], entry['lang']
+    md.reset()
+    lead = md.convert(page.lead).replace('<p>', '<p class="usecase-lead">', 1)
+    parts = [
+        f'                <h1>{html_escape(page.title, quote=False)}</h1>',
+        lead,
+        f'<p class="usecase-updated">{ui.get("updated_label", "")} '
+        f'<time datetime="{meta["updated"]}">{format_blog_date(meta["updated"], lang)}</time></p>',
+    ]
+    for section in page.sections:
+        md.reset()
+        body = md.convert(section.markdown)
+        if section.id == 'steps':
+            body = usecase.number_steps(body)
+        block = f'<h2 id="{section.id}">{html_escape(section.heading, quote=False)}</h2>\n{body}'
+        if section.id == 'limits':
+            # Never optional, and set apart so a reader cannot miss it.
+            block = f'<div class="usecase-limits">\n{block}\n</div>'
+        parts.append(block)
+    html = usecase.hide_arrows('\n'.join(parts))
+    return usecase.french_spacing(html) if lang == 'fr' else html
+
+
+def build_usecases(app_version=''):
+    """Render `_usecases/{id}/{lang}.md` into /usage/{slug}.html, /en/use-case/{slug}.html...
+
+    Runs after build_docs: every root-relative link of a page is checked
+    against the generated site, so a step pointing at a guide section that
+    was renamed fails the build instead of shipping a dead anchor.
+    """
+    import markdown
+
+    data = load_usecases()
+    if not data['pages']:
+        return 0
+    tpl_path = os.path.join(TEMPLATE_DIR, '_usecase.html')
+    with open(tpl_path, encoding='utf-8') as f:
+        template = f.read()
+
+    doc_ui = {}
+    ui_dir = os.path.join(DOCS_DIR, '_ui')
+    for fname in os.listdir(ui_dir):
+        if fname.endswith('.yml'):
+            doc_ui[fname[:-4]] = load_yaml(os.path.join(ui_dir, fname))
+    changelog_langs = {
+        f[:-3] for f in os.listdir(CHANGELOG_DIR) if f.endswith('.md')
+    } if os.path.isdir(CHANGELOG_DIR) else set()
+    support_dir = os.path.join(I18N_DIR, 'support')
+    support_langs = {
+        f[:-4] for f in os.listdir(support_dir) if f.endswith('.yml')
+    } if os.path.isdir(support_dir) else set()
+
+    md = markdown.Markdown()
+    print('\n--- Use-case pages ---')
+    total = 0
+    for entry in data['pages']:
+        lang, meta, uid = entry['lang'], entry['meta'], entry['id']
+        ui = data['ui'][lang]
+        nav = doc_ui.get(lang, doc_ui[DEFAULT_LANG])
+        url = BASE_URL + entry['url']
+        root_path = '../' if lang == DEFAULT_LANG else '../../'
+        where = f'_usecases/{uid}/{lang}.md'
+
+        try:
+            steps = usecase.extract_steps(entry['page'].section('steps').markdown)
+        except usecase.UsecaseError as err:
+            sys.exit(f'ERROR: {where}: {err}')
+        faq_pairs = usecase.extract_faq(entry['page'].section('faq').markdown)
+
+        siblings = sorted(
+            (p for p in data['pages'] if p['id'] == uid), key=lambda p: p['lang'])
+        hreflang = '\n'.join(
+            f'    <link rel="alternate" hreflang="{p["lang"]}" href="{BASE_URL}{p["url"]}">'
+            for p in siblings
+        )
+        default = next((p for p in siblings if p['lang'] == DEFAULT_LANG), None)
+        if default:
+            hreflang += (f'\n    <link rel="alternate" hreflang="x-default" '
+                         f'href="{BASE_URL}{default["url"]}">')
+        switcher = '\n'.join(
+            f'            <option value="{root_path}{p["url"].lstrip("/")}"'
+            f'{" selected" if p["lang"] == lang else ""}>'
+            f'{doc_ui.get(p["lang"], {}).get("lang_name", p["lang"].upper())}</option>'
+            for p in siblings
+        )
+
+        index_t = load_yaml(os.path.join(I18N_DIR, 'index', f'{lang}.yml'))
+        software_values = {
+            'schema_description': index_t.get('schema_description', ''),
+            'app_version': app_version,
+        }
+
+        html = template
+        values = {
+            'root': root_path,
+            'page_title': html_escape(meta['title']),
+            'page_description': html_escape(meta['description']),
+            'canonical_url': url,
+            'hreflang': hreflang,
+            'lang': lang,
+            'lang_switcher': switcher,
+            'og_locale': OG_LOCALES.get(lang, lang),
+            'social_image_meta': build_social_image_meta(lang),
+            'updated': meta['updated'],
+            'content': render_usecase_content(entry, md, ui),
+            'changelog_url': sibling_page_url('changelog', lang, root_path, changelog_langs),
+            'support_url': sibling_page_url('support', lang, root_path, support_langs),
+        }
+        for key in ('footer_text', 'nav_site_label', 'nav_home', 'nav_story',
+                    'nav_docs', 'nav_contribute', 'nav_blog', 'nav_changelog',
+                    'lang_label', 'help_title', 'help_desc', 'help_cta') + DOC_SHARED_UI_KEYS:
+            values[key] = nav.get(key, '')
+        html = re.sub(r'\{\{(\w+)\}\}',
+                      lambda m: values[m.group(1)] if m.group(1) in values else m.group(0),
+                      html)
+        leftover = re.findall(r'\{\{\w+\}\}', html)
+        if leftover:
+            sys.exit(f'ERROR: {where}: unfilled placeholders {sorted(set(leftover))}')
+
+        broken = usecase.broken_internal_links(values['content'], SITE_DIR)
+        if broken:
+            sys.exit(f'ERROR: {where}: broken links: {", ".join(broken)}')
+
+        schema = build_usecase_schema(entry, url, steps, faq_pairs, software_values)
+        html = finalize_html(html, lang, any(p['lang'] == 'en' for p in siblings), schema)
+
+        out_file = os.path.join(SITE_DIR, entry['url'].lstrip('/'))
+        os.makedirs(os.path.dirname(out_file), exist_ok=True)
+        with open(out_file, 'w', encoding='utf-8') as f:
+            f.write(html)
+        print(f'  {os.path.relpath(out_file, SITE_DIR)}')
+        total += 1
+    return total
+
+
 def changelog_url(lang):
     """URL path for the changelog page."""
     if lang == DEFAULT_LANG:
@@ -1516,6 +1830,14 @@ def _sitemap_doc_entries():
     return entries
 
 
+def _sitemap_usecase_entries():
+    """(loc, lastmod, priority) for each use-case page, dated by its frontmatter."""
+    return [
+        (BASE_URL + p['url'], p['meta']['updated'], USECASE_PRIORITY)
+        for p in load_usecases()['pages']
+    ]
+
+
 def _sitemap_changelog_entries():
     """(loc, lastmod, priority) for each translated changelog page."""
     entries = []
@@ -1698,6 +2020,7 @@ def build_sitemap():
     entries = (
         _sitemap_main_entries()
         + _sitemap_doc_entries()
+        + _sitemap_usecase_entries()
         + _sitemap_changelog_entries()
         + _sitemap_blog_index_entries()
         + _sitemap_blog_entries()
@@ -1784,6 +2107,7 @@ def build():
 
             # Inject latest blog post data for the index page
             if page_name == 'index':
+                html = html.replace('{{usecase_section}}', build_usecase_home_section(lang))
                 post = get_latest_blog_post(lang)
                 if post:
                     html = html.replace('{{blog_post_title}}', post['title'])
@@ -1826,6 +2150,10 @@ def build():
     # Build documentation pages
     doc_count = build_docs()
     total += doc_count
+
+    # Use-case pages come after the guides: their links are checked against
+    # the generated guide pages.
+    total += build_usecases(app_version)
 
     # Build changelog
     changelog_count = build_changelog()

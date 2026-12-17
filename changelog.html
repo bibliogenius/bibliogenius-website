@@ -872,6 +872,7 @@
             <p>BiblioGenius - Open Source, local, chiffré.</p>
         </div>
     
+<nav class="legal-line usecase-line" aria-label="Pour qui ?">Pour qui ? <a href="/usage/preter-ses-livres.html">Prêter ses livres à ses proches sans perdre le fil</a></nav>
 <nav class="legal-line" aria-label="Informations légales"><a href="/privacy.html">Confidentialité</a> &middot; <a href="/data-deletion.html">Suppression des données</a> &middot; <a href="/#contact">Contact</a> &middot; <a href="https://codeberg.org/bibliogenius">Code source</a></nav>
 </footer>
 
@@ -932,7 +933,10 @@
   if(sessionStorage.getItem('lang_chosen'))return;
   var l=navigator.language||navigator.userLanguage||'';
   if(l.substring(0,2)==='fr')return;
-  var target=location.pathname.replace(/^\/(?!en\/|de\/|es\/)/,'/en/');
+  // A page whose English address is not the French one under /en/ (the
+  // use-case pages translate their path) says so in its hreflang link.
+  var alt=document.querySelector('link[rel="alternate"][hreflang="en"]');
+  var target=alt?new URL(alt.href).pathname:location.pathname.replace(/^\/(?!en\/|de\/|es\/)/,'/en/');
   if(target===location.pathname)return;
   function remember(){try{sessionStorage.setItem('lang_chosen','1');}catch(e){}}
   function show(){
