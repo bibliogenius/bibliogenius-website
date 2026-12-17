@@ -7,7 +7,51 @@
       <generator>Zola</generator>
       <language>fr</language>
       <atom:link href="https://bibliogenius.org/blog/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>Quitter Babelio sans tout ressaisir</title>
+          <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://bibliogenius.org/blog/quitter-babelio/</link>
+          <guid>https://bibliogenius.org/blog/quitter-babelio/</guid>
+          <description xml:base="https://bibliogenius.org/blog/quitter-babelio/">&lt;p&gt;Pour quitter Babelio sans ressaisir vos livres, il suffit d&#x27;exporter votre bibliothèque depuis le site de Babelio, puis d&#x27;ouvrir ce fichier dans une application qui sait le lire. BiblioGenius, l&#x27;application gratuite et libre pour cataloguer, ranger et prêter ses livres, reconnaît l&#x27;export de Babelio. Vous n&#x27;avez besoin d&#x27;aucun compte pour cela, et votre bibliothèque reste sur votre appareil par défaut.&lt;&#x2F;p&gt;
+&lt;p&gt;Voici les questions qu&#x27;on se pose au moment de déménager sa bibliothèque, avec des réponses précises sur ce qui suit vos livres et ce qui reste derrière.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;est-ce-que-je-dois-tout-rescanner&quot;&gt;Est-ce que je dois tout rescanner ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Non. L&#x27;export de Babelio contient l&#x27;ISBN de chaque livre, et c&#x27;est à partir de lui que BiblioGenius retrouve la couverture et le résumé dans les catalogues publics (BnF, Inventaire.io, OpenLibrary). Une bibliothèque de plusieurs centaines de livres arrive en une seule opération.&lt;&#x2F;p&gt;
+&lt;p&gt;Seuls les livres que Babelio a enregistrés sans ISBN arrivent sans lui : c&#x27;est le cas de certains livres anciens ou de livres ajoutés à la main. Vous pourrez l&#x27;ajouter ensuite sur la fiche du livre.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;qu-est-ce-qui-suit-mes-livres&quot;&gt;Qu&#x27;est-ce qui suit mes livres ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Pour chaque livre, l&#x27;export de Babelio donne :&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;le titre, l&#x27;auteur, l&#x27;ISBN, l&#x27;éditeur et la date de publication ;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;votre statut de lecture&lt;&#x2F;strong&gt;, pour ne pas retrouver toute votre bibliothèque en « à lire » : « Lu », « En cours » et « À lire » gardent leur sens, un livre « Abandonné » le reste, et vos « Pense-bête » rejoignent votre liste d&#x27;envies ;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;votre note&lt;&#x2F;strong&gt;, sur cinq.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;Babelio écrit les noms sous la forme « Nom Prénom ». BiblioGenius les remet dans l&#x27;ordre habituel, pour qu&#x27;un même auteur ne figure pas deux fois dans votre bibliothèque.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;qu-est-ce-qui-reste-sur-babelio&quot;&gt;Qu&#x27;est-ce qui reste sur Babelio ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Vos critiques et vos citations ne figurent pas dans l&#x27;export de Babelio : elles restent sur votre compte Babelio.&lt;&#x2F;p&gt;
+&lt;p&gt;L&#x27;export contient aussi une date, mais c&#x27;est celle de l&#x27;ajout du livre sur Babelio, pas celle de votre lecture. BiblioGenius ne la prend donc pas pour une date de lecture.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;comment-recuperer-le-fichier&quot;&gt;Comment récupérer le fichier ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Connectez-vous à Babelio, puis ouvrez la &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.babelio.com&#x2F;export_bib.php&quot;&gt;page d&#x27;export de votre bibliothèque&lt;&#x2F;a&gt;. Vous obtenez un fichier CSV avec tous vos livres.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;comment-l-importer-dans-bibliogenius&quot;&gt;Comment l&#x27;importer dans BiblioGenius ?&lt;&#x2F;h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Ouvrez les &lt;strong&gt;Paramètres&lt;&#x2F;strong&gt;.&lt;&#x2F;li&gt;
+&lt;li&gt;Choisissez &lt;strong&gt;« Importer &amp;amp; organiser ma bibliothèque »&lt;&#x2F;strong&gt;.&lt;&#x2F;li&gt;
+&lt;li&gt;Choisissez &lt;strong&gt;« Import fichier (CSV &#x2F; XLSX) »&lt;&#x2F;strong&gt; et sélectionnez le fichier de Babelio, tel que vous l&#x27;avez reçu.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;p&gt;Si une colonne n&#x27;est pas reconnue, par exemple celle de l&#x27;ISBN, BiblioGenius vous montre les en-têtes du fichier et vous laisse désigner la bonne, au lieu d&#x27;importer à moitié sans rien dire. Le détail est dans le guide &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;docs&#x2F;import-books.html&quot;&gt;Importer des livres&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;est-ce-que-je-perds-quelque-chose-en-partant&quot;&gt;Est-ce que je perds quelque chose en partant ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Ce que vous laissez, c&#x27;est la partie sociale : les critiques des autres lecteurs, les recommandations, les échanges. BiblioGenius n&#x27;est pas un réseau social de lecteurs. Si c&#x27;est ce que vous aimez sur Babelio, rien ne vous empêche de garder votre compte pour cela et d&#x27;utiliser BiblioGenius pour votre bibliothèque à vous.&lt;&#x2F;p&gt;
+&lt;p&gt;Ce que vous gagnez :&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;une bibliothèque qui fonctionne sans compte et sans connexion ;&lt;&#x2F;li&gt;
+&lt;li&gt;le prêt entre proches : vous vous connectez à des amis par QR code ou lien d&#x27;invitation, vous voyez leurs étagères, vous leur demandez un livre, et chacun sait qui a quoi ;&lt;&#x2F;li&gt;
+&lt;li&gt;une application gratuite, sans publicité, sans abonnement et libre (licence AGPL).&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h2 id=&quot;et-si-je-veux-repartir-un-jour&quot;&gt;Et si je veux repartir un jour ?&lt;&#x2F;h2&gt;
+&lt;p&gt;Vous pouvez exporter toute votre bibliothèque depuis BiblioGenius, en CSV ou en JSON, à tout moment. Une bibliothèque ne devrait jamais être prisonnière d&#x27;une application, la nôtre comprise. Voir &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;docs&#x2F;export-backup.html&quot;&gt;Exporter et sauvegarder&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;Vous venez de Gleeph ou de Goodreads ? Les étapes pour récupérer votre export sont sur la page &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;bibliogenius.org&#x2F;free-your-library.html&quot;&gt;Libérez votre bibliothèque&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+</description>
+      </item>
       <item>
           <title>Traduire BiblioGenius dans sa langue, sans écrire une ligne de code</title>
           <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
