@@ -1,25 +1,30 @@
 ---
 title: How to lend a book
-description: In BiblioGenius, a loan is recorded from the book page, under Manage Copies then Lend, and the app tracks who has the book until it comes back.
+description: In BiblioGenius, a loan is recorded from the book page with the Lend button, and the app tracks who has the book until it comes back.
 order: 8
 group: social
 ---
 
-Find the book in your library, tap "Manage Copies", then "Lend". Select a contact to lend to.
+Open the book's page, tap **"Lend"** and choose a contact.
 
 ![Book details with Lend button](images/book-details.png)
 
 ## Steps to lend
 
-1. Go to your library and open the book's detail page
-2. Tap "Manage Copies"
-3. Select "Lend"
-4. Choose which contact to lend to
-5. Confirm the loan
+1. Go to your library and open the book's page
+2. Tap **"Lend"**: the **"Lend Book"** window opens
+3. In the **"Borrowers"** list, choose the person: a contact you added, or a connected library
+4. Tap **"Lend"** to confirm
+
+The book's page then shows who it is lent to and its return date. That date comes from the **"Default duration"** set in Settings, under **"Loan duration"**.
+
+The person must already be in your contacts. To lend to someone who doesn't have the app, add them first: in **Contacts**, tap **"+"** then **"Add a contact"**. For a friend who has the app, see [How to connect with friends](connect-friends.html).
 
 ## Tracking loans
 
-Your active loans are visible from the "Requests" section. You can mark a book as returned at any time.
+Your loans are gathered in **Loans**, **"Lent"** tab, with the person and the dates. The **"Active"**, **"Overdue"** and **"Returned"** filters sort the list, and the search finds a loan by title or name.
+
+When the book comes back, tap **"Mark Returned"** in that list: the loan moves to **"Returned"** and the book is available again. The **"Return"** button on a lent book's page does the same.
 
 ![Loans and borrowing view](images/loans-view.png)
 

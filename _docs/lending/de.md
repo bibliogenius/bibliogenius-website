@@ -1,25 +1,30 @@
 ---
 title: Wie verleihe ich ein Buch
-description: Verwalten Sie die Ausleihen Ihrer Bücher an Ihre Kontakte
+description: In BiblioGenius wird ein Verleih auf der Seite des Buches mit der Schaltfläche Verleihen erfasst, und die App verfolgt, wer das Buch hat, bis es zurückkommt.
 order: 8
 group: social
 ---
 
-Suchen Sie das Buch in Ihrer Bibliothek, tippen Sie auf "Exemplare verwalten" und dann auf "Verleihen". Wählen Sie aus, an wen es geht.
+Öffnen Sie die Seite des Buches, tippen Sie auf **„Verleihen“** und wählen Sie einen Kontakt.
 
 ![Buchseite mit der Schaltfläche Verleihen](images/book-details.png)
 
 ## Schritte zum Verleihen
 
 1. Öffnen Sie in Ihrer Bibliothek die Seite des Buches
-2. Tippen Sie auf "Exemplare verwalten"
-3. Wählen Sie "Verleihen"
-4. Wählen Sie den Kontakt aus, der das Buch bekommt
-5. Bestätigen Sie die Ausleihe
+2. Tippen Sie auf **„Verleihen“**: Das Fenster **„Buch ausleihen“** öffnet sich
+3. Wählen Sie in der Liste **„Ausleiher“** die Person: einen Kontakt, den Sie hinzugefügt haben, oder eine verbundene Bibliothek
+4. Bestätigen Sie mit **„Ausleihen“**
+
+Die Seite des Buches zeigt dann, an wen es verliehen ist, und das Rückgabedatum. Dieses Datum ergibt sich aus der Standard-Ausleihdauer, die Sie in den Einstellungen festlegen.
+
+Die Person muss bereits in Ihren Kontakten stehen. Um an jemanden ohne die App zu verleihen, fügen Sie die Person zuerst hinzu: Tippen Sie in **Kontakte** auf **„+“** und dann auf **„Kontakt hinzufügen“**. Für jemanden mit der App siehe [Wie verbinde ich mich mit Freunden](connect-friends.html).
 
 ## Ausleihen im Blick behalten
 
-Ihre laufenden Ausleihen finden Sie im Bereich "Anfragen". Sie können ein Buch jederzeit als zurückgegeben markieren.
+Ihre Ausleihen finden Sie unter **Ausleihen**, Reiter **„Verliehen“**, mit der Person und den Daten. Filter nach Status (aktiv, überfällig, zurückgegeben) und die Suche nach Titel oder Name helfen, einen Verleih wiederzufinden.
+
+Wenn das Buch zurückkommt, tippen Sie in dieser Liste auf **„Als zurückgegeben markieren“**: Der Verleih wandert zu den zurückgegebenen, und das Buch ist wieder verfügbar. Die Schaltfläche **„Zurückgeben“** auf der Seite eines verliehenen Buches führt zum selben Ergebnis.
 
 ![Ansicht der Ausleihen](images/loans-view.png)
 
