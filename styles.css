@@ -965,8 +965,8 @@ a {
 }
 
 /* The site-wide ".footer a" rule enlarges every footer link; keep the legal
-   line at its intended small size on documentation pages. */
-.doc-page .footer .legal-line a {
+   and "For whom?" lines at their intended small size on every page. */
+.footer .legal-line a {
     font-size: inherit;
     font-weight: inherit;
 }

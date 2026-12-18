@@ -61,9 +61,12 @@ blog_read_more: Lire l'article
 
 # -- Test the App --
 test_title: Téléchargez l'application
-test_desc: BiblioGenius est disponible sur l'App Store et Google Play.
-btn_appstore: Télécharger sur iOS / macOS
-btn_android: Télécharger sur Android
+test_desc: Gratuit sur téléphone, tablette et ordinateur.
+btn_appstore: iPhone, iPad, Mac
+btn_android: Android
+btn_microsoft: Windows
+btn_linux: Linux
+test_more_link: Autres options d'installation →
 
 # -- Free Your Library (commented out) --
 free_library_title: Libérez votre bibliothèque
@@ -83,5 +86,4 @@ migration_banner_cta: Voir le programme
 # Hides the banner once the webinar starts (FR only)
 migration_banner_attrs: data-hide-after="2026-12-07T19:00:00+01:00"
 migration_banner_link: /blog/webinaire-organiser-ses-livres/
-btn_linux: Télécharger pour Linux
 test_version_label: "Version actuelle :"

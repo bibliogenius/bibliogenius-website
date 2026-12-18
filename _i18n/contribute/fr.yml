@@ -38,7 +38,8 @@ macos_desc: Puce Apple (M1/M2) & Intel
 windows_desc: Installeur .exe · bêta
 linux_desc: AppImage (Ubuntu/Debian)
 snap_desc: Snap Store
-android_desc: Google Play
+android_desc: Programme bêta Google Play
+stable_link: Vous cherchez la version stable ? Page Télécharger →
 
 # -- Bug Report --
 bug_title: Un bug ?

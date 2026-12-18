@@ -38,7 +38,8 @@ macos_desc: Chip Apple (M1/M2) e Intel
 windows_desc: Instalador .exe · beta
 linux_desc: AppImage (Ubuntu/Debian)
 snap_desc: Snap Store
-android_desc: Google Play
+android_desc: Programa beta de Google Play
+stable_link: ¿Buscas la versión estable? Página de descarga →
 
 # -- Reporte de Errores --
 bug_title: ¿Un error?

@@ -64,6 +64,7 @@ SITEMAP_PRIORITY = {
     'index': '1.0',
     'story': '0.9',
     'contribute': '0.8',
+    'download': '0.9',
     'changelog': '0.6',
     'free-your-library': '0.5',
     'support': '0.4',
@@ -474,6 +475,7 @@ PAGE_SCHEMA_TYPES = {
     'index': 'WebPage',
     'story': 'AboutPage',
     'contribute': 'WebPage',
+    'download': 'WebPage',
     'free-your-library': 'WebPage',
     'support': 'WebPage',
 }

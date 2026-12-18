@@ -1,0 +1,65 @@
+# BiblioGenius Download Page - English
+
+# -- Metadata --
+lang_name: English
+title: Download BiblioGenius for iPhone, Android, Mac, Windows and Linux
+meta_description: BiblioGenius is free on iPhone, iPad, Android, Mac, Windows and Linux. Pick your device and install the app from its store.
+og_title: Download BiblioGenius
+og_description: Free on iPhone, iPad, Android, Mac, Windows and Linux.
+og_locale: en_US
+
+# -- Navigation --
+skip_link: Skip to content
+nav_site_label: Main navigation
+nav_home: Home
+nav_story: Our Story
+nav_docs: Documentation
+nav_contribute: Contribute
+nav_blog: Blog
+nav_changelog: Changelog
+lang_label: Language
+
+# -- Hero --
+hero_title: Download BiblioGenius
+hero_subtitle: Free on phone, tablet and computer.
+
+section_download: Downloads by device
+
+# -- Phone and tablet --
+mobile_title: Phone and tablet
+mobile_desc: On iPhone, iPad and Android, install BiblioGenius from your device's store. Updates arrive automatically.
+btn_appstore_mobile: App Store (iPhone, iPad)
+btn_play: Google Play (Android)
+
+# -- Mac --
+mac_title: Mac
+mac_desc: For Apple silicon and Intel Macs, from the App Store. Updates arrive automatically.
+btn_appstore_mac: App Store (Mac)
+
+# -- Windows --
+windows_title: Windows
+windows_desc: For Windows 10 and 11, from the Microsoft Store. Updates arrive automatically.
+btn_microsoft: Microsoft Store (Windows)
+windows_alt_summary: Another way: .exe installer (beta)
+windows_alt_desc: For a PC without access to the Microsoft Store. Updates are manual: download the new installer and run it.
+windows_alt_link: Download the .exe installer
+
+# -- Linux --
+linux_title: Linux
+linux_desc: From the Snap Store. Updates arrive automatically.
+btn_snap: Snap Store (Linux)
+linux_snap_note: On Ubuntu, snap is already there. On Linux Mint, Fedora or Debian, first <a href='https://snapcraft.io/docs/installing-snapd'>enable snap</a>, or use the AppImage below. From the command line: <code>sudo snap install bibliogenius</code>
+linux_alt_summary: Another way: AppImage, no installation
+linux_alt_desc: Download the file, allow it to run (right-click > Properties > Permissions), then open it. No automatic updates: replace the file with the new version. Needs GTK 3, present on most Linux desktops.
+linux_alt_link: Download the AppImage
+linux_alt_checksum: SHA-256 checksum
+
+# -- Beta --
+beta_title: Try upcoming versions
+beta_desc: Want to see what is new before everyone else and help us improve it? Join the testers.
+btn_beta: Become a tester
+
+# -- Footer --
+footer_copyright: © 2025-2026 BiblioGenius - <a href='https://www.gnu.org/licenses/agpl-3.0.html' style='color:var(--accent-light);'>AGPL-3.0</a>
+footer_back: Back to home
+ecoindex_alt: Website EcoIndex score

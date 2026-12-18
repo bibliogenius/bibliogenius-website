@@ -61,9 +61,12 @@ blog_read_more: Leer el artículo
 
 # -- Probar la aplicación --
 test_title: Descarga la aplicación
-test_desc: "BiblioGenius está disponible en el App Store y Google Play."
-btn_appstore: Descargar en iOS / macOS
-btn_android: Descargar en Android
+test_desc: Gratis en móvil, tableta y ordenador.
+btn_appstore: iPhone, iPad, Mac
+btn_android: Android
+btn_microsoft: Windows
+btn_linux: Linux
+test_more_link: Otras formas de instalar →
 
 # -- Libera tu biblioteca (comentado) --
 free_library_title: Libera tu biblioteca
@@ -82,5 +85,4 @@ migration_banner_text: BiblioGenius ya está en el App Store y Google Play.
 migration_banner_cta: Leer el artículo
 migration_banner_attrs: ""
 migration_banner_link: /blog/es/app-store-y-google-play/
-btn_linux: Descargar para Linux
 test_version_label: "Versión actual:"
