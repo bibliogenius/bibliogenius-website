@@ -899,18 +899,26 @@ a {
     line-height: 1.6;
 }
 
+/* Four store buttons: a 2 x 2 grid keeps them balanced where a wrapping
+   row left the last one alone on its line; one column on phones. */
 .doc-app-actions {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
     gap: 0.75rem;
     margin-bottom: 1rem;
 }
 
 .doc-app-actions .btn {
-    flex: 0 1 auto;
+    justify-content: center;
     min-height: 2.75rem;
     padding: 0.7rem 1.5rem;
     white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+    .doc-app-actions {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* Quiet line under the store buttons */

@@ -1,0 +1,68 @@
+# BiblioGenius Download Page - Deutsch
+# Referenzdatei für Übersetzer.
+# Verwenden Sie KEINE doppelten Anführungszeichen (") in den Werten: für HTML-Attribute
+# einfache Anführungszeichen (') verwenden.
+
+# -- Metadaten --
+lang_name: Deutsch
+title: BiblioGenius für iPhone, Android, Mac, Windows und Linux herunterladen
+meta_description: BiblioGenius ist kostenlos für iPhone, iPad, Android, Mac, Windows und Linux. Wählen Sie Ihr Gerät und installieren Sie die App aus dem passenden Store.
+og_title: BiblioGenius herunterladen
+og_description: Kostenlos für iPhone, iPad, Android, Mac, Windows und Linux.
+og_locale: de_DE
+
+# -- Navigation --
+skip_link: Zum Inhalt springen
+nav_site_label: Hauptnavigation
+nav_home: Startseite
+nav_story: Unsere Geschichte
+nav_docs: Dokumentation
+nav_contribute: Mitmachen
+nav_blog: Blog
+nav_changelog: Changelog
+lang_label: Sprache
+
+# -- Hero --
+hero_title: BiblioGenius herunterladen
+hero_subtitle: Kostenlos für Smartphone, Tablet und Computer.
+
+section_download: Downloads nach Gerät
+
+# -- Smartphone und Tablet --
+mobile_title: Smartphone und Tablet
+mobile_desc: Auf iPhone, iPad und Android installieren Sie BiblioGenius aus dem Store Ihres Geräts. Updates kommen automatisch.
+btn_appstore_mobile: App Store (iPhone, iPad)
+btn_play: Google Play (Android)
+
+# -- Mac --
+mac_title: Mac
+mac_desc: Für Macs mit Apple-Chip und Intel-Macs, aus dem App Store. Updates kommen automatisch.
+btn_appstore_mac: App Store (Mac)
+
+# -- Windows --
+windows_title: Windows
+windows_desc: Für Windows 10 und 11, aus dem Microsoft Store. Updates kommen automatisch.
+btn_microsoft: Microsoft Store (Windows)
+windows_alt_summary: Andere Methode: .exe-Installer (Beta)
+windows_alt_desc: Für einen PC ohne Zugang zum Microsoft Store. Updates erfolgen von Hand: Laden Sie den neuen Installer herunter und starten Sie ihn.
+windows_alt_link: .exe-Installer herunterladen
+
+# -- Linux --
+linux_title: Linux
+linux_desc: Aus dem Snap Store. Updates kommen automatisch.
+btn_snap: Snap Store (Linux)
+linux_snap_note: Unter Ubuntu ist snap bereits vorhanden. Unter Linux Mint, Fedora oder Debian müssen Sie zuerst <a href='https://snapcraft.io/docs/installing-snapd'>snap aktivieren</a> oder das AppImage unten verwenden. Auf der Kommandozeile: <code>sudo snap install bibliogenius</code>
+linux_alt_summary: Andere Methode: AppImage, ohne Installation
+linux_alt_desc: Laden Sie die Datei herunter, erlauben Sie ihre Ausführung (Rechtsklick > Eigenschaften > Berechtigungen) und starten Sie sie. Keine automatischen Updates: Ersetzen Sie die Datei durch die neue Version. Benötigt GTK 3, das auf den meisten Linux-Desktops vorhanden ist.
+linux_alt_link: AppImage herunterladen
+linux_alt_checksum: SHA-256-Prüfsumme
+
+# -- Beta --
+beta_title: Die nächsten Versionen testen
+beta_desc: Möchten Sie die Neuerungen vor allen anderen entdecken und uns helfen, sie zu verbessern? Werden Sie Tester.
+btn_beta: Tester werden
+
+# -- Footer --
+footer_copyright: © 2025-2026 BiblioGenius - <a href='https://www.gnu.org/licenses/agpl-3.0.html' style='color:var(--accent-light);'>AGPL-3.0</a>
+footer_back: Zurück zur Startseite
+ecoindex_alt: EcoIndex-Bewertung der Website
