@@ -69,6 +69,23 @@
             margin-top: 1rem;
         }
 
+        .stable-note {
+            margin: 1rem 0 0;
+            font-size: 0.9rem;
+            color: #cbd5e1;
+        }
+
+        .stable-note a {
+            color: var(--accent-light, #93c5fd);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .stable-note a:hover,
+        .stable-note a:focus-visible {
+            text-decoration: underline;
+        }
+
         .download-list li {
             margin-bottom: 0.625rem;
         }
@@ -329,7 +346,7 @@
                     </li>
                 </ul>
 
-                <p style="margin-top: 1rem;"><a href="{{url:download}}">{{stable_link}}</a></p>
+                <p class="stable-note">{{stable_question}} <a href="{{url:download}}">{{stable_link}}</a></p>
 
             </div>
 

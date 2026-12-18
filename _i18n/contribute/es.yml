@@ -39,7 +39,8 @@ windows_desc: Instalador .exe · beta
 linux_desc: AppImage (Ubuntu/Debian)
 snap_desc: Snap Store
 android_desc: Programa beta de Google Play
-stable_link: ¿Buscas la versión estable? Página de descarga →
+stable_question: ¿Buscas la versión estable?
+stable_link: Página de descarga →
 
 # -- Reporte de Errores --
 bug_title: ¿Un error?

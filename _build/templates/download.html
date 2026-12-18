@@ -97,13 +97,14 @@
             flex-shrink: 0;
         }
 
-        .platform-note {
+        /* Qualified with the card so it wins over the ".split-card p" margin */
+        .split-card .platform-note {
             font-size: 0.9rem;
             color: #cbd5e1;
-            margin-top: 1rem;
+            margin: 1rem 0 0;
         }
 
-        .alt-method .platform-note {
+        .split-card .alt-method .platform-note {
             margin-top: 0.75rem;
         }
 
@@ -116,6 +117,7 @@
             padding: 0.15rem 0.4rem;
             border-radius: 4px;
             font-size: 0.9rem;
+            white-space: nowrap;
         }
 
         .alt-method {
