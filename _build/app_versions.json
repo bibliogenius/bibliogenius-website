@@ -1,0 +1,13 @@
+{
+  "platforms": {
+    "ios": {
+      "latest": "1.6.0"
+    },
+    "macos": {
+      "latest": "1.6.0"
+    },
+    "windows": {
+      "latest": "1.6.0"
+    }
+  }
+}

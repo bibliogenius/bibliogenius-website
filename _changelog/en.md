@@ -14,6 +14,17 @@ lang_name: English
 footer_text: "BiblioGenius - Open Source, local, encrypted."
 ---
 
+## 1.7.0 <small>December 17, 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.6.0...v1.7.0" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.7.0" class="changelog-link">release</a>
+
+- **Wi-Fi**: nearby devices on the same Wi-Fi can no longer browse your catalogue before connecting to you, for everyone, existing libraries included. The "Show my catalogue before connecting" setting (Settings > Sharing and network > Local Network) opens it again; it is off by default and, when on, this browsing is not encrypted
+- **Connections**: when you approve connection requests, a library awaiting approval no longer receives your catalogue before you agree. On the other side, a library that has not accepted your request yet says so, instead of showing an empty list
+- **Connected libraries**: their catalogue now updates through the encrypted channel first
+- **Audiobooks**: a shortcut to the player at the top of the book page. Search finds Audiocite recordings (free French audiobooks) through Internet Archive, puts them first and shows each language's name in that language
+- **Backups**: restoring a backup first signs this device out of your account, and the app tells you so. Restoring over a library signed in to an account is refused
+- **Sync between your devices**: fixes
+- **Linux**: inside the snap, the device is named "Linux"
+- **Translations**: the restore texts are translated into Japanese, Korean and Chinese
+
 ## 1.6.0 <small>December 13, 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.5.1...v1.6.0" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.6.0" class="changelog-link">release</a>
 
 - **Library**: it opens on an overview, with one row of covers per state (reading, to read, wanted, lent, borrowed, read, abandoned, no status) and a "See the N books" link when a row cannot show them all. This replaces the "Group by reading status" setting. The Activity segment, which repeated the books listed below it, is gone

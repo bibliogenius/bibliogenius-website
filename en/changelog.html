@@ -348,6 +348,7 @@
 
             <nav class="changelog-nav" id="changelog-nav" aria-label="Versions">
                 <h2>Versions</h2>
+                <a href="#1-7-0">1.7.0</a>
                 <a href="#1-6-0">1.6.0</a>
                 <a href="#1-5-1">1.5.1</a>
                 <a href="#1-5-0">1.5.0</a>
@@ -395,6 +396,17 @@
             </nav>
 
             <article class="changelog-content">
+<h2 id="1-7-0">1.7.0 <small>December 17, 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.6.0...v1.7.0" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.7.0" class="changelog-link">release</a></h2>
+<ul>
+<li><strong>Wi-Fi</strong>: nearby devices on the same Wi-Fi can no longer browse your catalogue before connecting to you, for everyone, existing libraries included. The "Show my catalogue before connecting" setting (Settings &gt; Sharing and network &gt; Local Network) opens it again; it is off by default and, when on, this browsing is not encrypted</li>
+<li><strong>Connections</strong>: when you approve connection requests, a library awaiting approval no longer receives your catalogue before you agree. On the other side, a library that has not accepted your request yet says so, instead of showing an empty list</li>
+<li><strong>Connected libraries</strong>: their catalogue now updates through the encrypted channel first</li>
+<li><strong>Audiobooks</strong>: a shortcut to the player at the top of the book page. Search finds Audiocite recordings (free French audiobooks) through Internet Archive, puts them first and shows each language's name in that language</li>
+<li><strong>Backups</strong>: restoring a backup first signs this device out of your account, and the app tells you so. Restoring over a library signed in to an account is refused</li>
+<li><strong>Sync between your devices</strong>: fixes</li>
+<li><strong>Linux</strong>: inside the snap, the device is named "Linux"</li>
+<li><strong>Translations</strong>: the restore texts are translated into Japanese, Korean and Chinese</li>
+</ul>
 <h2 id="1-6-0">1.6.0 <small>December 13, 2026</small> &nbsp; <a href="https://codeberg.org/bibliogenius/bibliogenius-app/compare/v1.5.1...v1.6.0" class="changelog-link">diff</a> · <a href="https://codeberg.org/bibliogenius/bibliogenius-app/releases/tag/v1.6.0" class="changelog-link">release</a></h2>
 <ul>
 <li><strong>Library</strong>: it opens on an overview, with one row of covers per state (reading, to read, wanted, lent, borrowed, read, abandoned, no status) and a "See the N books" link when a row cannot show them all. This replaces the "Group by reading status" setting. The Activity segment, which repeated the books listed below it, is gone</li>
