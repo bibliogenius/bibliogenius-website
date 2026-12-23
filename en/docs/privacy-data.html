@@ -761,7 +761,7 @@
 <p>Your books, shelves, collections, tags, copies, loans and contacts are stored locally. You can use the whole app offline: add books by hand, organize them, track your reading.</p>
 <h2 id="what-leaves-the-device-and-when">What leaves the device, and when</h2>
 <ul>
-<li><strong>Searches in external catalogues.</strong> When you scan an ISBN or search for a title, the query goes out to the enabled sources (BnF, OpenLibrary, Inventaire and others). Those sources therefore see what you are looking for. You choose which ones to query in Settings &gt; Search sources.</li>
+<li><strong>Searches in external catalogues.</strong> When you scan an ISBN or search for a title, the query goes out to the enabled sources (BnF, OpenLibrary, Inventaire and others). Those sources therefore see what you are looking for. Since version 1.7.1, an ISBN starting with 978-3, 978-84 or 978-91 is also sent to the corresponding national library: the Deutsche Nationalbibliothek (DNB), the Biblioteca Nacional de España (BNE) or LIBRIS in Sweden. It receives nothing but that ISBN. You choose which ones to query in Settings &gt; Search sources.</li>
 <li><strong>Covers and metadata</strong> are downloaded from those same sources, then kept on your device.</li>
 <li><strong>Reading suggestions.</strong> At start-up, if you have at least five books read, in progress, rated or in your favourites, the app may send our server, at most once a day for each series or author, one to three ISBNs of your books (private books included), the series or author name and your languages, without any identifier of your library. It does the same when you open an author's page. The server passes the lookup on to Wikidata and Inventaire. The start-up requests need no action on your part.</li>
 <li><strong>The Wi-Fi network.</strong> On the same network, other devices can see, unencrypted, even if they are not connected to your library, its name and, if games are turned on, your best scores. Since version 1.7.0, they can only read your shared catalogue if you turn on <strong>Settings &gt; Sharing and network &gt; Local network &gt; Show my catalogue before connecting</strong>, off by default. It is then served to them unencrypted, with its covers and the books you wish for, but without your private books, and without your notes, ratings, prices or reading status. With an older version of the app, that catalogue stays readable by any device on the network.</li>
@@ -785,7 +785,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Search sources (BnF, OpenLibrary, Inventaire...)</td>
+<td>Search sources (BnF, DNB, BNE, LIBRIS, OpenLibrary, Inventaire...)</td>
 <td>The ISBN or the words searched</td>
 <td>Unencrypted</td>
 <td>Those sources</td>
