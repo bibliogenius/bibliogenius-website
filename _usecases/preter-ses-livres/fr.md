@@ -1,7 +1,7 @@
 ---
 slug: preter-ses-livres
 title: Application pour prêter ses livres et savoir à qui on les a prêtés | BiblioGenius
-description: Pour savoir à qui vous avez prêté un livre, notez chaque prêt dans BiblioGenius, l'application gratuite et libre pour cataloguer, ranger et prêter ses livres. Vos proches voient vos étagères et vous demandent un livre ; le prêt, avec sa date de retour, est noté chez vous comme chez eux.
+description: Pour savoir à qui vous avez prêté un livre, notez chaque prêt dans BiblioGenius, l'application libre pour cataloguer, ranger et prêter ses livres. Vos proches voient vos étagères et vous demandent un livre ; le prêt, avec sa date de retour, est noté chez vous comme chez eux.
 audience: Lecteurs qui prêtent leurs livres à leur famille, leurs amis ou leurs collègues
 link_text: Prêter ses livres à ses proches sans perdre le fil
 target_query: application pour prêter ses livres ; savoir à qui j'ai prêté un livre
@@ -11,7 +11,7 @@ order: 1
 
 # Prêter ses livres à ses proches sans perdre le fil
 
-Pour savoir à qui vous avez prêté un livre, il suffit de noter chaque prêt au moment où le livre part : BiblioGenius, l'application gratuite et libre pour cataloguer, ranger et prêter ses livres, garde la liste de vos prêts, avec la personne et la date de retour. Si vos proches l'utilisent aussi, ils voient vos étagères et vous demandent un livre directement depuis l'application.
+Pour savoir à qui vous avez prêté un livre, il suffit de noter chaque prêt au moment où le livre part : BiblioGenius, l'application libre pour cataloguer, ranger et prêter ses livres, garde la liste de vos prêts, avec la personne et la date de retour. Si vos proches l'utilisent aussi, ils voient vos étagères et vous demandent un livre directement depuis l'application.
 
 ## Pour qui ? {#for-whom}
 

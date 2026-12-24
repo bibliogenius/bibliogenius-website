@@ -1,6 +1,6 @@
 # BiblioGenius
 
-> Open Source, local-first personal library management application. Free, no account required, no tracking.
+> Open Source, local-first personal library management application. No account required, no tracking.
 
 ## License
 

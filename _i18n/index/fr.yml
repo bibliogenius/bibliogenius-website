@@ -4,9 +4,9 @@
 
 # -- Métadonnées --
 lang_name: Français
-title: BiblioGenius - Gestion de bibliothèque Open Source, locale et privée
-meta_description: "BiblioGenius : l'application pour cataloguer vos livres, suivre vos lectures et les prêter à vos proches. Gratuite, libre, hors ligne et sans compte."
-og_title: BiblioGenius - Gestion de bibliothèque Open Source, locale et privée
+title: BiblioGenius - L'application pour cataloguer et prêter vos livres
+meta_description: "BiblioGenius : l'application pour cataloguer vos livres, suivre vos lectures et les prêter à vos proches. Libre, hors ligne et sans compte."
+og_title: BiblioGenius - L'application pour cataloguer et prêter vos livres
 og_description: Application Open Source pour gérer votre bibliothèque personnelle, en stockage local et chiffrée. Partagez vos livres avec vos voisins.
 og_locale: fr_FR
 og_locale_alternates: <meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="de_DE">
@@ -37,7 +37,7 @@ showcase_alt: Capture d'écran de BiblioGenius montrant la vue bibliothèque ave
 
 # -- Features --
 features_title: Fonctionnalités
-features_lead: "BiblioGenius est une application pour cataloguer vos livres, suivre vos lectures et les prêter à vos proches. Elle est gratuite, libre, et fonctionne sans compte."
+features_lead: "BiblioGenius est une application pour cataloguer vos livres, suivre vos lectures et les prêter à vos proches. Elle est libre et fonctionne sans compte."
 feature_local_title: Sur votre appareil
 feature_local_desc: Vos données vous appartiennent. Tout reste sur votre appareil par défaut.
 feature_p2p_title: Partage Réseau
@@ -61,7 +61,7 @@ blog_read_more: Lire l'article
 
 # -- Test the App --
 test_title: Téléchargez l'application
-test_desc: Gratuit sur téléphone, tablette et ordinateur.
+test_desc: Sur téléphone, tablette et ordinateur.
 btn_appstore: iPhone, iPad, Mac
 btn_android: Android
 btn_microsoft: Windows

@@ -6,9 +6,9 @@
 # -- Métadonnées --
 lang_name: Français
 title: Télécharger BiblioGenius pour iPhone, Android, Mac, Windows et Linux
-meta_description: BiblioGenius est gratuit sur iPhone, iPad, Android, Mac, Windows et Linux. Choisissez votre appareil et installez l'application depuis son store.
+meta_description: BiblioGenius est disponible sur iPhone, iPad, Android, Mac, Windows et Linux. Choisissez votre appareil et installez l'application depuis son store.
 og_title: Télécharger BiblioGenius
-og_description: Gratuit sur iPhone, iPad, Android, Mac, Windows et Linux.
+og_description: Sur iPhone, iPad, Android, Mac, Windows et Linux.
 og_locale: fr_FR
 
 # -- Navigation --
@@ -24,7 +24,7 @@ lang_label: Langue
 
 # -- Hero --
 hero_title: Télécharger BiblioGenius
-hero_subtitle: Gratuit sur téléphone, tablette et ordinateur.
+hero_subtitle: Sur téléphone, tablette et ordinateur.
 
 section_download: Téléchargements par appareil
 

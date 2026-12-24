@@ -3,9 +3,9 @@
 # -- Metadata --
 lang_name: English
 title: Download BiblioGenius for iPhone, Android, Mac, Windows and Linux
-meta_description: BiblioGenius is free on iPhone, iPad, Android, Mac, Windows and Linux. Pick your device and install the app from its store.
+meta_description: BiblioGenius is available on iPhone, iPad, Android, Mac, Windows and Linux. Pick your device and install the app from its store.
 og_title: Download BiblioGenius
-og_description: Free on iPhone, iPad, Android, Mac, Windows and Linux.
+og_description: On iPhone, iPad, Android, Mac, Windows and Linux.
 og_locale: en_US
 
 # -- Navigation --
@@ -21,7 +21,7 @@ lang_label: Language
 
 # -- Hero --
 hero_title: Download BiblioGenius
-hero_subtitle: Free on phone, tablet and computer.
+hero_subtitle: On phone, tablet and computer.
 
 section_download: Downloads by device
 

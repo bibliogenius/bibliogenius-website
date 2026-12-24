@@ -28,10 +28,10 @@ help_desc: "Vous ne trouvez pas la réponse à votre question dans les guides ? 
 help_cta: "Contacter le support"
 # Skip link, and the app signature shown on documentation pages (masthead line, end-of-page block)
 skip_link: "Aller au contenu"
-app_pitch: "<strong>BiblioGenius</strong>, l'application gratuite pour scanner, ranger et prêter vos livres."
+app_pitch: "<strong>BiblioGenius</strong>, l'application pour scanner, ranger et prêter vos livres."
 app_download: "Télécharger l'application"
 app_block_title: "Votre bibliothèque, <span>chez vous.</span>"
-app_block_desc: "BiblioGenius scanne vos livres, les range sur vos étagères et se souvient de ceux que vous prêtez à vos proches. L'application est gratuite, sur iOS, Android, macOS, Windows et Linux. Vos livres restent sur votre appareil."
+app_block_desc: "BiblioGenius scanne vos livres, les range sur vos étagères et se souvient de ceux que vous prêtez à vos proches. L'application est disponible sur iOS, Android, macOS, Windows et Linux. Vos livres restent sur votre appareil."
 app_block_desktop: "Autres options d'installation →"
 # Tutorial videos embedded in guides ({date} and {version} are filled at build time)
 video_caption: "Extrait du webinaire du {date}, tourné avec la version {version} de l'application."

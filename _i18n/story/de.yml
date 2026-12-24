@@ -7,7 +7,7 @@ lang_name: Deutsch
 title: Unsere Geschichte: warum es BiblioGenius gibt
 meta_description: BiblioGenius ist eine freie App für die persönliche Bibliothek. 2020 aus einem Studienprojekt entstanden, seither neu gebaut, seit August 2026 in den Stores.
 og_title: Unsere Geschichte: warum es BiblioGenius gibt
-og_description: Verwalten Sie Ihre Bibliothek, teilen Sie Ihre Bücher, behalten Sie die Kontrolle. Kostenlos, Open Source, ohne Haken.
+og_description: Verwalten Sie Ihre Bibliothek, teilen Sie Ihre Bücher, behalten Sie die Kontrolle. Open Source, ohne Haken.
 
 # -- Navigation --
 skip_link: Zum Inhalt springen
@@ -72,7 +72,7 @@ feat3: <strong>Ausleih-Verfolgung</strong>: Schluss mit <em>„Ich hab's dir doc
 feat4: <strong>Lesestatistiken</strong>: gelesene Seiten, beendete Bücher, Abzeichen zum Freischalten
 feat5: <strong>Offline-Modus</strong>: Ihre Bibliothek funktioniert auch ohne Internet
 feat6: <strong>Freier Export</strong>: Holen Sie sich Ihre Daten jederzeit zurück
-features_note: Kostenlos und Open Source. Transparent, ethisch, ohne Haken.
+features_note: Open Source. Transparent, ethisch, ohne Haken.
 
 # -- Vision --
 ch_vision: Die Vision

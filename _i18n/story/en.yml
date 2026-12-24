@@ -5,9 +5,9 @@
 # -- Metadata --
 lang_name: English
 title: Our story: why BiblioGenius exists
-meta_description: BiblioGenius is a free, open source personal library app. Started in 2020 as a coursework project, rebuilt since, on the app stores since August 2026. Here is where it comes from.
+meta_description: BiblioGenius is an open source personal library app. Started in 2020 as a coursework project, rebuilt since, on the app stores since August 2026. Here is where it comes from.
 og_title: Our story: why BiblioGenius exists
-og_description: Manage your library, share your books, stay in control. Free, open source, no strings attached.
+og_description: Manage your library, share your books, stay in control. Open source, no strings attached.
 
 # -- Navigation --
 skip_link: Skip to content
@@ -72,7 +72,7 @@ feat3: <strong>Loan tracking</strong>: no more <em>"I already returned it, I swe
 feat4: <strong>Reading statistics</strong>: pages read, books finished, badges to unlock
 feat5: <strong>Offline mode</strong>: your library works even without internet
 feat6: <strong>Free export</strong>: retrieve all your data whenever you want
-features_note: Free and open source. Transparent, ethical, no strings attached.
+features_note: Open source. Transparent, ethical, no strings attached.
 
 # -- Vision --
 ch_vision: The vision
@@ -92,7 +92,7 @@ btn_source: View source code
 colophon: Open source project <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL-3.0</a> &middot; No ads, no trackers
 
 # -- Origine et fiche factuelle --
-hero_lede: BiblioGenius is a free, open source personal library app. It runs on your device, needs no account, and lets you lend your books directly to the people around you. Here is why it exists.
+hero_lede: BiblioGenius is an open source personal library app. It runs on your device, needs no account, and lets you lend your books directly to the people around you. Here is why it exists.
 ch_origins: The origin
 origins_title: Where BiblioGenius comes from
 origins_p1: The idea dates back to 2020. A final project during Harvard's CS50 course, taken online: add, correct and sort books from their ISBN by querying open catalogues.

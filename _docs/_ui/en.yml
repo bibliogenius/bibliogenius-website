@@ -28,10 +28,10 @@ help_desc: "Can't find the answer to your question in the guides? Our team can h
 help_cta: "Contact support"
 # Skip link, and the app signature shown on documentation pages (masthead line, end-of-page block)
 skip_link: "Skip to content"
-app_pitch: "<strong>BiblioGenius</strong>, the free app to scan, shelve and lend your books."
+app_pitch: "<strong>BiblioGenius</strong>, the app to scan, shelve and lend your books."
 app_download: "Download the app"
 app_block_title: "Your library, <span>at home.</span>"
-app_block_desc: "BiblioGenius scans your books, puts them on your shelves and remembers the ones you lend to the people close to you. The app is free, on iOS, Android, macOS, Windows and Linux. Your books stay on your device."
+app_block_desc: "BiblioGenius scans your books, puts them on your shelves and remembers the ones you lend to the people close to you. The app is available on iOS, Android, macOS, Windows and Linux. Your books stay on your device."
 app_block_desktop: "Other ways to install →"
 # Tutorial videos embedded in guides ({date} and {version} are filled at build time)
 video_caption: "Excerpt from the {date} webinar, recorded with version {version} of the app."

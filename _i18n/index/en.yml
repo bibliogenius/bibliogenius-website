@@ -4,9 +4,9 @@
 
 # -- Metadata --
 lang_name: English
-title: BiblioGenius - Open Source Library Management, Local & Private
-meta_description: "BiblioGenius: the app to catalog your books, track your reading and lend them to people you trust. Free, open source, offline, no account."
-og_title: BiblioGenius - Open Source Library Management, Local & Private
+title: BiblioGenius - The app to catalog and lend your books
+meta_description: "BiblioGenius: the app to catalog your books, track your reading and lend them to people you trust. Open source, offline, no account."
+og_title: BiblioGenius - The app to catalog and lend your books
 og_description: Open source app to manage your personal library, local-first and encrypted. Share your books with your neighbors.
 og_locale: en_US
 og_locale_alternates: <meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="de_DE">
@@ -37,7 +37,7 @@ showcase_alt: BiblioGenius screenshot showing the library view with book covers
 
 # -- Features --
 features_title: Features
-features_lead: "BiblioGenius is an app to catalog your books, track your reading and lend them to the people you trust. It is free, open source, and works without an account."
+features_lead: "BiblioGenius is an app to catalog your books, track your reading and lend them to the people you trust. It is open source and works without an account."
 feature_local_title: On your device
 feature_local_desc: Your data belongs to you. Everything stays on your device by default.
 feature_p2p_title: Network Sharing
@@ -61,7 +61,7 @@ blog_read_more: Read the article
 
 # -- Test the App --
 test_title: Get the App
-test_desc: Free on phone, tablet and computer.
+test_desc: On phone, tablet and computer.
 btn_appstore: iPhone, iPad, Mac
 btn_android: Android
 btn_microsoft: Windows

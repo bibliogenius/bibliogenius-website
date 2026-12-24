@@ -1,7 +1,7 @@
 ---
 slug: lend-your-books
 title: App to track books lent to friends, and remember who borrowed them | BiblioGenius
-description: To know who borrowed your book, record each loan in BiblioGenius, the free and open source app to catalogue, organise and lend your books. Friends and family see your shelves and ask you for a book; the loan, with its return date, is recorded on your side and on theirs.
+description: To know who borrowed your book, record each loan in BiblioGenius, the open source app to catalogue, organise and lend your books. Friends and family see your shelves and ask you for a book; the loan, with its return date, is recorded on your side and on theirs.
 audience: Readers who lend their books to family, friends or colleagues
 link_text: Lend your books to friends and family without losing track
 target_query: app to track books lent to friends ; who borrowed my book
@@ -11,7 +11,7 @@ order: 1
 
 # Lend your books to friends and family without losing track
 
-To know who borrowed your book, record each loan as the book leaves: BiblioGenius, the free and open source app to catalogue, organise and lend your books, keeps the list of your loans, with the person and the return date. If your friends use it too, they see your shelves and ask you for a book straight from the app.
+To know who borrowed your book, record each loan as the book leaves: BiblioGenius, the open source app to catalogue, organise and lend your books, keeps the list of your loans, with the person and the return date. If your friends use it too, they see your shelves and ask you for a book straight from the app.
 
 ## Who is it for? {#for-whom}
 
